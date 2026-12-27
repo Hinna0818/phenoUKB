@@ -1,0 +1,127 @@
+metadata:
+  phenotype_id: schizophrenia_bipolar
+  definition_id: curated_schizophrenia_bipolar
+  source_id: Schizophrenia_Bipolar
+  name: "Schizophrenia or Bipolar Disorder"
+  group: Mental and behavioural
+  phenotype_type: composite
+  description: "Schizophrenia or Bipolar Disorder identified from hospital diagnoses, death certificates, self-report or first reports."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "F20", code_label: "Schizophrenia"}
+      - {code: "F31", code_label: "Bipolar affective disorder"}
+    reference_ids: [pmid_38569876, ukba, ukb_coding_19]
+  - branch_id: icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: dictionary
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "2950", code_label: "Schizophrenic psychosis, simple type"}
+      - {code: "2951", code_label: "Schizophrenic psychosis, hebephrenic type"}
+      - {code: "2952", code_label: "Schizophrenic psychosis, catatonic type"}
+      - {code: "2953", code_label: "Schizophrenic psychosis, paranoid type"}
+      - {code: "2956", code_label: "Residual schizophrenia"}
+      - {code: "2958", code_label: "Other specified schizophrenic psychoses"}
+      - {code: "2959", code_label: "Schizophrenic psychosis, unspecified"}
+      - {code: "2962", code_label: "Manic-depressive psychosis, circular type but currently manic"}
+      - {code: "2963", code_label: "Manic-depressive psychosis, circular type but currently depressed"}
+      - {code: "2964", code_label: "Manic-depressive psychosis, circular type, mixed"}
+      - {code: "2965", code_label: "Manic-depressive psychosis, circular type, current condition not specified"}
+    reference_ids: [ukba, fleetwood_s1, ukb_coding_87]
+  - branch_id: sr
+    data_source: self_report
+    code_system: UKB_Coding6
+    field_id: 20002
+    field_provenance: dictionary
+    date_field_id: 20008
+    date_type: year
+    match_rule: exact
+    codes:
+      - {code: "1289", code_label: "schizophrenia"}
+      - {code: "1291", code_label: "mania/bipolar disorder/manic depression"}
+    reference_ids: [ukba, ukb_mapping, ukb_coding_6]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "F20", code_label: "Schizophrenia"}
+      - {code: "F31", code_label: "Bipolar affective disorder"}
+    reference_ids: [ukba, ukb_coding_19]
+  - branch_id: first_f20
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 130874
+    field_provenance: dictionary
+    date_field_id: 130874
+    source_field_id: 130875
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "F20", code_label: "Schizophrenia"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_f31
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 130892
+    field_provenance: dictionary
+    date_field_id: 130892
+    source_field_id: 130893
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "F31", code_label: "Bipolar affective disorder"}
+    reference_ids: [ukba, ukb_fo]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_38569876
+    location: "Supplementary Table 4, psychiatric exclusions"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Schizophrenia_Bipolar"
+    evidence_role: adaptation
+    notes: "Supplementary Table 4 lists schizophrenia (F20, 1289) and bipolar disorder (F31, 1291) separately as exclusions. The curated definition combines them. Self-report 1291 also includes mania (https://biobank.ndph.ox.ac.uk/ukb/refer.cgi?id=11419). UK ICD-9 codes narrow the groups in Fleetwood et al., Supplementary Table 1 (https://www.pure.ed.ac.uk/ws/portalfiles/portal/219686997/Stroke_publication_Resubmission_7_Jul_2021_AAM.pdf#page=29), excluding schizoaffective disorder, mania alone and unspecified affective psychoses."
+  - reference_id: ukb_coding_19
+    location: "ICD10, F20, F31"
+    evidence_role: coding
+  - reference_id: fleetwood_s1
+    location: "Supplementary Table 1, page 29"
+    evidence_role: code_definition
+  - reference_id: ukb_coding_87
+    location: "ICD9, 2950, 2951, 2952, 2953, 2956, 2958, 2959, 2962, 2963, 2964, 2965"
+    evidence_role: coding
+  - reference_id: ukb_mapping
+    location: "First Occurrence mappings of self-reported illnesses"
+    evidence_role: field_mapping
+  - reference_id: ukb_coding_6
+    location: "Field 20002, 1289, 1291"
+    evidence_role: coding
+  - reference_id: ukb_fo
+    location: "Category 1712, F20, F31"
+    evidence_role: field_mapping
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://jnnp.bmj.com/content/jnnp/95/10/966/DC1/embed/inline-supplementary-material-1.pdf?download=true#page=3"
+  review_status: reviewed
+  clinical_validation: not_assessed

@@ -1,0 +1,69 @@
+metadata:
+  phenotype_id: erectile_dysfunction
+  definition_id: curated_erectile_dysfunction
+  source_id: Erectile_Dysfunction
+  name: "Erectile Dysfunction"
+  group: Genitourinary
+  phenotype_type: disease
+  description: "Restrict the study population to men separately. Drug and procedure records are excluded."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "F522", code_label: "Failure of genital response"}
+      - {code: "N484", code_label: "Impotence of organic origin"}
+    reference_ids: [pmid_30583798, ukba, ukb_coding_19]
+  - branch_id: sr
+    data_source: self_report
+    code_system: UKB_Coding6
+    field_id: 20002
+    field_provenance: dictionary
+    date_field_id: 20008
+    date_type: year
+    match_rule: exact
+    codes:
+      - {code: "1518", code_label: "erectile dysfunction / impotence"}
+    reference_ids: [ukba, ukb_coding_6]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "F522", code_label: "Failure of genital response"}
+      - {code: "N484", code_label: "Impotence of organic origin"}
+    reference_ids: [ukba, ukb_coding_19]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_30583798
+    location: "Erectile dysfunction case ascertainment"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Erectile_Dysfunction"
+    evidence_role: adaptation
+    notes: "Restrict the analysis to men before applying this definition. The package does not filter by sex. Bovijn et al. used F52.2, N48.4 and self-reported erectile dysfunction. UKB Coding 6 identifies self-report 1518. Medication and procedure records are excluded."
+  - reference_id: ukb_coding_19
+    location: "ICD10, F522, N484"
+    evidence_role: coding
+  - reference_id: ukb_coding_6
+    location: "Field 20002, 1518"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6323625/"
+  review_status: reviewed
+  clinical_validation: not_assessed

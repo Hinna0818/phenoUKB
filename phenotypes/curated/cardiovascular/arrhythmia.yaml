@@ -1,0 +1,204 @@
+metadata:
+  phenotype_id: arrhythmia
+  definition_id: curated_arrhythmia
+  source_id: Arrhythmia
+  name: "Cardiac Arrhythmia"
+  group: Cardiovascular
+  phenotype_type: disease
+  description: "Conduction disorders, cardiac arrest and other arrhythmias. Procedures are optional."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "I44", code_label: "Atrioventricular and left bundle-branch block"}
+      - {code: "I45", code_label: "Other conduction disorders"}
+      - {code: "I46", code_label: "Cardiac arrest"}
+      - {code: "I47", code_label: "Paroxysmal tachycardia"}
+      - {code: "I48", code_label: "Atrial fibrillation and flutter"}
+      - {code: "I49", code_label: "Other cardiac arrhythmias"}
+    reference_ids: [pmid_40576910, ukba, ukb_coding_19]
+  - branch_id: icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: dictionary
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "426", code_label: "Conduction disorders"}
+      - {code: "427", code_label: "Cardiac dysrhythmias"}
+    reference_ids: [ukba, ukb_coding_87]
+  - branch_id: sr
+    data_source: self_report
+    code_system: UKB_Coding6
+    field_id: 20002
+    field_provenance: dictionary
+    date_field_id: 20008
+    date_type: year
+    match_rule: exact
+    codes:
+      - {code: "1077", code_label: "heart arrhythmia"}
+      - {code: "1471", code_label: "atrial fibrillation"}
+      - {code: "1483", code_label: "atrial flutter"}
+      - {code: "1484", code_label: "wolff parkinson white / wpw syndrome"}
+      - {code: "1486", code_label: "sick sinus syndrome"}
+      - {code: "1487", code_label: "svt / supraventricular tachycardia"}
+    reference_ids: [ukba, ukb_coding_6]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "I44", code_label: "Atrioventricular and left bundle-branch block"}
+      - {code: "I45", code_label: "Other conduction disorders"}
+      - {code: "I46", code_label: "Cardiac arrest"}
+      - {code: "I47", code_label: "Paroxysmal tachycardia"}
+      - {code: "I48", code_label: "Atrial fibrillation and flutter"}
+      - {code: "I49", code_label: "Other cardiac arrhythmias"}
+    reference_ids: [ukba, ukb_coding_19]
+  - branch_id: opcs
+    data_source: hospital
+    code_system: OPCS4
+    field_id: 41272
+    field_provenance: dictionary
+    date_field_id: 41282
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "K571", code_label: "Percutaneous transluminal ablation of atrioventricular node"}
+      - {code: "K572", code_label: "Percutaneous transluminal ablation of conducting system of heart NEC"}
+      - {code: "K574", code_label: "Percutaneous transluminal ablation of accessory pathway"}
+      - {code: "K575", code_label: "Percutaneous transluminal ablation of atrial wall NEC"}
+      - {code: "K576", code_label: "Percutaneous transluminal ablation of ventricular wall"}
+      - {code: "K621", code_label: "Percutaneous transluminal ablation of pulmonary vein to left atrium conducting system"}
+      - {code: "K622", code_label: "Percutaneous transluminal ablation of atrial wall for atrial flutter"}
+      - {code: "K623", code_label: "Percutaneous transluminal ablation of conducting system of heart for atrial flutter NEC"}
+      - {code: "K624", code_label: "Percutaneous transluminal internal cardioversion NEC"}
+      - {code: "K641", code_label: "Percutaneous radiofrequency ablation of epicardium"}
+    reference_ids: [ukba, pmid_35101186, pmid_38514173, ukb_coding_240]
+  - branch_id: first_i44
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131342
+    field_provenance: dictionary
+    date_field_id: 131342
+    source_field_id: 131343
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "I44", code_label: "Atrioventricular and left bundle-branch block"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_i45
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131344
+    field_provenance: dictionary
+    date_field_id: 131344
+    source_field_id: 131345
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "I45", code_label: "Other conduction disorders"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_i46
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131346
+    field_provenance: dictionary
+    date_field_id: 131346
+    source_field_id: 131347
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "I46", code_label: "Cardiac arrest"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_i47
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131348
+    field_provenance: dictionary
+    date_field_id: 131348
+    source_field_id: 131349
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "I47", code_label: "Paroxysmal tachycardia"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_i48
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131350
+    field_provenance: dictionary
+    date_field_id: 131350
+    source_field_id: 131351
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "I48", code_label: "Atrial fibrillation and flutter"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_i49
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131352
+    field_provenance: dictionary
+    date_field_id: 131352
+    source_field_id: 131353
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "I49", code_label: "Other cardiac arrhythmias"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_40576910
+    location: "Appendix A.4, cardiac arrhythmia"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Arrhythmia"
+    evidence_role: adaptation
+    notes: "Appendix A.4 groups I44-I49, including conduction disorders and cardiac arrest. The curated definition adds ICD-9 426-427 and six self-reports. It omits irregular heartbeat (1485) from direct self-report matching, although UKB maps it to I49 for First Occurrence (https://biobank.ndph.ox.ac.uk/ukb/refer.cgi?id=11419). Optional OPCS-4 codes cover ablation and internal cardioversion. UKB Coding 240 supports K57.1, K57.2, K57.4 and K57.5. See also K57.6 and K64.1 (https://www.heartrhythmjournal.com/article/S1547-5271%2821%2902215-3/fulltext) and K62.1-K62.4 (https://heart.bmj.com/content/heartjnl/early/2024/03/21/heartjnl-2023-323527/DC1/embed/inline-supplementary-material-1.pdf?download=true#page=1)."
+  - reference_id: ukb_coding_19
+    location: "ICD10, I44, I45, I46, I47, I48, I49"
+    evidence_role: coding
+  - reference_id: ukb_coding_87
+    location: "ICD9, 426, 427"
+    evidence_role: coding
+  - reference_id: ukb_coding_6
+    location: "Field 20002, 1077, 1471, 1483, 1484, 1486, 1487"
+    evidence_role: coding
+  - reference_id: pmid_35101186
+    location: "Table 1, K57.6 and K64.1"
+    evidence_role: code_definition
+  - reference_id: pmid_38514173
+    location: "Table S1, K62.1–K62.4"
+    evidence_role: code_definition
+  - reference_id: ukb_coding_240
+    location: "OPCS4, K571, K572, K574, K575, K576, K621, K622, K623, K624, K641"
+    evidence_role: coding
+  - reference_id: ukb_mapping
+    location: "I49 mapping of self-report 1485"
+    evidence_role: field_mapping
+  - reference_id: ukb_fo
+    location: "Category 1712, I44, I45, I46, I47, I48, I49"
+    evidence_role: field_mapping
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12972428/"
+  review_status: reviewed
+  clinical_validation: not_assessed

@@ -1,0 +1,40 @@
+metadata:
+  phenotype_id: ischaemic_stroke
+  definition_id: curated_ischaemic_stroke
+  source_id: Ischaemic_Stroke
+  name: "Ischaemic Stroke"
+  group: Cardiovascular
+  phenotype_type: event
+  description: "UK Biobank algorithm only. Use date field 42008 and report source 42009."
+definitions:
+  - branch_id: algo
+    data_source: algorithm
+    code_system: UKB_Algorithm
+    field_id: 42008
+    field_provenance: dictionary
+    date_field_id: 42008
+    source_field_id: 42009
+    date_type: date
+    match_rule: field
+    reference_ids: [ukb_algo, ukba, ukb_coding_300]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: ukb_algo
+    location: "UKB ischaemic stroke, first report date 42008 and source 42009. Resource 460 v2.0, pp. 25-27, IS column. UKB includes unspecified stroke (ICD-10 I64 and ICD-9 436) in this subtype"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Ischaemic_Stroke"
+    evidence_role: adaptation
+    notes: "UKB ischaemic stroke, first report date 42008 and source 42009. Resource 460 v2.0, pp. 25-27, IS column. UKB includes unspecified stroke (ICD-10 I64 and ICD-9 436) in this subtype (https://biobank.ndph.ox.ac.uk/showcase/ukb/docs/alg_outcome_main.pdf#page=25)."
+  - reference_id: ukb_coding_300
+    location: "Report source field 42009"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=42008"
+  review_status: reviewed
+  clinical_validation: not_assessed

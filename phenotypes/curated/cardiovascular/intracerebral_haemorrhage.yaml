@@ -1,0 +1,40 @@
+metadata:
+  phenotype_id: intracerebral_haemorrhage
+  definition_id: curated_intracerebral_haemorrhage
+  source_id: Intracerebral_Haemorrhage
+  name: "Intracerebral Haemorrhage"
+  group: Cardiovascular
+  phenotype_type: event
+  description: "UK Biobank algorithm only. Use date field 42010 and report source 42011."
+definitions:
+  - branch_id: algo
+    data_source: algorithm
+    code_system: UKB_Algorithm
+    field_id: 42010
+    field_provenance: dictionary
+    date_field_id: 42010
+    source_field_id: 42011
+    date_type: date
+    match_rule: field
+    reference_ids: [ukb_algo, ukba, ukb_coding_300]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: ukb_algo
+    location: "UKB intracerebral haemorrhage, first report date 42010 and source 42011. Resource 460 v2.0, pp. 25-27, IH column"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Intracerebral_Haemorrhage"
+    evidence_role: adaptation
+    notes: "UKB intracerebral haemorrhage, first report date 42010 and source 42011. Resource 460 v2.0, pp. 25-27, IH column (https://biobank.ndph.ox.ac.uk/showcase/ukb/docs/alg_outcome_main.pdf#page=25)."
+  - reference_id: ukb_coding_300
+    location: "Report source field 42011"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=42010"
+  review_status: reviewed
+  clinical_validation: not_assessed

@@ -1,0 +1,393 @@
+metadata:
+  phenotype_id: renal_disease
+  definition_id: curated_renal_disease
+  source_id: Renal_Disease
+  name: "Renal Disease"
+  group: Renal
+  phenotype_type: disease
+  description: "Selected acute and chronic kidney disorders. Urinary stones and direct self-report are excluded."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "N00", code_label: "Acute nephritic syndrome"}
+      - {code: "N01", code_label: "Rapidly progressive nephritic syndrome"}
+      - {code: "N02", code_label: "Recurrent and persistent haematuria"}
+      - {code: "N03", code_label: "Chronic nephritic syndrome"}
+      - {code: "N04", code_label: "Nephrotic syndrome"}
+      - {code: "N05", code_label: "Unspecified nephritic syndrome"}
+      - {code: "N06", code_label: "Isolated proteinuria with specified morphological lesion"}
+      - {code: "N07", code_label: "Hereditary nephropathy, not elsewhere classified"}
+      - {code: "N08", code_label: "Glomerular disorders in diseases classified elsewhere"}
+      - {code: "N10", code_label: "Acute tubulo-interstitial nephritis"}
+      - {code: "N11", code_label: "Chronic tubulo-interstitial nephritis"}
+      - {code: "N12", code_label: "Tubulo-interstitial nephritis, not specified as acute or chronic"}
+      - {code: "N13", code_label: "Obstructive and reflux uropathy"}
+      - {code: "N14", code_label: "Drug- and heavy-metal-induced tubulo-interstitial and tubular conditions"}
+      - {code: "N15", code_label: "Other renal tubulo-interstitial diseases"}
+      - {code: "N16", code_label: "Renal tubulo-interstitial disorders in diseases classified elsewhere"}
+      - {code: "N17", code_label: "Acute renal failure"}
+      - {code: "N18", code_label: "Chronic renal failure"}
+      - {code: "N19", code_label: "Unspecified renal failure"}
+      - {code: "N25", code_label: "Disorders resulting from impaired renal tubular function"}
+      - {code: "N26", code_label: "Unspecified contracted kidney"}
+      - {code: "N27", code_label: "Small kidney of unknown cause"}
+      - {code: "N28", code_label: "Other disorders of kidney and ureter, not elsewhere classified"}
+      - {code: "N29", code_label: "Other disorders of kidney and ureter in diseases classified elsewhere"}
+    reference_ids: [pmid_31085678, ukba, ukb_coding_19]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "N00", code_label: "Acute nephritic syndrome"}
+      - {code: "N01", code_label: "Rapidly progressive nephritic syndrome"}
+      - {code: "N02", code_label: "Recurrent and persistent haematuria"}
+      - {code: "N03", code_label: "Chronic nephritic syndrome"}
+      - {code: "N04", code_label: "Nephrotic syndrome"}
+      - {code: "N05", code_label: "Unspecified nephritic syndrome"}
+      - {code: "N06", code_label: "Isolated proteinuria with specified morphological lesion"}
+      - {code: "N07", code_label: "Hereditary nephropathy, not elsewhere classified"}
+      - {code: "N08", code_label: "Glomerular disorders in diseases classified elsewhere"}
+      - {code: "N10", code_label: "Acute tubulo-interstitial nephritis"}
+      - {code: "N11", code_label: "Chronic tubulo-interstitial nephritis"}
+      - {code: "N12", code_label: "Tubulo-interstitial nephritis, not specified as acute or chronic"}
+      - {code: "N13", code_label: "Obstructive and reflux uropathy"}
+      - {code: "N14", code_label: "Drug- and heavy-metal-induced tubulo-interstitial and tubular conditions"}
+      - {code: "N15", code_label: "Other renal tubulo-interstitial diseases"}
+      - {code: "N16", code_label: "Renal tubulo-interstitial disorders in diseases classified elsewhere"}
+      - {code: "N17", code_label: "Acute renal failure"}
+      - {code: "N18", code_label: "Chronic renal failure"}
+      - {code: "N19", code_label: "Unspecified renal failure"}
+      - {code: "N25", code_label: "Disorders resulting from impaired renal tubular function"}
+      - {code: "N26", code_label: "Unspecified contracted kidney"}
+      - {code: "N27", code_label: "Small kidney of unknown cause"}
+      - {code: "N28", code_label: "Other disorders of kidney and ureter, not elsewhere classified"}
+      - {code: "N29", code_label: "Other disorders of kidney and ureter in diseases classified elsewhere"}
+    reference_ids: [ukba, ukb_coding_19]
+  - branch_id: first_n00
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131998
+    field_provenance: dictionary
+    date_field_id: 131998
+    source_field_id: 131999
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N00", code_label: "Acute nephritic syndrome"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n01
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132000
+    field_provenance: dictionary
+    date_field_id: 132000
+    source_field_id: 132001
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N01", code_label: "Rapidly progressive nephritic syndrome"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n02
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132002
+    field_provenance: dictionary
+    date_field_id: 132002
+    source_field_id: 132003
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N02", code_label: "Recurrent and persistent haematuria"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n03
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132004
+    field_provenance: dictionary
+    date_field_id: 132004
+    source_field_id: 132005
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N03", code_label: "Chronic nephritic syndrome"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n04
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132006
+    field_provenance: dictionary
+    date_field_id: 132006
+    source_field_id: 132007
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N04", code_label: "Nephrotic syndrome"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n05
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132008
+    field_provenance: dictionary
+    date_field_id: 132008
+    source_field_id: 132009
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N05", code_label: "Unspecified nephritic syndrome"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n06
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132010
+    field_provenance: dictionary
+    date_field_id: 132010
+    source_field_id: 132011
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N06", code_label: "Isolated proteinuria with specified morphological lesion"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n07
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132012
+    field_provenance: dictionary
+    date_field_id: 132012
+    source_field_id: 132013
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N07", code_label: "Hereditary nephropathy, not elsewhere classified"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n08
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132014
+    field_provenance: dictionary
+    date_field_id: 132014
+    source_field_id: 132015
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N08", code_label: "Glomerular disorders in diseases classified elsewhere"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n10
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132016
+    field_provenance: dictionary
+    date_field_id: 132016
+    source_field_id: 132017
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N10", code_label: "Acute tubulo-interstitial nephritis"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n11
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132018
+    field_provenance: dictionary
+    date_field_id: 132018
+    source_field_id: 132019
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N11", code_label: "Chronic tubulo-interstitial nephritis"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n12
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132020
+    field_provenance: dictionary
+    date_field_id: 132020
+    source_field_id: 132021
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N12", code_label: "Tubulo-interstitial nephritis, not specified as acute or chronic"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n13
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132022
+    field_provenance: dictionary
+    date_field_id: 132022
+    source_field_id: 132023
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N13", code_label: "Obstructive and reflux uropathy"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n14
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132024
+    field_provenance: dictionary
+    date_field_id: 132024
+    source_field_id: 132025
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N14", code_label: "Drug- and heavy-metal-induced tubulo-interstitial and tubular conditions"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n15
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132026
+    field_provenance: dictionary
+    date_field_id: 132026
+    source_field_id: 132027
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N15", code_label: "Other renal tubulo-interstitial diseases"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n16
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132028
+    field_provenance: dictionary
+    date_field_id: 132028
+    source_field_id: 132029
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N16", code_label: "Renal tubulo-interstitial disorders in diseases classified elsewhere"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n17
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132030
+    field_provenance: dictionary
+    date_field_id: 132030
+    source_field_id: 132031
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N17", code_label: "Acute renal failure"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n18
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132032
+    field_provenance: dictionary
+    date_field_id: 132032
+    source_field_id: 132033
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N18", code_label: "Chronic renal failure"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n19
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132034
+    field_provenance: dictionary
+    date_field_id: 132034
+    source_field_id: 132035
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N19", code_label: "Unspecified renal failure"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n25
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132044
+    field_provenance: dictionary
+    date_field_id: 132044
+    source_field_id: 132045
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N25", code_label: "Disorders resulting from impaired renal tubular function"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n26
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132046
+    field_provenance: dictionary
+    date_field_id: 132046
+    source_field_id: 132047
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N26", code_label: "Unspecified contracted kidney"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n27
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132048
+    field_provenance: dictionary
+    date_field_id: 132048
+    source_field_id: 132049
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N27", code_label: "Small kidney of unknown cause"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n28
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132050
+    field_provenance: dictionary
+    date_field_id: 132050
+    source_field_id: 132051
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N28", code_label: "Other disorders of kidney and ureter, not elsewhere classified"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+  - branch_id: first_n29
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 132052
+    field_provenance: dictionary
+    date_field_id: 132052
+    source_field_id: 132053
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "N29", code_label: "Other disorders of kidney and ureter in diseases classified elsewhere"}
+    reference_ids: [ukba, ukb_mapping, ukb_fo]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_31085678
+    location: "Supplement, selected kidney disease groups, page 4"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Renal_Disease"
+    evidence_role: adaptation
+    notes: "The curated definition combines four ICD-10 groups listed in the supplement (N00-N08, N10-N16, N17-N19 and N25-N29). It includes acute and chronic kidney disease and excludes urinary stones. UKB First Occurrence maps self-report 1468 to G63 and 1607 to N08 (https://biobank.ndph.ox.ac.uk/ukb/refer.cgi?id=11419). Neither is used directly as a self-report criterion."
+  - reference_id: ukb_coding_19
+    location: "ICD10, N00, N01, N02, N03, N04, N05, N06, N07, N08, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N25, N26, N27, N28, N29"
+    evidence_role: coding
+  - reference_id: ukb_mapping
+    location: "Mapping of self-report 1468 and 1607"
+    evidence_role: field_mapping
+  - reference_id: ukb_fo
+    location: "Category 1712, N00, N01, N02, N03, N04, N05, N06, N07, N08, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N25, N26, N27, N28, N29"
+    evidence_role: field_mapping
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://cdn-links.lww.com/permalink/jsn/d/jsn_30_6_2022_12_08_cameronchristie_2018090909_sdc1.pdf#page=4"
+  review_status: reviewed
+  clinical_validation: not_assessed

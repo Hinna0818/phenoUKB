@@ -1,0 +1,111 @@
+metadata:
+  phenotype_id: sepsis
+  definition_id: pomegranate_sepsis
+  source_id: sepsis
+  name: "Septicaemia"
+  group: Infections
+  phenotype_type: disease
+  description: "Septicaemia recorded in hospital or death data or reported at assessment."
+ontologies:
+  DOID: "DOID_0040085"
+  GWAS: "HP_0100806"
+  MESH: "D018805"
+  SNOMED-CT: "91302008"
+  FINNGEN: "AB1_SEPSIS"
+definitions:
+  - branch_id: hospital
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    original_field_id: 41202
+    original_secondary_field_id: 41204
+    field_provenance: package
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code_raw: "A02.1", code: "A021", upstream_event_type: any, upstream_code_label: "Salmonella sepsis"}
+      - {code_raw: "A20.7", code: "A207", upstream_event_type: any}
+      - {code_raw: "A22.7", code: "A227", upstream_event_type: any, upstream_code_label: "Anthrax sepsis"}
+      - {code_raw: "A26.7", code: "A267", upstream_event_type: any, upstream_code_label: "Erysipelothrix sepsis"}
+      - {code_raw: "A32.7", code: "A327", upstream_event_type: any, upstream_code_label: "Listerial sepsis"}
+      - {code_raw: "A39.1", code: "A391", upstream_event_type: any}
+      - {code_raw: "A39.2", code: "A392", upstream_event_type: any}
+      - {code_raw: "A39.3", code: "A393", upstream_event_type: any}
+      - {code_raw: "A39.4", code: "A394", upstream_event_type: any}
+      - {code_raw: "A40", code: "A40", upstream_event_type: any, upstream_code_label: "Streptococcal sepsis"}
+      - {code_raw: "A41", code: "A41", upstream_event_type: any, upstream_code_label: "Other sepsis"}
+      - {code_raw: "A42.7", code: "A427", upstream_event_type: any, upstream_code_label: "Actinomycotic sepsis"}
+      - {code_raw: "B37.7", code: "B377", upstream_event_type: any, upstream_code_label: "Candidal sepsis"}
+      - {code_raw: "P36", code: "P36", upstream_event_type: any}
+    reference_ids: [pomegranate_sepsis, pmid_40634319, ukb_coding_19, ukba_pomegranate]
+  - branch_id: death_registry
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    secondary_field_id: 40002
+    field_provenance: publication
+    date_field_id: 40000
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code_raw: "A02.1", code: "A021", upstream_event_type: any, upstream_code_label: "Salmonella sepsis"}
+      - {code_raw: "A20.7", code: "A207", upstream_event_type: any}
+      - {code_raw: "A22.7", code: "A227", upstream_event_type: any, upstream_code_label: "Anthrax sepsis"}
+      - {code_raw: "A26.7", code: "A267", upstream_event_type: any, upstream_code_label: "Erysipelothrix sepsis"}
+      - {code_raw: "A32.7", code: "A327", upstream_event_type: any, upstream_code_label: "Listerial sepsis"}
+      - {code_raw: "A39.1", code: "A391", upstream_event_type: any}
+      - {code_raw: "A39.2", code: "A392", upstream_event_type: any}
+      - {code_raw: "A39.3", code: "A393", upstream_event_type: any}
+      - {code_raw: "A39.4", code: "A394", upstream_event_type: any}
+      - {code_raw: "A40", code: "A40", upstream_event_type: any, upstream_code_label: "Streptococcal sepsis"}
+      - {code_raw: "A41", code: "A41", upstream_event_type: any, upstream_code_label: "Other sepsis"}
+      - {code_raw: "A42.7", code: "A427", upstream_event_type: any, upstream_code_label: "Actinomycotic sepsis"}
+      - {code_raw: "B37.7", code: "B377", upstream_event_type: any, upstream_code_label: "Candidal sepsis"}
+      - {code_raw: "P36", code: "P36", upstream_event_type: any}
+    reference_ids: [pomegranate_sepsis, pmid_40634319, ukb_coding_19, ukba_pomegranate]
+  - branch_id: self_report
+    data_source: self_report
+    code_system: UKB_Coding6
+    field_id: 20002
+    field_provenance: publication
+    date_field_id: 20008
+    date_type: year
+    match_rule: exact
+    codes:
+      - {code_raw: "1657", code: "1657", upstream_event_type: any}
+    reference_ids: [pomegranate_sepsis, pmid_40634319, ukb_coding_6, ukba_pomegranate]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pomegranate_sepsis
+    location: "algorithms/sepsis.yaml - metadata and definitions for 41202, 41204, 40001, 40002, 20002"
+    evidence_role: code_definition
+  - reference_id: pmid_40634319
+    location: "Torralbo et al. (2025), Methods and linked Pomegranate algorithm sepsis.yaml"
+    evidence_role: code_definition
+  - reference_id: ukb_coding_19
+    location: ICD-10 codes for hospital diagnoses and causes of death
+    evidence_role: coding
+  - reference_id: ukb_coding_6
+    location: "Field 20002 - 1657"
+    evidence_role: coding
+  - reference_id: ukba_pomegranate
+    location: R/catalogs.R - .catalog_to_disease_definition and .catalog_codes_to_pattern
+    evidence_role: adaptation
+    notes: "Use 41270 with 41280 for inpatient records and prefix matching for ICD-10."
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: pomegranate
+  source_version: "f0db06a982b1cd4b15700421c13d30d2c273226a"
+  source_url: https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sepsis.yaml
+  pomegranate:
+    schema_version: "1.2"
+    variable_name: "sepsis"
+    uuid: "ecd214bc-0b19-4057-a3f4-c330df26ebf6"
+    sex: all
+    is_adult: true
+  review_status: reviewed
+  clinical_validation: not_assessed

@@ -1,0 +1,401 @@
+metadata:
+  phenotype_id: bacterial
+  definition_id: pomegranate_bacterial
+  source_id: bacterial
+  name: "Bacterial Diseases (excl TB)"
+  group: Infections
+  phenotype_type: disease
+  description: "Bacterial diseases as grouped by Pomegranate, excluding tuberculosis."
+ontologies:
+  DOID: "DOID_104"
+  GWAS: "EFO_0000771"
+  MESH: "D001424"
+  SNOMED-CT: "87628006"
+  FINNGEN: "AB1_OTHER_BACTERIAL"
+definitions:
+  - branch_id: hospital
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    original_field_id: 41202
+    original_secondary_field_id: 41204
+    field_provenance: package
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code_raw: "A00", code: "A00", upstream_event_type: any}
+      - {code_raw: "A01", code: "A01", upstream_event_type: any}
+      - {code_raw: "A02", code: "A02", upstream_event_type: any, upstream_code_label: "Other salmonella infections"}
+      - {code_raw: "A03", code: "A03", upstream_event_type: any}
+      - {code_raw: "A04", code: "A04", upstream_event_type: any}
+      - {code_raw: "A05", code: "A05", upstream_event_type: any, upstream_code_label: "Other bacterial foodborne intoxications, not elsewhere classified"}
+      - {code_raw: "A20", code: "A20", upstream_event_type: any}
+      - {code_raw: "A21", code: "A21", upstream_event_type: any}
+      - {code_raw: "A22", code: "A22", upstream_event_type: any}
+      - {code_raw: "A23", code: "A23", upstream_event_type: any}
+      - {code_raw: "A24", code: "A24", upstream_event_type: any}
+      - {code_raw: "A25", code: "A25", upstream_event_type: any}
+      - {code_raw: "A26", code: "A26", upstream_event_type: any}
+      - {code_raw: "A27", code: "A27", upstream_event_type: any}
+      - {code_raw: "A28", code: "A28", upstream_event_type: any}
+      - {code_raw: "A30", code: "A30", upstream_event_type: any}
+      - {code_raw: "A31", code: "A31", upstream_event_type: any}
+      - {code_raw: "A32", code: "A32", upstream_event_type: any}
+      - {code_raw: "A35", code: "A35", upstream_event_type: any}
+      - {code_raw: "A36", code: "A36", upstream_event_type: any}
+      - {code_raw: "A37", code: "A37", upstream_event_type: any}
+      - {code_raw: "A38", code: "A38", upstream_event_type: any}
+      - {code_raw: "A39", code: "A39", upstream_event_type: any}
+      - {code_raw: "A40", code: "A40", upstream_event_type: any, upstream_code_label: "Streptococcal sepsis"}
+      - {code_raw: "A41.0", code: "A410", upstream_event_type: any, upstream_code_label: "Sepsis due to Staphylococcus aureus"}
+      - {code_raw: "A41.1", code: "A411", upstream_event_type: any, upstream_code_label: "Sepsis due to other specified staphylococcus"}
+      - {code_raw: "A41.2", code: "A412", upstream_event_type: any, upstream_code_label: "Sepsis due to unspecified staphylococcus"}
+      - {code_raw: "A41.3", code: "A413", upstream_event_type: any, upstream_code_label: "Sepsis due to Haemophilus influenzae"}
+      - {code_raw: "A41.4", code: "A414", upstream_event_type: any, upstream_code_label: "Sepsis due to anaerobes"}
+      - {code_raw: "A41.5", code: "A415", upstream_event_type: any, upstream_code_label: "Sepsis due to other Gram-negative organisms"}
+      - {code_raw: "A42", code: "A42", upstream_event_type: any}
+      - {code_raw: "A43", code: "A43", upstream_event_type: any}
+      - {code_raw: "A44", code: "A44", upstream_event_type: any}
+      - {code_raw: "A46", code: "A46", upstream_event_type: any}
+      - {code_raw: "A48", code: "A48", upstream_event_type: any}
+      - {code_raw: "A49", code: "A49", upstream_event_type: any}
+      - {code_raw: "A50", code: "A50", upstream_event_type: any}
+      - {code_raw: "A51", code: "A51", upstream_event_type: any}
+      - {code_raw: "A52", code: "A52", upstream_event_type: any}
+      - {code_raw: "A53", code: "A53", upstream_event_type: any}
+      - {code_raw: "A54", code: "A54", upstream_event_type: any}
+      - {code_raw: "A55", code: "A55", upstream_event_type: any}
+      - {code_raw: "A56", code: "A56", upstream_event_type: any}
+      - {code_raw: "A57", code: "A57", upstream_event_type: any}
+      - {code_raw: "A58", code: "A58", upstream_event_type: any}
+      - {code_raw: "A65", code: "A65", upstream_event_type: any, upstream_code_label: "Nonvenereal syphilis"}
+      - {code_raw: "A66", code: "A66", upstream_event_type: any}
+      - {code_raw: "A67", code: "A67", upstream_event_type: any}
+      - {code_raw: "A68", code: "A68", upstream_event_type: any}
+      - {code_raw: "A69", code: "A69", upstream_event_type: any}
+      - {code_raw: "A70", code: "A70", upstream_event_type: any}
+      - {code_raw: "A71", code: "A71", upstream_event_type: any}
+      - {code_raw: "A74", code: "A74", upstream_event_type: any}
+      - {code_raw: "A75", code: "A75", upstream_event_type: any}
+      - {code_raw: "A77", code: "A77", upstream_event_type: any}
+      - {code_raw: "A78", code: "A78", upstream_event_type: any}
+      - {code_raw: "A79", code: "A79", upstream_event_type: any}
+      - {code_raw: "B20.1", code: "B201", upstream_event_type: any}
+      - {code_raw: "B92", code: "B92", upstream_event_type: any}
+      - {code_raw: "B94.0", code: "B940", upstream_event_type: any}
+      - {code_raw: "B95", code: "B95", upstream_event_type: any}
+      - {code_raw: "B96", code: "B96", upstream_event_type: any, upstream_code_label: "Other specified bacterial agents as the cause of diseases classified to other chapters"}
+      - {code_raw: "B98.0", code: "B980", upstream_event_type: any}
+      - {code_raw: "B98.1", code: "B981", upstream_event_type: any}
+      - {code_raw: "G00", code: "G00", upstream_event_type: any}
+      - {code_raw: "G01", code: "G01", upstream_event_type: any}
+      - {code_raw: "G04.2", code: "G042", upstream_event_type: any}
+      - {code_raw: "G05.0", code: "G050", upstream_event_type: any}
+      - {code_raw: "H62.0", code: "H620", upstream_event_type: any}
+      - {code_raw: "H67.0", code: "H670", upstream_event_type: any}
+      - {code_raw: "I00", code: "I00", upstream_event_type: any}
+      - {code_raw: "I01", code: "I01", upstream_event_type: any}
+      - {code_raw: "I02", code: "I02", upstream_event_type: any}
+      - {code_raw: "I05", code: "I05", upstream_event_type: any}
+      - {code_raw: "I06", code: "I06", upstream_event_type: any}
+      - {code_raw: "I07", code: "I07", upstream_event_type: any}
+      - {code_raw: "I09", code: "I09", upstream_event_type: any}
+      - {code_raw: "I32.0", code: "I320", upstream_event_type: any}
+      - {code_raw: "I41.0", code: "I410", upstream_event_type: any}
+      - {code_raw: "I98.0", code: "I980", upstream_event_type: any}
+      - {code_raw: "J02.0", code: "J020", upstream_event_type: any}
+      - {code_raw: "J03.0", code: "J030", upstream_event_type: any}
+      - {code_raw: "J13", code: "J13", upstream_event_type: any}
+      - {code_raw: "J14", code: "J14", upstream_event_type: any}
+      - {code_raw: "J15", code: "J15", upstream_event_type: any}
+      - {code_raw: "J16.0", code: "J160", upstream_event_type: any}
+      - {code_raw: "J17.0", code: "J170", upstream_event_type: any}
+      - {code_raw: "J20.0", code: "J200", upstream_event_type: any}
+      - {code_raw: "J20.1", code: "J201", upstream_event_type: any}
+      - {code_raw: "J20.2", code: "J202", upstream_event_type: any}
+      - {code_raw: "J34.0", code: "J340", upstream_event_type: any}
+      - {code_raw: "J36", code: "J36", upstream_event_type: any}
+      - {code_raw: "J39.0", code: "J390", upstream_event_type: any}
+      - {code_raw: "J39.1", code: "J391", upstream_event_type: any}
+      - {code_raw: "J86", code: "J86", upstream_event_type: any}
+      - {code_raw: "K61", code: "K61", upstream_event_type: any}
+      - {code_raw: "K63.0", code: "K630", upstream_event_type: any}
+      - {code_raw: "K67.0", code: "K670", upstream_event_type: any}
+      - {code_raw: "K67.1", code: "K671", upstream_event_type: any}
+      - {code_raw: "L00", code: "L00", upstream_event_type: any}
+      - {code_raw: "L01", code: "L01", upstream_event_type: any}
+      - {code_raw: "L02", code: "L02", upstream_event_type: any}
+      - {code_raw: "L03", code: "L03", upstream_event_type: any}
+      - {code_raw: "L05.0", code: "L050", upstream_event_type: any}
+      - {code_raw: "L08.1", code: "L081", upstream_event_type: any}
+      - {code_raw: "M00.0", code: "M000", upstream_event_type: any}
+      - {code_raw: "M00.1", code: "M001", upstream_event_type: any}
+      - {code_raw: "M00.2", code: "M002", upstream_event_type: any}
+      - {code_raw: "M00.8", code: "M008", upstream_event_type: any}
+      - {code_raw: "M00.9", code: "M009", upstream_event_type: any}
+      - {code_raw: "M01.0", code: "M010", upstream_event_type: any}
+      - {code_raw: "M01.2", code: "M012", upstream_event_type: any}
+      - {code_raw: "M01.3", code: "M013", upstream_event_type: any}
+      - {code_raw: "M03.0", code: "M030", upstream_event_type: any}
+      - {code_raw: "M03.1", code: "M031", upstream_event_type: any}
+      - {code_raw: "M49.1", code: "M491", upstream_event_type: any}
+      - {code_raw: "M49.2", code: "M492", upstream_event_type: any}
+      - {code_raw: "M63.0", code: "M630", upstream_event_type: any}
+      - {code_raw: "M65.0", code: "M650", upstream_event_type: any}
+      - {code_raw: "M65.1", code: "M651", upstream_event_type: any}
+      - {code_raw: "M68.0", code: "M680", upstream_event_type: any}
+      - {code_raw: "M71.0", code: "M710", upstream_event_type: any}
+      - {code_raw: "M71.1", code: "M711", upstream_event_type: any}
+      - {code_raw: "M72.6", code: "M726", upstream_event_type: any}
+      - {code_raw: "M73.1", code: "M731", upstream_event_type: any}
+      - {code_raw: "M86", code: "M86", upstream_event_type: any}
+      - {code_raw: "M90.1", code: "M901", upstream_event_type: any}
+      - {code_raw: "M90.2", code: "M902", upstream_event_type: any}
+      - {code_raw: "N13.6", code: "N136", upstream_event_type: any}
+      - {code_raw: "N15.1", code: "N151", upstream_event_type: any}
+      - {code_raw: "N29.0", code: "N290", upstream_event_type: any}
+      - {code_raw: "N39.0", code: "N390", upstream_event_type: any}
+      - {code_raw: "N41.0", code: "N410", upstream_event_type: any}
+      - {code_raw: "N41.2", code: "N412", upstream_event_type: any}
+      - {code_raw: "N41.3", code: "N413", upstream_event_type: any}
+      - {code_raw: "N43.1", code: "N431", upstream_event_type: any}
+      - {code_raw: "N45", code: "N45", upstream_event_type: any}
+      - {code_raw: "N70", code: "N70", upstream_event_type: any}
+      - {code_raw: "N71", code: "N71", upstream_event_type: any}
+      - {code_raw: "N72", code: "N72", upstream_event_type: any}
+      - {code_raw: "N73", code: "N73", upstream_event_type: any}
+      - {code_raw: "N74.3", code: "N743", upstream_event_type: any}
+      - {code_raw: "N74.4", code: "N744", upstream_event_type: any}
+      - {code_raw: "N74.8", code: "N748", upstream_event_type: any}
+      - {code_raw: "N75.1", code: "N751", upstream_event_type: any}
+      - {code_raw: "P23.1", code: "P231", upstream_event_type: any}
+      - {code_raw: "P23.2", code: "P232", upstream_event_type: any}
+      - {code_raw: "P23.3", code: "P233", upstream_event_type: any}
+      - {code_raw: "P23.4", code: "P234", upstream_event_type: any}
+      - {code_raw: "P23.5", code: "P235", upstream_event_type: any}
+      - {code_raw: "P23.6", code: "P236", upstream_event_type: any}
+      - {code_raw: "P36", code: "P36", upstream_event_type: any}
+      - {code_raw: "P37.2", code: "P372", upstream_event_type: any}
+    reference_ids: [pomegranate_bacterial, pmid_40634319, ukb_coding_19, ukba_pomegranate]
+  - branch_id: death_registry
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    secondary_field_id: 40002
+    field_provenance: publication
+    date_field_id: 40000
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code_raw: "A00", code: "A00", upstream_event_type: any}
+      - {code_raw: "A01", code: "A01", upstream_event_type: any}
+      - {code_raw: "A02", code: "A02", upstream_event_type: any, upstream_code_label: "Other salmonella infections"}
+      - {code_raw: "A03", code: "A03", upstream_event_type: any}
+      - {code_raw: "A04", code: "A04", upstream_event_type: any}
+      - {code_raw: "A05", code: "A05", upstream_event_type: any, upstream_code_label: "Other bacterial foodborne intoxications, not elsewhere classified"}
+      - {code_raw: "A20", code: "A20", upstream_event_type: any}
+      - {code_raw: "A21", code: "A21", upstream_event_type: any}
+      - {code_raw: "A22", code: "A22", upstream_event_type: any}
+      - {code_raw: "A23", code: "A23", upstream_event_type: any}
+      - {code_raw: "A24", code: "A24", upstream_event_type: any}
+      - {code_raw: "A25", code: "A25", upstream_event_type: any}
+      - {code_raw: "A26", code: "A26", upstream_event_type: any}
+      - {code_raw: "A27", code: "A27", upstream_event_type: any}
+      - {code_raw: "A28", code: "A28", upstream_event_type: any}
+      - {code_raw: "A30", code: "A30", upstream_event_type: any}
+      - {code_raw: "A31", code: "A31", upstream_event_type: any}
+      - {code_raw: "A32", code: "A32", upstream_event_type: any}
+      - {code_raw: "A35", code: "A35", upstream_event_type: any}
+      - {code_raw: "A36", code: "A36", upstream_event_type: any}
+      - {code_raw: "A37", code: "A37", upstream_event_type: any}
+      - {code_raw: "A38", code: "A38", upstream_event_type: any}
+      - {code_raw: "A39", code: "A39", upstream_event_type: any}
+      - {code_raw: "A40", code: "A40", upstream_event_type: any, upstream_code_label: "Streptococcal sepsis"}
+      - {code_raw: "A41.0", code: "A410", upstream_event_type: any, upstream_code_label: "Sepsis due to Staphylococcus aureus"}
+      - {code_raw: "A41.1", code: "A411", upstream_event_type: any, upstream_code_label: "Sepsis due to other specified staphylococcus"}
+      - {code_raw: "A41.2", code: "A412", upstream_event_type: any, upstream_code_label: "Sepsis due to unspecified staphylococcus"}
+      - {code_raw: "A41.3", code: "A413", upstream_event_type: any, upstream_code_label: "Sepsis due to Haemophilus influenzae"}
+      - {code_raw: "A41.4", code: "A414", upstream_event_type: any, upstream_code_label: "Sepsis due to anaerobes"}
+      - {code_raw: "A41.5", code: "A415", upstream_event_type: any, upstream_code_label: "Sepsis due to other Gram-negative organisms"}
+      - {code_raw: "A42", code: "A42", upstream_event_type: any}
+      - {code_raw: "A43", code: "A43", upstream_event_type: any}
+      - {code_raw: "A44", code: "A44", upstream_event_type: any}
+      - {code_raw: "A46", code: "A46", upstream_event_type: any}
+      - {code_raw: "A48", code: "A48", upstream_event_type: any}
+      - {code_raw: "A49", code: "A49", upstream_event_type: any}
+      - {code_raw: "A50", code: "A50", upstream_event_type: any}
+      - {code_raw: "A51", code: "A51", upstream_event_type: any}
+      - {code_raw: "A52", code: "A52", upstream_event_type: any}
+      - {code_raw: "A53", code: "A53", upstream_event_type: any}
+      - {code_raw: "A54", code: "A54", upstream_event_type: any}
+      - {code_raw: "A55", code: "A55", upstream_event_type: any}
+      - {code_raw: "A56", code: "A56", upstream_event_type: any}
+      - {code_raw: "A57", code: "A57", upstream_event_type: any}
+      - {code_raw: "A58", code: "A58", upstream_event_type: any}
+      - {code_raw: "A65", code: "A65", upstream_event_type: any, upstream_code_label: "Nonvenereal syphilis"}
+      - {code_raw: "A66", code: "A66", upstream_event_type: any}
+      - {code_raw: "A67", code: "A67", upstream_event_type: any}
+      - {code_raw: "A68", code: "A68", upstream_event_type: any}
+      - {code_raw: "A69", code: "A69", upstream_event_type: any}
+      - {code_raw: "A70", code: "A70", upstream_event_type: any}
+      - {code_raw: "A71", code: "A71", upstream_event_type: any}
+      - {code_raw: "A74", code: "A74", upstream_event_type: any}
+      - {code_raw: "A75", code: "A75", upstream_event_type: any}
+      - {code_raw: "A77", code: "A77", upstream_event_type: any}
+      - {code_raw: "A78", code: "A78", upstream_event_type: any}
+      - {code_raw: "A79", code: "A79", upstream_event_type: any}
+      - {code_raw: "B20.1", code: "B201", upstream_event_type: any}
+      - {code_raw: "B92", code: "B92", upstream_event_type: any}
+      - {code_raw: "B94.0", code: "B940", upstream_event_type: any}
+      - {code_raw: "B95", code: "B95", upstream_event_type: any}
+      - {code_raw: "B96", code: "B96", upstream_event_type: any, upstream_code_label: "Other specified bacterial agents as the cause of diseases classified to other chapters"}
+      - {code_raw: "B98.0", code: "B980", upstream_event_type: any}
+      - {code_raw: "B98.1", code: "B981", upstream_event_type: any}
+      - {code_raw: "G00", code: "G00", upstream_event_type: any}
+      - {code_raw: "G01", code: "G01", upstream_event_type: any}
+      - {code_raw: "G04.2", code: "G042", upstream_event_type: any}
+      - {code_raw: "G05.0", code: "G050", upstream_event_type: any}
+      - {code_raw: "H62.0", code: "H620", upstream_event_type: any}
+      - {code_raw: "H67.0", code: "H670", upstream_event_type: any}
+      - {code_raw: "I00", code: "I00", upstream_event_type: any}
+      - {code_raw: "I01", code: "I01", upstream_event_type: any}
+      - {code_raw: "I02", code: "I02", upstream_event_type: any}
+      - {code_raw: "I05", code: "I05", upstream_event_type: any}
+      - {code_raw: "I06", code: "I06", upstream_event_type: any}
+      - {code_raw: "I07", code: "I07", upstream_event_type: any}
+      - {code_raw: "I09", code: "I09", upstream_event_type: any}
+      - {code_raw: "I32.0", code: "I320", upstream_event_type: any}
+      - {code_raw: "I41.0", code: "I410", upstream_event_type: any}
+      - {code_raw: "I98.0", code: "I980", upstream_event_type: any}
+      - {code_raw: "J02.0", code: "J020", upstream_event_type: any}
+      - {code_raw: "J03.0", code: "J030", upstream_event_type: any}
+      - {code_raw: "J13", code: "J13", upstream_event_type: any}
+      - {code_raw: "J14", code: "J14", upstream_event_type: any}
+      - {code_raw: "J15", code: "J15", upstream_event_type: any}
+      - {code_raw: "J16.0", code: "J160", upstream_event_type: any}
+      - {code_raw: "J17.0", code: "J170", upstream_event_type: any}
+      - {code_raw: "J20.0", code: "J200", upstream_event_type: any}
+      - {code_raw: "J20.1", code: "J201", upstream_event_type: any}
+      - {code_raw: "J20.2", code: "J202", upstream_event_type: any}
+      - {code_raw: "J34.0", code: "J340", upstream_event_type: any}
+      - {code_raw: "J36", code: "J36", upstream_event_type: any}
+      - {code_raw: "J39.0", code: "J390", upstream_event_type: any}
+      - {code_raw: "J39.1", code: "J391", upstream_event_type: any}
+      - {code_raw: "J86", code: "J86", upstream_event_type: any}
+      - {code_raw: "K61", code: "K61", upstream_event_type: any}
+      - {code_raw: "K63.0", code: "K630", upstream_event_type: any}
+      - {code_raw: "K67.0", code: "K670", upstream_event_type: any}
+      - {code_raw: "K67.1", code: "K671", upstream_event_type: any}
+      - {code_raw: "L00", code: "L00", upstream_event_type: any}
+      - {code_raw: "L01", code: "L01", upstream_event_type: any}
+      - {code_raw: "L02", code: "L02", upstream_event_type: any}
+      - {code_raw: "L03", code: "L03", upstream_event_type: any}
+      - {code_raw: "L05.0", code: "L050", upstream_event_type: any}
+      - {code_raw: "L08.1", code: "L081", upstream_event_type: any}
+      - {code_raw: "M00.0", code: "M000", upstream_event_type: any}
+      - {code_raw: "M00.1", code: "M001", upstream_event_type: any}
+      - {code_raw: "M00.2", code: "M002", upstream_event_type: any}
+      - {code_raw: "M00.8", code: "M008", upstream_event_type: any}
+      - {code_raw: "M00.9", code: "M009", upstream_event_type: any}
+      - {code_raw: "M01.0", code: "M010", upstream_event_type: any}
+      - {code_raw: "M01.2", code: "M012", upstream_event_type: any}
+      - {code_raw: "M01.3", code: "M013", upstream_event_type: any}
+      - {code_raw: "M03.0", code: "M030", upstream_event_type: any}
+      - {code_raw: "M03.1", code: "M031", upstream_event_type: any}
+      - {code_raw: "M49.1", code: "M491", upstream_event_type: any}
+      - {code_raw: "M49.2", code: "M492", upstream_event_type: any}
+      - {code_raw: "M63.0", code: "M630", upstream_event_type: any}
+      - {code_raw: "M65.0", code: "M650", upstream_event_type: any}
+      - {code_raw: "M65.1", code: "M651", upstream_event_type: any}
+      - {code_raw: "M68.0", code: "M680", upstream_event_type: any}
+      - {code_raw: "M71.0", code: "M710", upstream_event_type: any}
+      - {code_raw: "M71.1", code: "M711", upstream_event_type: any}
+      - {code_raw: "M72.6", code: "M726", upstream_event_type: any}
+      - {code_raw: "M73.1", code: "M731", upstream_event_type: any}
+      - {code_raw: "M86", code: "M86", upstream_event_type: any}
+      - {code_raw: "M90.1", code: "M901", upstream_event_type: any}
+      - {code_raw: "M90.2", code: "M902", upstream_event_type: any}
+      - {code_raw: "N13.6", code: "N136", upstream_event_type: any}
+      - {code_raw: "N15.1", code: "N151", upstream_event_type: any}
+      - {code_raw: "N29.0", code: "N290", upstream_event_type: any}
+      - {code_raw: "N39.0", code: "N390", upstream_event_type: any}
+      - {code_raw: "N41.0", code: "N410", upstream_event_type: any}
+      - {code_raw: "N41.2", code: "N412", upstream_event_type: any}
+      - {code_raw: "N41.3", code: "N413", upstream_event_type: any}
+      - {code_raw: "N43.1", code: "N431", upstream_event_type: any}
+      - {code_raw: "N45", code: "N45", upstream_event_type: any}
+      - {code_raw: "N70", code: "N70", upstream_event_type: any}
+      - {code_raw: "N71", code: "N71", upstream_event_type: any}
+      - {code_raw: "N72", code: "N72", upstream_event_type: any}
+      - {code_raw: "N73", code: "N73", upstream_event_type: any}
+      - {code_raw: "N74.3", code: "N743", upstream_event_type: any}
+      - {code_raw: "N74.4", code: "N744", upstream_event_type: any}
+      - {code_raw: "N74.8", code: "N748", upstream_event_type: any}
+      - {code_raw: "N75.1", code: "N751", upstream_event_type: any}
+      - {code_raw: "P23.1", code: "P231", upstream_event_type: any}
+      - {code_raw: "P23.2", code: "P232", upstream_event_type: any}
+      - {code_raw: "P23.3", code: "P233", upstream_event_type: any}
+      - {code_raw: "P23.4", code: "P234", upstream_event_type: any}
+      - {code_raw: "P23.5", code: "P235", upstream_event_type: any}
+      - {code_raw: "P23.6", code: "P236", upstream_event_type: any}
+      - {code_raw: "P36", code: "P36", upstream_event_type: any}
+      - {code_raw: "P37.2", code: "P372", upstream_event_type: any}
+    reference_ids: [pomegranate_bacterial, pmid_40634319, ukb_coding_19, ukba_pomegranate]
+  - branch_id: self_report
+    data_source: self_report
+    code_system: UKB_Coding6
+    field_id: 20002
+    field_provenance: publication
+    date_field_id: 20008
+    date_type: year
+    match_rule: exact
+    codes:
+      - {code_raw: "1577", code: "1577", upstream_event_type: any}
+      - {code_raw: "1574", code: "1574", upstream_event_type: any}
+      - {code_raw: "1678", code: "1678", upstream_event_type: any}
+      - {code_raw: "1566", code: "1566", upstream_event_type: any}
+      - {code_raw: "1498", code: "1498", upstream_event_type: any}
+      - {code_raw: "1557", code: "1557", upstream_event_type: any}
+      - {code_raw: "1572", code: "1572", upstream_event_type: any}
+      - {code_raw: "1677", code: "1677", upstream_event_type: any}
+      - {code_raw: "1657", code: "1657", upstream_event_type: any}
+      - {code_raw: "1442", code: "1442", upstream_event_type: any}
+      - {code_raw: "1479", code: "1479", upstream_event_type: any}
+      - {code_raw: "1625", code: "1625", upstream_event_type: any}
+      - {code_raw: "1308", code: "1308", upstream_event_type: any}
+    reference_ids: [pomegranate_bacterial, pmid_40634319, ukb_coding_6, ukba_pomegranate]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pomegranate_bacterial
+    location: "algorithms/bacterial.yaml - metadata and definitions for 41202, 41204, 40001, 40002, 20002"
+    evidence_role: code_definition
+  - reference_id: pmid_40634319
+    location: "Torralbo et al. (2025), Methods and linked Pomegranate algorithm bacterial.yaml"
+    evidence_role: code_definition
+  - reference_id: ukb_coding_19
+    location: ICD-10 codes for hospital diagnoses and causes of death
+    evidence_role: coding
+  - reference_id: ukb_coding_6
+    location: "Field 20002 - 1577, 1574, 1678, 1566, 1498, 1557, 1572, 1677, 1657, 1442, 1479, 1625, 1308"
+    evidence_role: coding
+  - reference_id: ukba_pomegranate
+    location: R/catalogs.R - .catalog_to_disease_definition and .catalog_codes_to_pattern
+    evidence_role: adaptation
+    notes: "Use 41270 with 41280 for inpatient records and prefix matching for ICD-10."
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: pomegranate
+  source_version: "f0db06a982b1cd4b15700421c13d30d2c273226a"
+  source_url: https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/bacterial.yaml
+  pomegranate:
+    schema_version: "1.2"
+    variable_name: "bacterial"
+    uuid: "3806fc49-4977-4d25-b5fd-a94dc0d0ce1f"
+    sex: all
+    is_adult: true
+  review_status: reviewed
+  clinical_validation: not_assessed

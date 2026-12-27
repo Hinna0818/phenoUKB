@@ -1,0 +1,214 @@
+metadata:
+  phenotype_id: thyroid_disorders
+  definition_id: curated_thyroid_disorders
+  source_id: Thyroid_Disorders
+  name: "Thyroid Disorders"
+  group: Endocrine and metabolic
+  phenotype_type: disease
+  description: "Thyroid Disorders identified from hospital diagnoses, death certificates, self-report or first reports."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "E00", code_label: "Congenital iodine-deficiency syndrome"}
+      - {code: "E01", code_label: "Iodine-deficiency-related thyroid disorders and allied conditions"}
+      - {code: "E02", code_label: "Subclinical iodine-deficiency hypothyroidism"}
+      - {code: "E03", code_label: "Other hypothyroidism"}
+      - {code: "E04", code_label: "Other non-toxic goitre"}
+      - {code: "E05", code_label: "Thyrotoxicosis [hyperthyroidism]"}
+      - {code: "E06", code_label: "Thyroiditis"}
+      - {code: "E07", code_label: "Other disorders of thyroid"}
+    reference_ids: [pmid_39297800, ukba, ukb_coding_19]
+  - branch_id: icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: dictionary
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "240", code_label: "Simple and unspecified goitre"}
+      - {code: "241", code_label: "Nontoxic nodular goitre"}
+      - {code: "242", code_label: "Thyrotoxicosis with or without goitre"}
+      - {code: "243", code_label: "Congenital hypothyroidism"}
+      - {code: "2442", code_label: "Iodine hypothyroidism"}
+      - {code: "2443", code_label: "Other iatrogenic hypothyroidism"}
+      - {code: "2448", code_label: "Other specified acquired hypothyroidism"}
+      - {code: "2449", code_label: "Unspecified hypothyroidism"}
+      - {code: "245", code_label: "Thyroiditis"}
+      - {code: "246", code_label: "Other disorders of thyroid"}
+    reference_ids: [ukba, ukb_coding_1836, ukb_coding_87]
+  - branch_id: sr
+    data_source: self_report
+    code_system: UKB_Coding6
+    field_id: 20002
+    field_provenance: dictionary
+    date_field_id: 20008
+    date_type: year
+    match_rule: exact
+    codes:
+      - {code: "1224", code_label: "thyroid problem (not cancer)"}
+      - {code: "1225", code_label: "hyperthyroidism/thyrotoxicosis"}
+      - {code: "1226", code_label: "hypothyroidism/myxoedema"}
+      - {code: "1428", code_label: "thyroiditis"}
+      - {code: "1522", code_label: "grave's disease"}
+      - {code: "1610", code_label: "thyroid goitre"}
+    reference_ids: [ukba, ukb_coding_609, ukb_coding_6]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "E00", code_label: "Congenital iodine-deficiency syndrome"}
+      - {code: "E01", code_label: "Iodine-deficiency-related thyroid disorders and allied conditions"}
+      - {code: "E02", code_label: "Subclinical iodine-deficiency hypothyroidism"}
+      - {code: "E03", code_label: "Other hypothyroidism"}
+      - {code: "E04", code_label: "Other non-toxic goitre"}
+      - {code: "E05", code_label: "Thyrotoxicosis [hyperthyroidism]"}
+      - {code: "E06", code_label: "Thyroiditis"}
+      - {code: "E07", code_label: "Other disorders of thyroid"}
+    reference_ids: [ukba, ukb_coding_19]
+  - branch_id: first_e00
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 130690
+    field_provenance: dictionary
+    date_field_id: 130690
+    source_field_id: 130691
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "E00", code_label: "Congenital iodine-deficiency syndrome"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_e01
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 130692
+    field_provenance: dictionary
+    date_field_id: 130692
+    source_field_id: 130693
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "E01", code_label: "Iodine-deficiency-related thyroid disorders and allied conditions"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_e02
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 130694
+    field_provenance: dictionary
+    date_field_id: 130694
+    source_field_id: 130695
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "E02", code_label: "Subclinical iodine-deficiency hypothyroidism"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_e03
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 130696
+    field_provenance: dictionary
+    date_field_id: 130696
+    source_field_id: 130697
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "E03", code_label: "Other hypothyroidism"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_e04
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 130698
+    field_provenance: dictionary
+    date_field_id: 130698
+    source_field_id: 130699
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "E04", code_label: "Other non-toxic goitre"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_e05
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 130700
+    field_provenance: dictionary
+    date_field_id: 130700
+    source_field_id: 130701
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "E05", code_label: "Thyrotoxicosis [hyperthyroidism]"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_e06
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 130702
+    field_provenance: dictionary
+    date_field_id: 130702
+    source_field_id: 130703
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "E06", code_label: "Thyroiditis"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_e07
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 130704
+    field_provenance: dictionary
+    date_field_id: 130704
+    source_field_id: 130705
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "E07", code_label: "Other disorders of thyroid"}
+    reference_ids: [ukba, ukb_fo]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_39297800
+    location: "Supplementary Table 7, item 25"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Thyroid_Disorders"
+    evidence_role: adaptation
+    notes: "Zhang et al., Supplementary Table 7, item 25. Includes E00-E07 and self-reports 1224, 1225, 1226, 1428, 1522 and 1610 (https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=609). Radioablation alone (1228) does not qualify. The curated definition uses ICD-9 240-246 except 244.0 and 244.1, which UKB maps to E89 (https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=1836&nl=1)."
+  - reference_id: ukb_coding_19
+    location: "ICD10, E00, E01, E02, E03, E04, E05, E06, E07"
+    evidence_role: coding
+  - reference_id: ukb_coding_1836
+    location: "244.0 and 244.1 map to E89"
+    evidence_role: field_mapping
+  - reference_id: ukb_coding_87
+    location: "ICD9, 240, 241, 242, 243, 2442, 2443, 2448, 2449, 245, 246"
+    evidence_role: coding
+  - reference_id: ukb_coding_609
+    location: "Self-report to ICD-10 mappings"
+    evidence_role: field_mapping
+  - reference_id: ukb_coding_6
+    location: "Field 20002, 1224, 1225, 1226, 1428, 1522, 1610"
+    evidence_role: coding
+  - reference_id: ukb_fo
+    location: "Category 1712, E00, E01, E02, E03, E04, E05, E06, E07"
+    evidence_role: field_mapping
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://www.rsc.org/suppdata/d4/fo/d4fo03761h/d4fo03761h1.pdf#page=17"
+  review_status: reviewed
+  clinical_validation: not_assessed

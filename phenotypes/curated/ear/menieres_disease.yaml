@@ -1,0 +1,81 @@
+metadata:
+  phenotype_id: menieres_disease
+  definition_id: curated_menieres_disease
+  source_id: Menieres_Disease
+  name: "Meniere's Disease"
+  group: Ear and mastoid process
+  phenotype_type: disease
+  description: "Meniere's Disease identified from hospital diagnoses, death certificates or self-report."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "H810", code_label: "Meniere's disease"}
+    reference_ids: [ukba, ukb_coding_19]
+  - branch_id: icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: dictionary
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "3860", code_label: "Meniere's disease"}
+    reference_ids: [ukba, ukb_coding_87]
+  - branch_id: sr
+    data_source: self_report
+    code_system: UKB_Coding6
+    field_id: 20002
+    field_provenance: dictionary
+    date_field_id: 20008
+    date_type: year
+    match_rule: exact
+    codes:
+      - {code: "1421", code_label: "meniere's disease"}
+    reference_ids: [pmid_42302782, ukba, ukb_coding_6]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "H810", code_label: "Meniere's disease"}
+    reference_ids: [ukba, ukb_coding_19]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_42302782
+    location: "Pan-UKB self-report code 1421"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Menieres_Disease"
+    evidence_role: adaptation
+    notes: "Shi et al. used self-report 1421 in Pan-UKB. UKB Codings 19 and 87 identify Meniere's disease as H81.0 and ICD-9 386.0. First Occurrence field 131252 covers all H81 vestibular disorders and is excluded (https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=131252)."
+  - reference_id: ukb_coding_19
+    location: "ICD10, H810"
+    evidence_role: coding
+  - reference_id: ukb_coding_87
+    location: "ICD9, 3860"
+    evidence_role: coding
+  - reference_id: ukb_coding_6
+    location: "Field 20002, 1421"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13393102/"
+  review_status: reviewed
+  clinical_validation: not_assessed

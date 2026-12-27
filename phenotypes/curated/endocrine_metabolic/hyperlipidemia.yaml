@@ -1,0 +1,98 @@
+metadata:
+  phenotype_id: hyperlipidemia
+  definition_id: curated_hyperlipidemia
+  source_id: Hyperlipidemia
+  name: "Hyperlipidemia/High Cholesterol"
+  group: Endocrine and metabolic
+  phenotype_type: disease
+  description: "Hyperlipidemia/High Cholesterol identified from hospital diagnoses, death certificates or self-report."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "E780", code_label: "Pure hypercholesterolaemia"}
+      - {code: "E781", code_label: "Pure hyperglyceridaemia"}
+      - {code: "E782", code_label: "Mixed hyperlipidaemia"}
+      - {code: "E783", code_label: "Hyperchylomicronaemia"}
+      - {code: "E784", code_label: "Other hyperlipidaemia"}
+      - {code: "E785", code_label: "Hyperlipidaemia, unspecified"}
+    reference_ids: [pmid_36634978, ukba, ukb_coding_19]
+  - branch_id: icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: dictionary
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "2720", code_label: "Pure hypercholesterolaemia"}
+      - {code: "2721", code_label: "Pure hyperglyceridaemia"}
+      - {code: "2722", code_label: "Mixed hyperlipidaemia"}
+      - {code: "2723", code_label: "Hyperchylomicronaemia"}
+      - {code: "2724", code_label: "Other and unspecified hyperlipidaemia"}
+    reference_ids: [ukba, pmid_18215293, ukb_coding_87]
+  - branch_id: sr
+    data_source: self_report
+    code_system: UKB_Coding6
+    field_id: 20002
+    field_provenance: dictionary
+    date_field_id: 20008
+    date_type: year
+    match_rule: exact
+    codes:
+      - {code: "1473", code_label: "high cholesterol"}
+    reference_ids: [ukba, ukb_coding_6]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "E780", code_label: "Pure hypercholesterolaemia"}
+      - {code: "E781", code_label: "Pure hyperglyceridaemia"}
+      - {code: "E782", code_label: "Mixed hyperlipidaemia"}
+      - {code: "E783", code_label: "Hyperchylomicronaemia"}
+      - {code: "E784", code_label: "Other hyperlipidaemia"}
+      - {code: "E785", code_label: "Hyperlipidaemia, unspecified"}
+    reference_ids: [ukba, ukb_coding_19]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_36634978
+    location: "Supplementary Table 2, hyperlipidaemia"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Hyperlipidemia"
+    evidence_role: adaptation
+    notes: "Supplementary Table 2, E78.0 to E78.5. ICD-9 2720 to 2724 follow Southern et al. (https://pmc.ncbi.nlm.nih.gov/articles/PMC2244639/). The broader E78 first occurrence field is excluded (https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=130814)."
+  - reference_id: ukb_coding_19
+    location: "ICD10, E780, E781, E782, E783, E784, E785"
+    evidence_role: coding
+  - reference_id: pmid_18215293
+    location: "Hyperlipidaemia codes 2720–2724"
+    evidence_role: code_definition
+  - reference_id: ukb_coding_87
+    location: "ICD9, 2720, 2721, 2722, 2723, 2724"
+    evidence_role: coding
+  - reference_id: ukb_coding_6
+    location: "Field 20002, 1473"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://drc.bmj.com/content/bmjdrc/11/1/e003075/DC1/embed/inline-supplementary-material-1.pdf#page=2"
+  review_status: reviewed
+  clinical_validation: not_assessed

@@ -1,0 +1,70 @@
+metadata:
+  phenotype_id: mace
+  definition_id: curated_mace
+  source_id: MACE
+  name: "Major Adverse Cardiovascular Events"
+  group: Cardiovascular
+  phenotype_type: composite
+  description: "Study-specific M_MACE list including G45 and I25. Contributory causes of death qualify."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "G45", code_label: "Transient cerebral ischaemic attacks and related syndromes"}
+      - {code: "I21", code_label: "Acute myocardial infarction"}
+      - {code: "I22", code_label: "Subsequent myocardial infarction"}
+      - {code: "I23", code_label: "Certain current complications following acute myocardial infarction"}
+      - {code: "I24", code_label: "Other acute ischaemic heart diseases"}
+      - {code: "I25", code_label: "Chronic ischaemic heart disease"}
+      - {code: "I63", code_label: "Cerebral infarction"}
+      - {code: "I64", code_label: "Stroke, not specified as haemorrhage or infarction"}
+    reference_ids: [pmid_36138150, ukba, mace_notebook, ukb_coding_19]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "G45", code_label: "Transient cerebral ischaemic attacks and related syndromes"}
+      - {code: "I21", code_label: "Acute myocardial infarction"}
+      - {code: "I22", code_label: "Subsequent myocardial infarction"}
+      - {code: "I23", code_label: "Certain current complications following acute myocardial infarction"}
+      - {code: "I24", code_label: "Other acute ischaemic heart diseases"}
+      - {code: "I25", code_label: "Chronic ischaemic heart disease"}
+      - {code: "I63", code_label: "Cerebral infarction"}
+      - {code: "I64", code_label: "Stroke, not specified as haemorrhage or infarction"}
+    reference_ids: [ukba, ukb_coding_19]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_36138150
+    location: "Clinical endpoints, M_MACE"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, MACE"
+    evidence_role: adaptation
+    notes: "Study-specific M_MACE ICD-10 list including G45 and I25 (https://github.com/thbuerg/MetabolomicsCommonDiseases/blob/78179fb9c7a2d3b5150aa189433089d2f1491124/analysis/preprocessing/2_preprocessing_clinical_endpoints.ipynb#L299). Package defaults retain contributory causes and the package follow-up rules."
+  - reference_id: mace_notebook
+    location: "M_MACE, line 299"
+    evidence_role: code_definition
+  - reference_id: ukb_coding_19
+    location: "ICD10, G45, I21, I22, I23, I24, I25, I63, I64"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://doi.org/10.1038/s41591-022-01980-3"
+  review_status: reviewed
+  clinical_validation: not_assessed

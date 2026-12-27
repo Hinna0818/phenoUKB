@@ -1,0 +1,126 @@
+metadata:
+  phenotype_id: asthma
+  definition_id: curated_asthma
+  source_id: Asthma
+  name: "Asthma"
+  group: Respiratory
+  phenotype_type: disease
+  description: "Asthma identified from hospital diagnoses, death certificates, self-report, first reports or the UKB algorithm."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "J45", code_label: "Asthma"}
+      - {code: "J46", code_label: "Status asthmaticus"}
+    reference_ids: [pmid_32296059, ukba, ukb_coding_19]
+  - branch_id: icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: dictionary
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "493", code_label: "Asthma"}
+    reference_ids: [ukba, ukb_coding_87]
+  - branch_id: sr
+    data_source: self_report
+    code_system: UKB_Coding6
+    field_id: 20002
+    field_provenance: dictionary
+    date_field_id: 20008
+    date_type: year
+    match_rule: exact
+    codes:
+      - {code: "1111", code_label: "asthma"}
+    reference_ids: [ukba, ukb_coding_6]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "J45", code_label: "Asthma"}
+      - {code: "J46", code_label: "Status asthmaticus"}
+    reference_ids: [ukba, ukb_coding_19]
+  - branch_id: algo
+    data_source: algorithm
+    code_system: UKB_Algorithm
+    field_id: 42014
+    field_provenance: dictionary
+    date_field_id: 42014
+    source_field_id: 42015
+    date_type: date
+    match_rule: field
+    reference_ids: [ukba, ukb_algo, ukb_coding_300]
+  - branch_id: first_j45
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131494
+    field_provenance: dictionary
+    date_field_id: 131494
+    source_field_id: 131495
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "J45", code_label: "Asthma"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_j46
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131496
+    field_provenance: dictionary
+    date_field_id: 131496
+    source_field_id: 131497
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "J46", code_label: "Status asthmaticus"}
+    reference_ids: [ukba, ukb_fo]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_32296059
+    location: "Asthma case ascertainment"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Asthma"
+    evidence_role: adaptation
+    notes: "UKB Resource 460, Table 1. Includes asthma and status asthmaticus (J45, J46, ICD-9 493 and self-report 1111). The optional UKB algorithm uses 42014/42015. Han et al. also used field 6152, which the curated definition omits (https://doi.org/10.1038/s41467-020-15649-3)."
+  - reference_id: ukb_coding_19
+    location: "ICD10, J45, J46"
+    evidence_role: coding
+  - reference_id: ukb_coding_87
+    location: "ICD9, 493"
+    evidence_role: coding
+  - reference_id: ukb_coding_6
+    location: "Field 20002, 1111"
+    evidence_role: coding
+  - reference_id: ukb_algo
+    location: "Resource 460, Table 1, page 10"
+    evidence_role: field_mapping
+  - reference_id: ukb_coding_300
+    location: "Report source field 42015"
+    evidence_role: coding
+  - reference_id: ukb_fo
+    location: "Category 1712, J45, J46"
+    evidence_role: field_mapping
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://biobank.ndph.ox.ac.uk/showcase/ukb/docs/alg_outcome_main.pdf#page=10"
+  review_status: reviewed
+  clinical_validation: not_assessed

@@ -1,0 +1,233 @@
+metadata:
+  phenotype_id: psoriasis_eczema
+  definition_id: curated_psoriasis_eczema
+  source_id: Psoriasis_Eczema
+  name: "Psoriasis or Eczema"
+  group: Skin and subcutaneous tissue
+  phenotype_type: composite
+  description: "Psoriasis or Eczema identified from hospital diagnoses, death certificates, self-report or first reports."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "L20", code_label: "Atopic dermatitis"}
+      - {code: "L21", code_label: "Seborrhoeic dermatitis"}
+      - {code: "L22", code_label: "Diaper [napkin] dermatitis"}
+      - {code: "L23", code_label: "Allergic contact dermatitis"}
+      - {code: "L24", code_label: "Irritant contact dermatitis"}
+      - {code: "L25", code_label: "Unspecified contact dermatitis"}
+      - {code: "L26", code_label: "Exfoliative dermatitis"}
+      - {code: "L27", code_label: "Dermatitis due to substances taken internally"}
+      - {code: "L30", code_label: "Other dermatitis"}
+      - {code: "L40", code_label: "Psoriasis"}
+    reference_ids: [pmid_36889910, ukba, ukb_coding_19]
+  - branch_id: icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: dictionary
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "691", code_label: "Atopic dermatitis and related conditions"}
+      - {code: "692", code_label: "Contact dermatitis and other eczema"}
+      - {code: "693", code_label: "Dermatitis due to substances taken internally"}
+      - {code: "6960", code_label: "Psoriatic arthropathy"}
+      - {code: "6961", code_label: "Other psoriasis"}
+      - {code: "6968", code_label: "Other specified psoriasis and similar disorders"}
+    reference_ids: [ukba, ukb_coding_87]
+  - branch_id: sr
+    data_source: self_report
+    code_system: UKB_Coding6
+    field_id: 20002
+    field_provenance: dictionary
+    date_field_id: 20008
+    date_type: year
+    match_rule: exact
+    codes:
+      - {code: "1452", code_label: "eczema/dermatitis"}
+      - {code: "1453", code_label: "psoriasis"}
+      - {code: "1669", code_label: "contact dermatitis"}
+      - {code: "1477", code_label: "psoriatic arthropathy"}
+    reference_ids: [ukba, ukb_coding_609, ukb_coding_6]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "L20", code_label: "Atopic dermatitis"}
+      - {code: "L21", code_label: "Seborrhoeic dermatitis"}
+      - {code: "L22", code_label: "Diaper [napkin] dermatitis"}
+      - {code: "L23", code_label: "Allergic contact dermatitis"}
+      - {code: "L24", code_label: "Irritant contact dermatitis"}
+      - {code: "L25", code_label: "Unspecified contact dermatitis"}
+      - {code: "L26", code_label: "Exfoliative dermatitis"}
+      - {code: "L27", code_label: "Dermatitis due to substances taken internally"}
+      - {code: "L30", code_label: "Other dermatitis"}
+      - {code: "L40", code_label: "Psoriasis"}
+    reference_ids: [ukba, ukb_coding_19]
+  - branch_id: first_l20
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131720
+    field_provenance: dictionary
+    date_field_id: 131720
+    source_field_id: 131721
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "L20", code_label: "Atopic dermatitis"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_l21
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131722
+    field_provenance: dictionary
+    date_field_id: 131722
+    source_field_id: 131723
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "L21", code_label: "Seborrhoeic dermatitis"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_l22
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131724
+    field_provenance: dictionary
+    date_field_id: 131724
+    source_field_id: 131725
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "L22", code_label: "Diaper [napkin] dermatitis"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_l23
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131726
+    field_provenance: dictionary
+    date_field_id: 131726
+    source_field_id: 131727
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "L23", code_label: "Allergic contact dermatitis"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_l24
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131728
+    field_provenance: dictionary
+    date_field_id: 131728
+    source_field_id: 131729
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "L24", code_label: "Irritant contact dermatitis"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_l25
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131730
+    field_provenance: dictionary
+    date_field_id: 131730
+    source_field_id: 131731
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "L25", code_label: "Unspecified contact dermatitis"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_l26
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131732
+    field_provenance: dictionary
+    date_field_id: 131732
+    source_field_id: 131733
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "L26", code_label: "Exfoliative dermatitis"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_l27
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131734
+    field_provenance: dictionary
+    date_field_id: 131734
+    source_field_id: 131735
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "L27", code_label: "Dermatitis due to substances taken internally"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_l30
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131740
+    field_provenance: dictionary
+    date_field_id: 131740
+    source_field_id: 131741
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "L30", code_label: "Other dermatitis"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_l40
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131742
+    field_provenance: dictionary
+    date_field_id: 131742
+    source_field_id: 131743
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "L40", code_label: "Psoriasis"}
+    reference_ids: [ukba, ukb_fo]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_36889910
+    location: "Supplementary Table ST1, psoriasis and eczema"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Psoriasis_Eczema"
+    evidence_role: adaptation
+    notes: "Adapted from Supplementary Table ST1 (L20-L30 and L40). The curated definition omits L28 and L29 and excludes parapsoriasis (L41). It uses ICD-9 691-693, 6960, 6961 and 6968. Self-reports include dermatitis, psoriasis, contact dermatitis and psoriatic arthropathy (https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=609)."
+  - reference_id: ukb_coding_19
+    location: "ICD10, L20, L21, L22, L23, L24, L25, L26, L27, L30, L40"
+    evidence_role: coding
+  - reference_id: ukb_coding_87
+    location: "ICD9, 691, 692, 693, 6960, 6961, 6968"
+    evidence_role: coding
+  - reference_id: ukb_coding_609
+    location: "Self-report to ICD-10 mappings"
+    evidence_role: field_mapping
+  - reference_id: ukb_coding_6
+    location: "Field 20002, 1452, 1453, 1669, 1477"
+    evidence_role: coding
+  - reference_id: ukb_fo
+    location: "Category 1712, L20, L21, L22, L23, L24, L25, L26, L27, L30, L40"
+    evidence_role: field_mapping
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://jech.bmj.com/content/jech/77/5/285/DC1/embed/inline-supplementary-material-1.pdf?download=true#page=5"
+  review_status: reviewed
+  clinical_validation: not_assessed

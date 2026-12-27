@@ -1,0 +1,40 @@
+metadata:
+  phenotype_id: motor_neurone_disease
+  definition_id: curated_motor_neurone_disease
+  source_id: Motor_Neurone_Disease
+  name: "Motor Neurone Disease"
+  group: Neurological
+  phenotype_type: disease
+  description: "UK Biobank algorithm only. Use date field 42028 and report source 42029."
+definitions:
+  - branch_id: algo
+    data_source: algorithm
+    code_system: UKB_Algorithm
+    field_id: 42028
+    field_provenance: dictionary
+    date_field_id: 42028
+    source_field_id: 42029
+    date_type: date
+    match_rule: field
+    reference_ids: [ukb_algo, ukba, ukb_coding_300]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: ukb_algo
+    location: "UKB motor neurone disease, first report date 42028 and source 42029. Resource 460 v2.0, p. 19, MND code list"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Motor_Neurone_Disease"
+    evidence_role: adaptation
+    notes: "UKB motor neurone disease, first report date 42028 and source 42029. Resource 460 v2.0, p. 19, MND code list (https://biobank.ndph.ox.ac.uk/showcase/ukb/docs/alg_outcome_main.pdf#page=19)."
+  - reference_id: ukb_coding_300
+    location: "Report source field 42029"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=42028"
+  review_status: reviewed
+  clinical_validation: not_assessed

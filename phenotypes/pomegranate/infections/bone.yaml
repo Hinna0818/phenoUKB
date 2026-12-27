@@ -1,0 +1,118 @@
+metadata:
+  phenotype_id: bone
+  definition_id: pomegranate_bone
+  source_id: bone
+  name: "Infection of bones and joints"
+  group: Infections
+  phenotype_type: disease
+  description: "Infection of bones and joints recorded in hospital or death data or reported at assessment."
+ontologies:
+  MESH: "D001850"
+  SNOMED-CT: "312154004"
+definitions:
+  - branch_id: hospital
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    original_field_id: 41202
+    original_secondary_field_id: 41204
+    field_provenance: package
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code_raw: "A18.0", code: "A180", upstream_event_type: any}
+      - {code_raw: "A54.4", code: "A544", upstream_event_type: any}
+      - {code_raw: "B45.3", code: "B453", upstream_event_type: any}
+      - {code_raw: "B67.2", code: "B672", upstream_event_type: any}
+      - {code_raw: "B90.2", code: "B902", upstream_event_type: any}
+      - {code_raw: "M00", code: "M00", upstream_event_type: any}
+      - {code_raw: "M01", code: "M01", upstream_event_type: any}
+      - {code_raw: "M46.2", code: "M462", upstream_event_type: any}
+      - {code_raw: "M46.3", code: "M463", upstream_event_type: any, upstream_code_label: "Infection of intervertebral disc (pyogenic)"}
+      - {code_raw: "M46.4", code: "M464", upstream_event_type: any}
+      - {code_raw: "M46.5", code: "M465", upstream_event_type: any}
+      - {code_raw: "M49.0", code: "M490", upstream_event_type: any}
+      - {code_raw: "M49.1", code: "M491", upstream_event_type: any}
+      - {code_raw: "M49.2", code: "M492", upstream_event_type: any}
+      - {code_raw: "M49.3", code: "M493", upstream_event_type: any}
+      - {code_raw: "M86", code: "M86", upstream_event_type: any}
+      - {code_raw: "M90.0", code: "M900", upstream_event_type: any}
+      - {code_raw: "M90.1", code: "M901", upstream_event_type: any}
+      - {code_raw: "M90.2", code: "M902", upstream_event_type: any}
+    reference_ids: [pomegranate_bone, pmid_40634319, ukb_coding_19, ukba_pomegranate]
+  - branch_id: death_registry
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    secondary_field_id: 40002
+    field_provenance: publication
+    date_field_id: 40000
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code_raw: "A18.0", code: "A180", upstream_event_type: any}
+      - {code_raw: "A54.4", code: "A544", upstream_event_type: any}
+      - {code_raw: "B45.3", code: "B453", upstream_event_type: any}
+      - {code_raw: "B67.2", code: "B672", upstream_event_type: any}
+      - {code_raw: "B90.2", code: "B902", upstream_event_type: any}
+      - {code_raw: "M00", code: "M00", upstream_event_type: any}
+      - {code_raw: "M01", code: "M01", upstream_event_type: any}
+      - {code_raw: "M46.2", code: "M462", upstream_event_type: any}
+      - {code_raw: "M46.3", code: "M463", upstream_event_type: any, upstream_code_label: "Infection of intervertebral disc (pyogenic)"}
+      - {code_raw: "M46.4", code: "M464", upstream_event_type: any}
+      - {code_raw: "M46.5", code: "M465", upstream_event_type: any}
+      - {code_raw: "M49.0", code: "M490", upstream_event_type: any}
+      - {code_raw: "M49.1", code: "M491", upstream_event_type: any}
+      - {code_raw: "M49.2", code: "M492", upstream_event_type: any}
+      - {code_raw: "M49.3", code: "M493", upstream_event_type: any}
+      - {code_raw: "M86", code: "M86", upstream_event_type: any}
+      - {code_raw: "M90.0", code: "M900", upstream_event_type: any}
+      - {code_raw: "M90.1", code: "M901", upstream_event_type: any}
+      - {code_raw: "M90.2", code: "M902", upstream_event_type: any}
+    reference_ids: [pomegranate_bone, pmid_40634319, ukb_coding_19, ukba_pomegranate]
+  - branch_id: self_report
+    data_source: self_report
+    code_system: UKB_Coding6
+    field_id: 20002
+    field_provenance: publication
+    date_field_id: 20008
+    date_type: year
+    match_rule: exact
+    codes:
+      - {code_raw: "1308", code: "1308", upstream_event_type: any}
+    reference_ids: [pomegranate_bone, pmid_40634319, ukb_coding_6, ukba_pomegranate]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pomegranate_bone
+    location: "algorithms/bone.yaml - metadata and definitions for 41202, 41204, 40001, 40002, 20002"
+    evidence_role: code_definition
+  - reference_id: pmid_40634319
+    location: "Torralbo et al. (2025), Methods and linked Pomegranate algorithm bone.yaml"
+    evidence_role: code_definition
+  - reference_id: ukb_coding_19
+    location: ICD-10 codes for hospital diagnoses and causes of death
+    evidence_role: coding
+  - reference_id: ukb_coding_6
+    location: "Field 20002 - 1308"
+    evidence_role: coding
+  - reference_id: ukba_pomegranate
+    location: R/catalogs.R - .catalog_to_disease_definition and .catalog_codes_to_pattern
+    evidence_role: adaptation
+    notes: "Use 41270 with 41280 for inpatient records and prefix matching for ICD-10."
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: pomegranate
+  source_version: "f0db06a982b1cd4b15700421c13d30d2c273226a"
+  source_url: https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/bone.yaml
+  pomegranate:
+    schema_version: "1.2"
+    variable_name: "bone"
+    uuid: "3181fd9c-fdd9-4024-9013-f5f3c6337a35"
+    sex: all
+    is_adult: true
+  review_status: reviewed
+  clinical_validation: not_assessed

@@ -1,0 +1,101 @@
+metadata:
+  phenotype_id: oth_gu
+  definition_id: pomegranate_oth_gu
+  source_id: oth_gu
+  name: "Infection of other or unspecified genitourinary system"
+  group: Infections
+  phenotype_type: disease
+  description: "Other or unspecified genitourinary infections defined by the listed ICD-10 codes."
+ontologies:
+  SNOMED-CT: "189176002"
+definitions:
+  - branch_id: hospital
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    original_field_id: 41202
+    original_secondary_field_id: 41204
+    field_provenance: package
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code_raw: "A18.1", code: "A181", upstream_event_type: any, upstream_code_label: "Tuberculosis of genitourinary system"}
+      - {code_raw: "A51.0", code: "A510", upstream_event_type: any}
+      - {code_raw: "A54.0", code: "A540", upstream_event_type: any, upstream_code_label: "Gonococcal infection of lower genitourinary tract without periurethral or accessory gland abscess"}
+      - {code_raw: "A54.1", code: "A541", upstream_event_type: any, upstream_code_label: "Gonococcal infection of lower genitourinary tract with periurethral and accessory gland abscess"}
+      - {code_raw: "A54.2", code: "A542", upstream_event_type: any, upstream_code_label: "Gonococcal pelviperitonitis and other gonococcal genitourinary infections"}
+      - {code_raw: "A56.0", code: "A560", upstream_event_type: any, upstream_code_label: "Chlamydial infection of lower genitourinary tract"}
+      - {code_raw: "A56.1", code: "A561", upstream_event_type: any, upstream_code_label: "Chlamydial infection of pelviperitoneum and other genitourinary organs"}
+      - {code_raw: "A56.2", code: "A562", upstream_event_type: any, upstream_code_label: "Chlamydial infection of genitourinary tract, unspecified"}
+      - {code_raw: "A57", code: "A57", upstream_event_type: any}
+      - {code_raw: "A58", code: "A58", upstream_event_type: any}
+      - {code_raw: "A59.0", code: "A590", upstream_event_type: any}
+      - {code_raw: "A60.0", code: "A600", upstream_event_type: any}
+      - {code_raw: "B37.3", code: "B373", upstream_event_type: any}
+      - {code_raw: "B37.4", code: "B374", upstream_event_type: any}
+      - {code_raw: "B90.1", code: "B901", upstream_event_type: any, upstream_code_label: "Sequelae of genitourinary tuberculosis"}
+      - {code_raw: "N75.1", code: "N751", upstream_event_type: any}
+      - {code_raw: "N77.0", code: "N770", upstream_event_type: any}
+      - {code_raw: "N77.1", code: "N771", upstream_event_type: any}
+    reference_ids: [pomegranate_oth_gu, pmid_40634319, ukb_coding_19, ukba_pomegranate]
+  - branch_id: death_registry
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    secondary_field_id: 40002
+    field_provenance: publication
+    date_field_id: 40000
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code_raw: "A18.1", code: "A181", upstream_event_type: any, upstream_code_label: "Tuberculosis of genitourinary system"}
+      - {code_raw: "A51.0", code: "A510", upstream_event_type: any}
+      - {code_raw: "A54.0", code: "A540", upstream_event_type: any, upstream_code_label: "Gonococcal infection of lower genitourinary tract without periurethral or accessory gland abscess"}
+      - {code_raw: "A54.1", code: "A541", upstream_event_type: any, upstream_code_label: "Gonococcal infection of lower genitourinary tract with periurethral and accessory gland abscess"}
+      - {code_raw: "A54.2", code: "A542", upstream_event_type: any, upstream_code_label: "Gonococcal pelviperitonitis and other gonococcal genitourinary infections"}
+      - {code_raw: "A56.0", code: "A560", upstream_event_type: any, upstream_code_label: "Chlamydial infection of lower genitourinary tract"}
+      - {code_raw: "A56.1", code: "A561", upstream_event_type: any, upstream_code_label: "Chlamydial infection of pelviperitoneum and other genitourinary organs"}
+      - {code_raw: "A56.2", code: "A562", upstream_event_type: any, upstream_code_label: "Chlamydial infection of genitourinary tract, unspecified"}
+      - {code_raw: "A57", code: "A57", upstream_event_type: any}
+      - {code_raw: "A58", code: "A58", upstream_event_type: any}
+      - {code_raw: "A59.0", code: "A590", upstream_event_type: any}
+      - {code_raw: "A60.0", code: "A600", upstream_event_type: any}
+      - {code_raw: "B37.3", code: "B373", upstream_event_type: any}
+      - {code_raw: "B37.4", code: "B374", upstream_event_type: any}
+      - {code_raw: "B90.1", code: "B901", upstream_event_type: any, upstream_code_label: "Sequelae of genitourinary tuberculosis"}
+      - {code_raw: "N75.1", code: "N751", upstream_event_type: any}
+      - {code_raw: "N77.0", code: "N770", upstream_event_type: any}
+      - {code_raw: "N77.1", code: "N771", upstream_event_type: any}
+    reference_ids: [pomegranate_oth_gu, pmid_40634319, ukb_coding_19, ukba_pomegranate]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pomegranate_oth_gu
+    location: "algorithms/oth_gu.yaml - metadata and definitions for 41202, 41204, 40001, 40002"
+    evidence_role: code_definition
+  - reference_id: pmid_40634319
+    location: "Torralbo et al. (2025), Methods and linked Pomegranate algorithm oth_gu.yaml"
+    evidence_role: code_definition
+  - reference_id: ukb_coding_19
+    location: ICD-10 codes for hospital diagnoses and causes of death
+    evidence_role: coding
+  - reference_id: ukba_pomegranate
+    location: R/catalogs.R - .catalog_to_disease_definition and .catalog_codes_to_pattern
+    evidence_role: adaptation
+    notes: "Use 41270 with 41280 for inpatient records and prefix matching for ICD-10."
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: pomegranate
+  source_version: "f0db06a982b1cd4b15700421c13d30d2c273226a"
+  source_url: https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/oth_gu.yaml
+  pomegranate:
+    schema_version: "1.2"
+    variable_name: "oth_gu"
+    uuid: "c4feb2f6-d8e7-4067-a109-c2cfa80c0b28"
+    sex: all
+    is_adult: true
+  review_status: reviewed
+  clinical_validation: not_assessed

@@ -1,0 +1,114 @@
+metadata:
+  phenotype_id: anxiety
+  definition_id: curated_anxiety
+  source_id: Anxiety
+  name: "Anxiety Disorders"
+  group: Mental and behavioural
+  phenotype_type: disease
+  description: "Phobic and other anxiety disorders, including self-reported anxiety or panic attacks."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "F40", code_label: "Phobic anxiety disorders"}
+      - {code: "F41", code_label: "Other anxiety disorders"}
+    reference_ids: [pmid_33521769, ukba, ukb_coding_19]
+  - branch_id: icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: dictionary
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "3000", code_label: "Anxiety states"}
+      - {code: "3002", code_label: "Phobic state"}
+    reference_ids: [ukba, ukb_coding_87]
+  - branch_id: sr
+    data_source: self_report
+    code_system: UKB_Coding6
+    field_id: 20002
+    field_provenance: dictionary
+    date_field_id: 20008
+    date_type: year
+    match_rule: exact
+    codes:
+      - {code: "1287", code_label: "anxiety/panic attacks"}
+    reference_ids: [ukba, anxiety_s3, ukb_coding_6]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "F40", code_label: "Phobic anxiety disorders"}
+      - {code: "F41", code_label: "Other anxiety disorders"}
+    reference_ids: [ukba, ukb_coding_19]
+  - branch_id: first_f40
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 130904
+    field_provenance: dictionary
+    date_field_id: 130904
+    source_field_id: 130905
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "F40", code_label: "Phobic anxiety disorders"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_f41
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 130906
+    field_provenance: dictionary
+    date_field_id: 130906
+    source_field_id: 130907
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "F41", code_label: "Other anxiety disorders"}
+    reference_ids: [ukba, ukb_fo]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_33521769
+    location: "Phobic and other anxiety disorders"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Anxiety"
+    evidence_role: adaptation
+    notes: "Yang et al. used F40, F41, ICD-9 300.0 and 300.2 for phobic and other anxiety disorders. Self-report 1287 includes anxiety and panic attacks. See Douroudis et al., Table S3 (https://kclpure.kcl.ac.uk/ws/files/177671284/Differences_in_Clinical_Features_and_Comorbid_Burden_between_HLA_C0602_carrier_groups.pdf#page=17)."
+  - reference_id: ukb_coding_19
+    location: "ICD10, F40, F41"
+    evidence_role: coding
+  - reference_id: ukb_coding_87
+    location: "ICD9, 3000, 3002"
+    evidence_role: coding
+  - reference_id: anxiety_s3
+    location: "Table S3, page 17"
+    evidence_role: code_definition
+  - reference_id: ukb_coding_6
+    location: "Field 20002, 1287"
+    evidence_role: coding
+  - reference_id: ukb_fo
+    location: "Category 1712, F40, F41"
+    evidence_role: field_mapping
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7832159/"
+  review_status: reviewed
+  clinical_validation: not_assessed

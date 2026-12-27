@@ -1,0 +1,155 @@
+metadata:
+  phenotype_id: osteoarthritis
+  definition_id: curated_osteoarthritis
+  source_id: Osteoarthritis
+  name: "Osteoarthritis"
+  group: Musculoskeletal
+  phenotype_type: disease
+  description: "Osteoarthritis identified from hospital diagnoses, death certificates, self-report or first reports."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "M15", code_label: "Polyarthrosis"}
+      - {code: "M16", code_label: "Coxarthrosis [arthrosis of hip]"}
+      - {code: "M17", code_label: "Gonarthrosis [arthrosis of knee]"}
+      - {code: "M18", code_label: "Arthrosis of first carpometacarpal joint"}
+      - {code: "M19", code_label: "Other arthrosis"}
+    reference_ids: [pmid_42399732, ukba, ukb_coding_19]
+  - branch_id: icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: dictionary
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "715", code_label: "Osteoarthrosis and allied disorders"}
+    reference_ids: [ukba, ukb_coding_87]
+  - branch_id: sr
+    data_source: self_report
+    code_system: UKB_Coding6
+    field_id: 20002
+    field_provenance: dictionary
+    date_field_id: 20008
+    date_type: year
+    match_rule: exact
+    codes:
+      - {code: "1465", code_label: "osteoarthritis"}
+    reference_ids: [ukba, oa_supplement, ukb_coding_6]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "M15", code_label: "Polyarthrosis"}
+      - {code: "M16", code_label: "Coxarthrosis [arthrosis of hip]"}
+      - {code: "M17", code_label: "Gonarthrosis [arthrosis of knee]"}
+      - {code: "M18", code_label: "Arthrosis of first carpometacarpal joint"}
+      - {code: "M19", code_label: "Other arthrosis"}
+    reference_ids: [ukba, ukb_coding_19]
+  - branch_id: first_m15
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131868
+    field_provenance: dictionary
+    date_field_id: 131868
+    source_field_id: 131869
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "M15", code_label: "Polyarthrosis"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_m16
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131870
+    field_provenance: dictionary
+    date_field_id: 131870
+    source_field_id: 131871
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "M16", code_label: "Coxarthrosis [arthrosis of hip]"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_m17
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131872
+    field_provenance: dictionary
+    date_field_id: 131872
+    source_field_id: 131873
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "M17", code_label: "Gonarthrosis [arthrosis of knee]"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_m18
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131874
+    field_provenance: dictionary
+    date_field_id: 131874
+    source_field_id: 131875
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "M18", code_label: "Arthrosis of first carpometacarpal joint"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_m19
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131876
+    field_provenance: dictionary
+    date_field_id: 131876
+    source_field_id: 131877
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "M19", code_label: "Other arthrosis"}
+    reference_ids: [ukba, ukb_fo]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_42399732
+    location: "Osteoarthritis case definition"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Osteoarthritis"
+    evidence_role: adaptation
+    notes: "Includes M15-M19, ICD-9 715 and self-reported osteoarthritis. See also the BMJ Open supplement, p. 7, for self-report 1465 and M15-M19 (https://bmjopen.bmj.com/content/bmjopen/16/2/e108672/DC1/embed/inline-supplementary-material-1.pdf?download=true#page=7)."
+  - reference_id: ukb_coding_19
+    location: "ICD10, M15, M16, M17, M18, M19"
+    evidence_role: coding
+  - reference_id: ukb_coding_87
+    location: "ICD9, 715"
+    evidence_role: coding
+  - reference_id: oa_supplement
+    location: "Supplement, page 7, self-report 1465"
+    evidence_role: code_definition
+  - reference_id: ukb_coding_6
+    location: "Field 20002, 1465"
+    evidence_role: coding
+  - reference_id: ukb_fo
+    location: "Category 1712, M15, M16, M17, M18, M19"
+    evidence_role: field_mapping
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13602611/"
+  review_status: reviewed
+  clinical_validation: not_assessed

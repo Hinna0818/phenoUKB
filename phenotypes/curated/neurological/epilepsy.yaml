@@ -1,0 +1,113 @@
+metadata:
+  phenotype_id: epilepsy
+  definition_id: curated_epilepsy
+  source_id: Epilepsy
+  name: "Epilepsy"
+  group: Neurological
+  phenotype_type: disease
+  description: "Includes status epilepticus. An isolated episode need not indicate chronic epilepsy."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "G40", code_label: "Epilepsy"}
+      - {code: "G41", code_label: "Status epilepticus"}
+    reference_ids: [pmid_32981450, ukba, pmid_37597263, ukb_coding_19]
+  - branch_id: icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: dictionary
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "345", code_label: "Epilepsy"}
+    reference_ids: [ukba, ukb_coding_87]
+  - branch_id: sr
+    data_source: self_report
+    code_system: UKB_Coding6
+    field_id: 20002
+    field_provenance: dictionary
+    date_field_id: 20008
+    date_type: year
+    match_rule: exact
+    codes:
+      - {code: "1264", code_label: "epilepsy"}
+    reference_ids: [ukba, ukb_coding_6]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "G40", code_label: "Epilepsy"}
+      - {code: "G41", code_label: "Status epilepticus"}
+    reference_ids: [ukba, ukb_coding_19]
+  - branch_id: first_g40
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131048
+    field_provenance: dictionary
+    date_field_id: 131048
+    source_field_id: 131049
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "G40", code_label: "Epilepsy"}
+    reference_ids: [ukba, ukb_fo]
+  - branch_id: first_g41
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131050
+    field_provenance: dictionary
+    date_field_id: 131050
+    source_field_id: 131051
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "G41", code_label: "Status epilepticus"}
+    reference_ids: [ukba, ukb_fo]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_32981450
+    location: "Table S1, epilepsy and status epilepticus"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Epilepsy"
+    evidence_role: adaptation
+    notes: "Perrotta et al., Table S1. Includes epilepsy and status epilepticus (G40, G41, ICD-9 345 and self-report 1264). An isolated episode of status epilepticus does not establish chronic epilepsy (https://doi.org/10.1111/epi.17753)."
+  - reference_id: pmid_37597263
+    location: "Interpretation of acute symptomatic status epilepticus"
+    evidence_role: adaptation
+  - reference_id: ukb_coding_19
+    location: "ICD10, G40, G41"
+    evidence_role: coding
+  - reference_id: ukb_coding_87
+    location: "ICD9, 345"
+    evidence_role: coding
+  - reference_id: ukb_coding_6
+    location: "Field 20002, 1264"
+    evidence_role: coding
+  - reference_id: ukb_fo
+    location: "Category 1712, G40, G41"
+    evidence_role: field_mapping
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7792385/pdf/#page=9"
+  review_status: reviewed
+  clinical_validation: not_assessed

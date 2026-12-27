@@ -1,0 +1,53 @@
+metadata:
+  phenotype_id: redundant_prepuce_phimosis_and_paraphimosis
+  definition_id: curated_redundant_prepuce_phimosis_and_paraphimosis
+  source_id: Redundant_Prepuce_Phimosis_and_Paraphimosis
+  name: "Redundant prepuce, phimosis and paraphimosis"
+  group: Genitourinary
+  phenotype_type: disease
+  description: Inpatient diagnoses only. Either ICD-10 or ICD-9 qualifies. Death certificates alone do not qualify.
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: exact
+    codes:
+      - {code: "N47", code_label: "Redundant prepuce, phimosis and paraphimosis"}
+    reference_ids: [pmid_41995072, ukb_coding_19]
+  - branch_id: icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: dictionary
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "605", code_label: "Redundant prepuce and phimosis"}
+    reference_ids: [pmid_41995072, ukb_coding_87]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_41995072
+    location: "Supplementary Table 2, ID 445, row 446"
+    evidence_role: code_definition
+    notes: "Inpatient mapping to 41270 and 41271. The study excluded outcomes through one year after surgery or the matched index age. Apply that window separately. ICD-9 605 lists redundant prepuce and phimosis."
+  - reference_id: ukb_coding_19
+    location: "Field 41270, N47"
+    evidence_role: coding
+  - reference_id: ukb_coding_87
+    location: "Field 41271, 605"
+    evidence_role: coding
+    notes: "605 is a parent category. The prefix includes its subcodes."
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://pmc-oa-opendata.s3.amazonaws.com/PMC13100367.1/sj-docx-1-ohn-10.1177_19160216261416896.docx"
+  review_status: reviewed
+  clinical_validation: not_assessed

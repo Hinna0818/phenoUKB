@@ -1,0 +1,149 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "phenoUKB 1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["metadata", "definitions", "rules", "references", "provenance"],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["phenotype_id", "definition_id", "source_id", "name", "group", "phenotype_type", "description"],
+      "properties": {
+        "phenotype_id": {"$ref": "#/definitions/id"},
+        "definition_id": {"$ref": "#/definitions/id"},
+        "source_id": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_]*$"},
+        "name": {"$ref": "#/definitions/text"},
+        "abbreviation": {"$ref": "#/definitions/text"},
+        "group": {"$ref": "#/definitions/text"},
+        "description": {"$ref": "#/definitions/text"},
+        "phenotype_type": {"enum": ["disease", "symptom", "composite", "event", "condition", "procedure", "measurement"]},
+        "parent_id": {"$ref": "#/definitions/id"},
+        "synonyms": {"type": "array", "items": {"$ref": "#/definitions/text"}, "uniqueItems": true},
+        "sex": {"enum": ["all", "female", "male"]},
+        "age_min": {"type": "number", "minimum": 0},
+        "age_max": {"type": "number", "minimum": 0}
+      }
+    },
+    "definitions": {"type": "array", "minItems": 1, "items": {"$ref": "#/definitions/branch"}},
+    "rules": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["logic", "date_rule"],
+      "properties": {
+        "logic": {"const": "any"},
+        "date_rule": {"enum": ["earliest", "earliest_eligible"]},
+        "required_sources": {"const": ["first_occurrence"]},
+        "event_rule": {"const": "mace_3p"},
+        "components": {"const": ["nonfatal_mi", "nonfatal_stroke", "cardiovascular_death"]},
+        "death_position": {"const": "primary"},
+        "exclude_death_within_days": {"const": 30},
+        "death_scope": {"const": "all_cause"},
+        "algorithm_clinical_sources": {"const": [1, 11, 21]},
+        "algorithm_history_only": {"const": [0]},
+        "reference_ids": {"$ref": "#/definitions/ids"}
+      },
+      "if": {"required": ["event_rule"]},
+      "then": {
+        "required": ["components", "death_position", "exclude_death_within_days", "death_scope", "algorithm_clinical_sources", "algorithm_history_only", "reference_ids"],
+        "properties": {"date_rule": {"const": "earliest_eligible"}}
+      },
+      "else": {
+        "properties": {"date_rule": {"const": "earliest"}, "logic": {}, "required_sources": {}},
+        "additionalProperties": false
+      }
+    },
+    "references": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["reference_id", "location", "evidence_role"],
+        "properties": {
+          "reference_id": {"$ref": "#/definitions/id"},
+          "location": {"$ref": "#/definitions/text"},
+          "evidence_role": {"enum": ["code_definition", "field_mapping", "timing", "coding", "adaptation"]},
+          "notes": {"$ref": "#/definitions/text"}
+        }
+      }
+    },
+    "ontologies": {"type": "object", "additionalProperties": {"$ref": "#/definitions/text"}},
+    "provenance": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source", "schema_version", "definition_version", "review_status", "clinical_validation"],
+      "properties": {
+        "source": {"enum": ["curated", "pomegranate"]},
+        "source_version": {"$ref": "#/definitions/text"},
+        "source_url": {"type": "string", "pattern": "^https://"},
+        "pomegranate": {
+          "type": "object", "additionalProperties": false,
+          "required": ["schema_version", "variable_name", "uuid", "sex", "is_adult"],
+          "properties": {
+            "schema_version": {"const": "1.2"},
+            "variable_name": {"$ref": "#/definitions/text"},
+            "uuid": {"type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"},
+            "sex": {"enum": ["all", "female", "male"]},
+            "is_adult": {"type": "boolean"}
+          }
+        },
+        "schema_version": {"const": "1.0"},
+        "definition_version": {"type": "string", "pattern": "^[0-9]+[.][0-9]+[.][0-9]+$"},
+        "review_status": {"enum": ["draft", "reviewed"]},
+        "clinical_validation": {"enum": ["not_assessed", "external_evidence"]}
+      },
+      "if": {"properties": {"source": {"const": "pomegranate"}}},
+      "then": {
+        "required": ["source_version", "source_url", "pomegranate"],
+        "properties": {"source_version": {"type": "string", "pattern": "^[0-9a-f]{40}$"}}
+      },
+      "else": {"not": {"required": ["pomegranate"]}}
+    }
+  },
+  "definitions": {
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+    "text": {"type": "string", "minLength": 1},
+    "field": {"type": "integer", "minimum": 1},
+    "ids": {"type": "array", "uniqueItems": true, "minItems": 1, "items": {"$ref": "#/definitions/id"}},
+    "branch": {
+      "type": "object", "additionalProperties": false,
+      "required": ["branch_id", "data_source", "code_system", "field_id", "field_provenance", "date_field_id", "date_type", "match_rule", "reference_ids"],
+      "properties": {
+        "branch_id": {"$ref": "#/definitions/id"},
+        "data_source": {"enum": ["hospital", "death_registry", "cancer_registry", "self_report", "first_occurrence", "algorithm"]},
+        "code_system": {"enum": ["ICD10", "ICD9", "OPCS4", "UKB_Coding6", "UKB_Algorithm"]},
+        "field_id": {"$ref": "#/definitions/field"},
+        "original_field_id": {"$ref": "#/definitions/field"},
+        "original_secondary_field_id": {"const": 41204},
+        "field_provenance": {"enum": ["publication", "dictionary", "package"]},
+        "date_field_id": {"$ref": "#/definitions/field"},
+        "date_type": {"enum": ["date", "year"]},
+        "source_field_id": {"$ref": "#/definitions/field"},
+        "secondary_field_id": {"const": 40002},
+        "match_rule": {"enum": ["exact", "prefix", "regex", "field"]},
+        "event_type": {"enum": ["any", "prevalent", "incident"], "default": "any"},
+        "role": {"const": "include", "default": "include"},
+        "reference_ids": {"$ref": "#/definitions/ids"},
+        "behaviour": {
+          "type": "object", "additionalProperties": false,
+          "required": ["field_id", "value"],
+          "properties": {"field_id": {"const": 40012}, "value": {"const": 3}}
+        },
+        "codes": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["code"],
+            "properties": {
+              "code": {"$ref": "#/definitions/text"},
+              "code_raw": {"$ref": "#/definitions/text"},
+              "upstream_event_type": {"enum": ["any", "prevalent"]},
+              "upstream_code_label": {"$ref": "#/definitions/text"},
+              "code_label": {"$ref": "#/definitions/text"}
+            }
+          }
+        }
+      },
+      "if": {"properties": {"data_source": {"const": "algorithm"}}},
+      "then": {"not": {"required": ["codes"]}},
+      "else": {"required": ["codes"]}
+    }
+  }
+}

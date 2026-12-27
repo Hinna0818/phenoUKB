@@ -1,0 +1,82 @@
+metadata:
+  phenotype_id: lung_cancer
+  definition_id: curated_lung_cancer
+  source_id: Lung_Cancer
+  name: Lung Cancer
+  group: Cancer
+  phenotype_type: disease
+  description: Bronchus or lung. Registry records must have primary malignant behaviour.
+definitions:
+  - branch_id: hospital_icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: publication
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes: [{code: C34, code_label: Malignant neoplasm of bronchus and lung}]
+    reference_ids: [pmid_41826692, ukba]
+  - branch_id: hospital_icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: publication
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code_raw: "162.2", code: "1622"}
+      - {code_raw: "162.3", code: "1623"}
+      - {code_raw: "162.4", code: "1624"}
+      - {code_raw: "162.5", code: "1625"}
+      - {code_raw: "162.8", code: "1628"}
+      - {code_raw: "162.9", code: "1629"}
+    reference_ids: [pmid_41826692, ukb_coding_87]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    secondary_field_id: 40002
+    field_provenance: publication
+    date_field_id: 40000
+    date_type: date
+    match_rule: prefix
+    codes: [{code: C34}]
+    reference_ids: [pmid_41826692, ukba]
+  - branch_id: registry
+    data_source: cancer_registry
+    code_system: ICD10
+    field_id: 40006
+    field_provenance: package
+    date_field_id: 40005
+    date_type: date
+    behaviour: {field_id: 40012, value: 3}
+    match_rule: prefix
+    codes: [{code: C34}]
+    reference_ids: [ukba, ukb_coding_39]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_41826692
+    location: Methods, Genetics analysis, UKB LC cohort
+    evidence_role: code_definition
+    notes: Lists C34.0 through C34.3, C34.8 and C34.9 and the six ICD-9 categories.
+  - reference_id: ukb_coding_87
+    location: ICD-9 162
+    evidence_role: coding
+    notes: Omit 1620. Retain 1628 as in the study even though its description mentions trachea.
+  - reference_id: ukba
+    location: R/disease_definitions.R, Lung_Cancer
+    evidence_role: adaptation
+    notes: UKBAnalytica uses a C34 prefix and adds the cancer registry branch.
+  - reference_id: ukb_coding_39
+    location: Field 40012, value 3
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  review_status: reviewed
+  clinical_validation: not_assessed

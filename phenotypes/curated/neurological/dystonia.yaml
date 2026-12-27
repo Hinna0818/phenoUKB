@@ -1,0 +1,39 @@
+metadata:
+  phenotype_id: dystonia
+  definition_id: curated_dystonia
+  source_id: Dystonia
+  name: Dystonia
+  group: Neurological
+  phenotype_type: disease
+  description: First report across UKB sources mapped to G24.
+definitions:
+  - branch_id: g24
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131030
+    field_provenance: publication
+    date_field_id: 131030
+    source_field_id: 131031
+    date_type: date
+    match_rule: field
+    codes: [{code: G24, code_label: Dystonia}]
+    reference_ids: [pmid_42049746, ukb_fo]
+rules:
+  logic: any
+  date_rule: earliest
+  required_sources: [first_occurrence]
+references:
+  - reference_id: pmid_42049746
+    location: Table S19, page 36
+    evidence_role: code_definition
+    notes: The paper lists field 131030. Prior disorders and minimum follow-up are study exclusions.
+  - reference_id: ukb_fo
+    location: G24, fields 131030 and 131031
+    evidence_role: field_mapping
+    notes: UKB supplies the paired source field. The date field determines eligibility.
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  review_status: reviewed
+  clinical_validation: not_assessed

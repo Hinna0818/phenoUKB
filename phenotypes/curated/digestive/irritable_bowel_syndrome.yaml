@@ -1,0 +1,99 @@
+metadata:
+  phenotype_id: irritable_bowel_syndrome
+  definition_id: curated_irritable_bowel_syndrome
+  source_id: Irritable_Bowel_Syndrome
+  name: "Irritable Bowel Syndrome"
+  group: Digestive
+  phenotype_type: disease
+  description: "Irritable Bowel Syndrome identified from hospital diagnoses, death certificates, self-report or first reports."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "K58", code_label: "Irritable bowel syndrome"}
+    reference_ids: [pmid_36801455, ukba, ukb_coding_19]
+  - branch_id: icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: dictionary
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "5641", code_label: "Irritable colon"}
+    reference_ids: [ukba, ukb_coding_87]
+  - branch_id: sr
+    data_source: self_report
+    code_system: UKB_Coding6
+    field_id: 20002
+    field_provenance: dictionary
+    date_field_id: 20008
+    date_type: year
+    match_rule: exact
+    codes:
+      - {code: "1154", code_label: "irritable bowel syndrome"}
+    reference_ids: [ukba, ibs_methods, ukb_coding_6]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "K58", code_label: "Irritable bowel syndrome"}
+    reference_ids: [ukba, ukb_coding_19]
+  - branch_id: first_k58
+    data_source: first_occurrence
+    code_system: ICD10
+    field_id: 131638
+    field_provenance: dictionary
+    date_field_id: 131638
+    source_field_id: 131639
+    date_type: date
+    match_rule: field
+    codes:
+      - {code: "K58", code_label: "Irritable bowel syndrome"}
+    reference_ids: [ukba, ukb_fo]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_36801455
+    location: "Hospital diagnoses, K58 and 564.1"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Irritable_Bowel_Syndrome"
+    evidence_role: adaptation
+    notes: "Gao et al. used K58 and ICD-9 564.1 for hospital diagnoses. Self-report 1154 follows Li et al., supplementary methods, p. 3 (https://www.oxcns.org/papers/680%20Li%20Ma%20Deng%20Rolls%20et%20al%202024%20Irritable%20Bowel%20Syndrome%20and%20Brain%20Health%20Supp%20Mat.pdf#page=3). The curated definition omits symptom questionnaire criteria."
+  - reference_id: ukb_coding_19
+    location: "ICD10, K58"
+    evidence_role: coding
+  - reference_id: ukb_coding_87
+    location: "ICD9, 5641"
+    evidence_role: coding
+  - reference_id: ibs_methods
+    location: "Supplementary methods, page 3"
+    evidence_role: code_definition
+  - reference_id: ukb_coding_6
+    location: "Field 20002, 1154"
+    evidence_role: coding
+  - reference_id: ukb_fo
+    location: "Category 1712, K58"
+    evidence_role: field_mapping
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10818149/"
+  review_status: reviewed
+  clinical_validation: not_assessed

@@ -1,0 +1,40 @@
+metadata:
+  phenotype_id: parkinsonism
+  definition_id: curated_parkinsonism
+  source_id: Parkinsonism
+  name: "All-Cause Parkinsonism"
+  group: Neurological
+  phenotype_type: disease
+  description: "UK Biobank algorithm only. Use date field 42030 and report source 42031."
+definitions:
+  - branch_id: algo
+    data_source: algorithm
+    code_system: UKB_Algorithm
+    field_id: 42030
+    field_provenance: dictionary
+    date_field_id: 42030
+    source_field_id: 42031
+    date_type: date
+    match_rule: field
+    reference_ids: [ukb_algo, ukba, ukb_coding_300]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: ukb_algo
+    location: "UKB all-cause parkinsonism, first report date 42030 and source 42031. Resource 460 v2.0, pp. 22-23. Includes secondary parkinsonism and atypical parkinsonian syndromes"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Parkinsonism"
+    evidence_role: adaptation
+    notes: "UKB all-cause parkinsonism, first report date 42030 and source 42031. Resource 460 v2.0, pp. 22-23. Includes secondary parkinsonism and atypical parkinsonian syndromes (https://biobank.ndph.ox.ac.uk/showcase/ukb/docs/alg_outcome_main.pdf#page=22)."
+  - reference_id: ukb_coding_300
+    location: "Report source field 42031"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=42030"
+  review_status: reviewed
+  clinical_validation: not_assessed

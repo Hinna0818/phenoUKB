@@ -1,0 +1,70 @@
+metadata:
+  phenotype_id: taa
+  definition_id: curated_taa
+  source_id: TAA
+  name: "Thoracic Aortic Aneurysm"
+  group: Cardiovascular
+  phenotype_type: disease
+  description: "Thoracic Aortic Aneurysm identified from hospital diagnoses or death certificates."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "I711", code_label: "Thoracic aortic aneurysm, ruptured"}
+      - {code: "I712", code_label: "Thoracic aortic aneurysm, without mention of rupture"}
+    reference_ids: [pmid_34265237, ukba, ukb_coding_19]
+  - branch_id: icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: dictionary
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "4411", code_label: "Thoracic aneurysm, ruptured"}
+      - {code: "4412", code_label: "Thoracic aneurysm without mention of rupture"}
+    reference_ids: [ukba, ukb_coding_87]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "I711", code_label: "Thoracic aortic aneurysm, ruptured"}
+      - {code: "I712", code_label: "Thoracic aortic aneurysm, without mention of rupture"}
+    reference_ids: [ukba, ukb_coding_19]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_34265237
+    location: "MVP thoracic aortic aneurysm case definition"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, TAA"
+    evidence_role: adaptation
+    notes: "MVP thoracic aneurysm codes only. The study also required two diagnosis dates and applied exclusions."
+  - reference_id: ukb_coding_19
+    location: "ICD10, I711, I712"
+    evidence_role: coding
+  - reference_id: ukb_coding_87
+    location: "ICD9, 4411, 4412"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8456156/"
+  review_status: reviewed
+  clinical_validation: not_assessed

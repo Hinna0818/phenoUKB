@@ -1,0 +1,79 @@
+metadata:
+  phenotype_id: male_gu
+  definition_id: pomegranate_male_gu
+  source_id: male_gu
+  name: "Infection of male genital system"
+  group: Infections
+  phenotype_type: disease
+  description: "Infection of male genital system recorded in hospital or death data."
+ontologies:
+  SNOMED-CT: "312195001"
+definitions:
+  - branch_id: hospital
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    original_field_id: 41202
+    original_secondary_field_id: 41204
+    field_provenance: package
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code_raw: "B26.0", code: "B260", upstream_event_type: any}
+      - {code_raw: "N41.0", code: "N410", upstream_event_type: any}
+      - {code_raw: "N41.2", code: "N412", upstream_event_type: any}
+      - {code_raw: "N41.3", code: "N413", upstream_event_type: any}
+      - {code_raw: "N43.1", code: "N431", upstream_event_type: any}
+      - {code_raw: "N45", code: "N45", upstream_event_type: any}
+      - {code_raw: "N48.1", code: "N481", upstream_event_type: any}
+    reference_ids: [pomegranate_male_gu, pmid_40634319, ukb_coding_19, ukba_pomegranate]
+  - branch_id: death_registry
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    secondary_field_id: 40002
+    field_provenance: publication
+    date_field_id: 40000
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code_raw: "B26.0", code: "B260", upstream_event_type: any}
+      - {code_raw: "N41.0", code: "N410", upstream_event_type: any}
+      - {code_raw: "N41.2", code: "N412", upstream_event_type: any}
+      - {code_raw: "N41.3", code: "N413", upstream_event_type: any}
+      - {code_raw: "N43.1", code: "N431", upstream_event_type: any}
+      - {code_raw: "N45", code: "N45", upstream_event_type: any}
+      - {code_raw: "N48.1", code: "N481", upstream_event_type: any}
+    reference_ids: [pomegranate_male_gu, pmid_40634319, ukb_coding_19, ukba_pomegranate]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pomegranate_male_gu
+    location: "algorithms/male_GU.yaml - metadata and definitions for 41202, 41204, 40001, 40002"
+    evidence_role: code_definition
+  - reference_id: pmid_40634319
+    location: "Torralbo et al. (2025), Methods and linked Pomegranate algorithm male_GU.yaml"
+    evidence_role: code_definition
+  - reference_id: ukb_coding_19
+    location: ICD-10 codes for hospital diagnoses and causes of death
+    evidence_role: coding
+  - reference_id: ukba_pomegranate
+    location: R/catalogs.R - .catalog_to_disease_definition and .catalog_codes_to_pattern
+    evidence_role: adaptation
+    notes: "Use 41270 with 41280 for inpatient records and prefix matching for ICD-10. The upstream definition specifies male. UKBAnalytica does not filter sex."
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: pomegranate
+  source_version: "f0db06a982b1cd4b15700421c13d30d2c273226a"
+  source_url: https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/male_GU.yaml
+  pomegranate:
+    schema_version: "1.2"
+    variable_name: "male_GU"
+    uuid: "a89dc179-24ec-444f-8631-583fd10d28b2"
+    sex: male
+    is_adult: true
+  review_status: reviewed
+  clinical_validation: not_assessed

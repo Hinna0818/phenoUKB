@@ -1,0 +1,38 @@
+metadata:
+  phenotype_id: corneal_degeneration
+  definition_id: curated_corneal_degeneration
+  source_id: Corneal_Degeneration
+  name: "Corneal degeneration (inpatient)"
+  group: Eye and adnexa
+  phenotype_type: disease
+  description: Inpatient diagnoses only. Death certificates alone do not qualify.
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: exact
+    codes:
+      - {code_raw: "H18.4", code: "H184", code_label: "Corneal degeneration"}
+    reference_ids: [pmid_30894546, ukb_coding_19]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_30894546
+    location: "Methods, UK Biobank glaucoma and corneal disorder populations (H18.4)"
+    evidence_role: code_definition
+    notes: "The package maps inpatient main and secondary diagnoses to 41270. The study also considered outpatient visits and excluded self-report alone. Subset of other_disorders_of_cornea."
+  - reference_id: ukb_coding_19
+    location: "Field 41270, H18.4"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6427039/"
+  review_status: reviewed
+  clinical_validation: not_assessed

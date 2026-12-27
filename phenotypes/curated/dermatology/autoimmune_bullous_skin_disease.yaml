@@ -1,0 +1,48 @@
+metadata:
+  phenotype_id: autoimmune_bullous_skin_disease
+  definition_id: curated_autoimmune_bullous_skin_disease
+  source_id: Autoimmune_Bullous_Skin_Disease
+  name: "Autoimmune bullous skin disease (pemphigus or pemphigoid)"
+  group: Skin and subcutaneous tissue
+  phenotype_type: composite
+  description: Inpatient diagnoses only. Death certificates alone do not qualify.
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: exact
+    codes:
+      - {code_raw: "L10.0", code: "L100", code_label: "Pemphigus vulgaris"}
+      - {code_raw: "L10.2", code: "L102", code_label: "Pemphigus foliaceus"}
+      - {code_raw: "L10.4", code: "L104", code_label: "Pemphigus erythematosus"}
+      - {code_raw: "L10.5", code: "L105", code_label: "Drug-induced pemphigus"}
+      - {code_raw: "L10.8", code: "L108", code_label: "Other pemphigus"}
+      - {code_raw: "L10.9", code: "L109", code_label: "Pemphigus, unspecified"}
+      - {code_raw: "L12.0", code: "L120", code_label: "Bullous pemphigoid"}
+      - {code_raw: "L12.1", code: "L121", code_label: "Cicatricial pemphigoid"}
+      - {code_raw: "L12.3", code: "L123", code_label: "Acquired epidermolysis bullosa"}
+      - {code_raw: "L12.8", code: "L128", code_label: "Other pemphigoid"}
+      - {code_raw: "L12.9", code: "L129", code_label: "Pemphigoid, unspecified"}
+    reference_ids: [pmid_42770912, ukb_coding_19]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_42770912
+    location: "Table SI, p. 1"
+    evidence_role: code_definition
+    notes: "Only the listed inpatient codes (mapped to 41270). The study also used self-report, primary care and death records and excluded prevalent pemphigus or pemphigoid. Includes pemphigus and selected L12 codes including L12.3."
+  - reference_id: ukb_coding_19
+    location: "Field 41270, L10.0; L10.2; L10.4; L10.5; L10.8; L10.9; L12.0; L12.1; L12.3; L12.8; L12.9"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://pmc-oa-opendata.s3.amazonaws.com/PMC13595829.1/ActaDv-106-0705-s0002.pdf"
+  review_status: reviewed
+  clinical_validation: not_assessed

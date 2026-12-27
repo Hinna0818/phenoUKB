@@ -1,0 +1,89 @@
+metadata:
+  phenotype_id: ventricular_arrhythmia
+  definition_id: curated_ventricular_arrhythmia
+  source_id: Ventricular_Arrhythmia
+  name: "Ventricular Arrhythmia"
+  group: Cardiovascular
+  phenotype_type: disease
+  description: "Ventricular Arrhythmia identified from hospital diagnoses, death certificates or selected procedures."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "I470", code_label: "Reentry ventricular arrhythmia"}
+      - {code: "I472", code_label: "Ventricular tachycardia"}
+      - {code: "I490", code_label: "Ventricular fibrillation and flutter"}
+      - {code: "I493", code_label: "Ventricular premature depolarisation"}
+    reference_ids: [pmid_35101186, ukba, ukb_coding_19]
+  - branch_id: icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: dictionary
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "4271", code_label: "Paroxysmal ventricular tachycardia"}
+      - {code: "4274", code_label: "Ventricular fibrillation and flutter"}
+    reference_ids: [ukba, ukb_coding_87]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "I470", code_label: "Reentry ventricular arrhythmia"}
+      - {code: "I472", code_label: "Ventricular tachycardia"}
+      - {code: "I490", code_label: "Ventricular fibrillation and flutter"}
+      - {code: "I493", code_label: "Ventricular premature depolarisation"}
+    reference_ids: [ukba, ukb_coding_19]
+  - branch_id: opcs
+    data_source: hospital
+    code_system: OPCS4
+    field_id: 41272
+    field_provenance: dictionary
+    date_field_id: 41282
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "K576", code_label: "Percutaneous transluminal ablation of ventricular wall"}
+      - {code: "K641", code_label: "Percutaneous radiofrequency ablation of epicardium"}
+    reference_ids: [ukba, pmid_35101186, ukb_coding_240]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_35101186
+    location: "Table 1, ventricular arrhythmia and procedures"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Ventricular_Arrhythmia"
+    evidence_role: adaptation
+    notes: "Table 1 supports I47.0, I47.2, I49.0 and optional procedures K57.6 and K64.1. The curated definition also includes ventricular premature beats (I49.3), ICD-9 4271 and 4274. ICD-9 4276 and First Occurrence for I47 or I49 do not distinguish ventricular events."
+  - reference_id: ukb_coding_19
+    location: "ICD10, I470, I472, I490, I493"
+    evidence_role: coding
+  - reference_id: ukb_coding_87
+    location: "ICD9, 4271, 4274"
+    evidence_role: coding
+  - reference_id: ukb_coding_240
+    location: "OPCS4, K576, K641"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://www.heartrhythmjournal.com/article/S1547-5271%2821%2902215-3/fulltext"
+  review_status: reviewed
+  clinical_validation: not_assessed

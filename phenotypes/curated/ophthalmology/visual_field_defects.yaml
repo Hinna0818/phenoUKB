@@ -1,0 +1,38 @@
+metadata:
+  phenotype_id: visual_field_defects
+  definition_id: curated_visual_field_defects
+  source_id: Visual_Field_Defects
+  name: "Visual field defects"
+  group: Eye and adnexa
+  phenotype_type: symptom
+  description: Inpatient diagnoses only. Death certificates alone do not qualify.
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: exact
+    codes:
+      - {code: "H534", code_label: "Visual field defects"}
+    reference_ids: [pmid_42860408, ukb_coding_19]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_42860408
+    location: "Supplementary Data 6, row 251"
+    evidence_role: code_definition
+    notes: "Inpatient ICD-10 only (41270 mapped here). The study also used primary care and self-report. Study control exclusion H7_VISUALDISTBLIND is not applied."
+  - reference_id: ukb_coding_19
+    location: "Field 41270, H534"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://pmc-oa-opendata.s3.amazonaws.com/PMC13655183.1/41467_2026_77365_MOESM5_ESM.xlsx"
+  review_status: reviewed
+  clinical_validation: not_assessed

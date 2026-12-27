@@ -1,0 +1,74 @@
+metadata:
+  phenotype_id: av_block
+  definition_id: curated_av_block
+  source_id: AV_Block
+  name: "Atrioventricular Block"
+  group: Cardiovascular
+  phenotype_type: disease
+  description: "Atrioventricular Block identified from hospital diagnoses or death certificates."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "I440", code_label: "Atrioventricular block, first degree"}
+      - {code: "I441", code_label: "Atrioventricular block, second degree"}
+      - {code: "I442", code_label: "Atrioventricular block, complete"}
+      - {code: "I443", code_label: "Other and unspecified atrioventricular block"}
+    reference_ids: [pmid_42973515, ukba, ukb_coding_19]
+  - branch_id: icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: dictionary
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "4260", code_label: "Atrioventricular block, complete"}
+      - {code: "4261", code_label: "Atrioventricular block, other and unspecified"}
+    reference_ids: [ukba, ukb_coding_87]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "I440", code_label: "Atrioventricular block, first degree"}
+      - {code: "I441", code_label: "Atrioventricular block, second degree"}
+      - {code: "I442", code_label: "Atrioventricular block, complete"}
+      - {code: "I443", code_label: "Other and unspecified atrioventricular block"}
+    reference_ids: [ukba, ukb_coding_19]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_42973515
+    location: "Atrioventricular block, I44.0–I44.3"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, AV_Block"
+    evidence_role: adaptation
+    notes: "ICD-10 I44.0 to I44.3. ICD-9 4260 and 4261 are UKB dictionary mappings."
+  - reference_id: ukb_coding_19
+    location: "ICD10, I440, I441, I442, I443"
+    evidence_role: coding
+  - reference_id: ukb_coding_87
+    location: "ICD9, 4260, 4261"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13724336/"
+  review_status: reviewed
+  clinical_validation: not_assessed

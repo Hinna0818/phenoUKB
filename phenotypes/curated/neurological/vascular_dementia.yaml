@@ -1,0 +1,40 @@
+metadata:
+  phenotype_id: vascular_dementia
+  definition_id: curated_vascular_dementia
+  source_id: Vascular_Dementia
+  name: "Vascular Dementia"
+  group: Neurological
+  phenotype_type: disease
+  description: "UK Biobank algorithm only. Use date field 42022 and report source 42023."
+definitions:
+  - branch_id: algo
+    data_source: algorithm
+    code_system: UKB_Algorithm
+    field_id: 42022
+    field_provenance: dictionary
+    date_field_id: 42022
+    source_field_id: 42023
+    date_type: date
+    match_rule: field
+    reference_ids: [ukb_algo, ukba, ukb_coding_300]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: ukb_algo
+    location: "UKB vascular dementia, first report date 42022 and source 42023. Resource 460 v2.0, pp. 14-15, VD column"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Vascular_Dementia"
+    evidence_role: adaptation
+    notes: "UKB vascular dementia, first report date 42022 and source 42023. Resource 460 v2.0, pp. 14-15, VD column (https://biobank.ndph.ox.ac.uk/showcase/ukb/docs/alg_outcome_main.pdf#page=14)."
+  - reference_id: ukb_coding_300
+    location: "Report source field 42023"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=42022"
+  review_status: reviewed
+  clinical_validation: not_assessed

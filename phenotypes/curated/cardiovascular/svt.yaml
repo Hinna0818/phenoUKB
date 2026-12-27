@@ -1,0 +1,84 @@
+metadata:
+  phenotype_id: svt
+  definition_id: curated_svt
+  source_id: SVT
+  name: "Supraventricular Tachycardia"
+  group: Cardiovascular
+  phenotype_type: disease
+  description: "Supraventricular Tachycardia identified from hospital diagnoses, death certificates or self-report."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "I471", code_label: "Supraventricular tachycardia"}
+    reference_ids: [ukba, pomegranate_svt, ukb_coding_19]
+  - branch_id: icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: dictionary
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "4270", code_label: "Paroxysmal supraventricular tachycardia"}
+    reference_ids: [pmid_34028109, ukba, ukb_coding_87]
+  - branch_id: sr
+    data_source: self_report
+    code_system: UKB_Coding6
+    field_id: 20002
+    field_provenance: dictionary
+    date_field_id: 20008
+    date_type: year
+    match_rule: exact
+    codes:
+      - {code: "1487", code_label: "svt / supraventricular tachycardia"}
+    reference_ids: [ukba, pomegranate_svt, ukb_coding_6]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "I471", code_label: "Supraventricular tachycardia"}
+    reference_ids: [ukba, ukb_coding_19]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_34028109
+    location: "Paroxysmal supraventricular tachycardia, ICD-9 427.0"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, SVT"
+    evidence_role: adaptation
+    notes: "Pomegranate uses I47.1 and self-report 1487 for supraventricular tachycardia. ICD-9 427.0 identifies paroxysmal SVT (https://pubmed.ncbi.nlm.nih.gov/34028109/). Use baseline self-report for history and hospital or death records for incident events."
+  - reference_id: pomegranate_svt
+    location: "I47.1 and self-report 1487"
+    evidence_role: code_definition
+  - reference_id: ukb_coding_19
+    location: "ICD10, I471"
+    evidence_role: coding
+  - reference_id: ukb_coding_87
+    location: "ICD9, 4270"
+    evidence_role: coding
+  - reference_id: ukb_coding_6
+    location: "Field 20002, 1487"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://pomegranate.denaxaslab.org/phenotype_svt"
+  review_status: reviewed
+  clinical_validation: not_assessed

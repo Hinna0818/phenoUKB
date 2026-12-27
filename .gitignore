@@ -1,0 +1,11 @@
+work/
+/tests/
+.Rhistory
+.RData
+.Rproj.user/
+*.rds
+*.rda
+*.RData
+*.parquet
+.DS_Store
+__pycache__/

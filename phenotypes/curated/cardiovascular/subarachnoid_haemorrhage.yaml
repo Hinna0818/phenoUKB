@@ -1,0 +1,40 @@
+metadata:
+  phenotype_id: subarachnoid_haemorrhage
+  definition_id: curated_subarachnoid_haemorrhage
+  source_id: Subarachnoid_Haemorrhage
+  name: "Subarachnoid Haemorrhage"
+  group: Cardiovascular
+  phenotype_type: event
+  description: "UK Biobank algorithm only. Use date field 42012 and report source 42013."
+definitions:
+  - branch_id: algo
+    data_source: algorithm
+    code_system: UKB_Algorithm
+    field_id: 42012
+    field_provenance: dictionary
+    date_field_id: 42012
+    source_field_id: 42013
+    date_type: date
+    match_rule: field
+    reference_ids: [ukb_algo, ukba, ukb_coding_300]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: ukb_algo
+    location: "UKB subarachnoid haemorrhage, first report date 42012 and source 42013. Resource 460 v2.0, pp. 25-27, SH column"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Subarachnoid_Haemorrhage"
+    evidence_role: adaptation
+    notes: "UKB subarachnoid haemorrhage, first report date 42012 and source 42013. Resource 460 v2.0, pp. 25-27, SH column (https://biobank.ndph.ox.ac.uk/showcase/ukb/docs/alg_outcome_main.pdf#page=25)."
+  - reference_id: ukb_coding_300
+    location: "Report source field 42013"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=42012"
+  review_status: reviewed
+  clinical_validation: not_assessed

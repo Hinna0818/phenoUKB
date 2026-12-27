@@ -1,0 +1,90 @@
+metadata:
+  phenotype_id: colorectal_cancer
+  definition_id: curated_colorectal_cancer
+  source_id: Colorectal_Cancer
+  name: "Colorectal Cancer"
+  group: Cancer
+  phenotype_type: disease
+  description: "Colorectal Cancer in hospital or death records, or a cancer registration with malignant behaviour (3)."
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "C18", code_label: "Malignant neoplasm of colon"}
+      - {code: "C19", code_label: "Malignant neoplasm of rectosigmoid junction"}
+      - {code: "C20", code_label: "Malignant neoplasm of rectum"}
+    reference_ids: [pmid_34601599, ukba, ukb_coding_19]
+  - branch_id: icd9
+    data_source: hospital
+    code_system: ICD9
+    field_id: 41271
+    field_provenance: dictionary
+    date_field_id: 41281
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "153", code_label: "Malignant neoplasm of colon"}
+      - {code: "1540", code_label: "Malignant neoplasm of rectosigmoid junction"}
+      - {code: "1541", code_label: "Malignant neoplasm of rectum"}
+    reference_ids: [ukba, ukb_coding_87]
+  - branch_id: death
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    field_provenance: package
+    date_field_id: 40000
+    secondary_field_id: 40002
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "C18", code_label: "Malignant neoplasm of colon"}
+      - {code: "C19", code_label: "Malignant neoplasm of rectosigmoid junction"}
+      - {code: "C20", code_label: "Malignant neoplasm of rectum"}
+    reference_ids: [ukba, ukb_coding_19]
+  - branch_id: registry
+    data_source: cancer_registry
+    code_system: ICD10
+    field_id: 40006
+    field_provenance: dictionary
+    date_field_id: 40005
+    behaviour: {field_id: 40012, value: 3}
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code: "C18", code_label: "Malignant neoplasm of colon"}
+      - {code: "C19", code_label: "Malignant neoplasm of rectosigmoid junction"}
+      - {code: "C20", code_label: "Malignant neoplasm of rectum"}
+    reference_ids: [ukba, ukb_coding_19, ukb_coding_39]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_34601599
+    location: "Table 2, colorectal cancer"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Colorectal_Cancer"
+    evidence_role: adaptation
+    notes: "Table 2, colorectal cancer (C18 to C20). Combine colon (153), rectosigmoid junction (1540) and rectum (1541). Exclude anal cancer, personal history and self-report."
+  - reference_id: ukb_coding_19
+    location: "ICD10, C18, C19, C20"
+    evidence_role: coding
+  - reference_id: ukb_coding_87
+    location: "ICD9, 153, 1540, 1541"
+    evidence_role: coding
+  - reference_id: ukb_coding_39
+    location: "Field 40012, value 3"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://doi.org/10.1210/clinem/dgab713"
+  review_status: reviewed
+  clinical_validation: not_assessed

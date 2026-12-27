@@ -1,0 +1,95 @@
+metadata:
+  phenotype_id: heart
+  definition_id: pomegranate_heart
+  source_id: heart
+  name: "Infections of the Heart"
+  group: Infections
+  phenotype_type: disease
+  description: "Heart infections defined by the listed ICD-10 codes."
+ontologies:
+  SNOMED-CT: "128403000"
+definitions:
+  - branch_id: hospital
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    original_field_id: 41202
+    original_secondary_field_id: 41204
+    field_provenance: package
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code_raw: "A39.5", code: "A395", upstream_event_type: any}
+      - {code_raw: "A52.0", code: "A520", upstream_event_type: any}
+      - {code_raw: "B33.2", code: "B332", upstream_event_type: any}
+      - {code_raw: "B37.6", code: "B376", upstream_event_type: any}
+      - {code_raw: "I30.1", code: "I301", upstream_event_type: any}
+      - {code_raw: "I32.0", code: "I320", upstream_event_type: any}
+      - {code_raw: "I32.1", code: "I321", upstream_event_type: any}
+      - {code_raw: "I33.0", code: "I330", upstream_event_type: any}
+      - {code_raw: "I40.0", code: "I400", upstream_event_type: any}
+      - {code_raw: "I41.0", code: "I410", upstream_event_type: any}
+      - {code_raw: "I41.1", code: "I411", upstream_event_type: any}
+      - {code_raw: "I41.2", code: "I412", upstream_event_type: any}
+      - {code_raw: "I43.0", code: "I430", upstream_event_type: any}
+      - {code_raw: "I98.0", code: "I980", upstream_event_type: any}
+      - {code_raw: "I98.1", code: "I981", upstream_event_type: any}
+    reference_ids: [pomegranate_heart, pmid_40634319, ukb_coding_19, ukba_pomegranate]
+  - branch_id: death_registry
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    secondary_field_id: 40002
+    field_provenance: publication
+    date_field_id: 40000
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code_raw: "A39.5", code: "A395", upstream_event_type: any}
+      - {code_raw: "A52.0", code: "A520", upstream_event_type: any}
+      - {code_raw: "B33.2", code: "B332", upstream_event_type: any}
+      - {code_raw: "B37.6", code: "B376", upstream_event_type: any}
+      - {code_raw: "I30.1", code: "I301", upstream_event_type: any}
+      - {code_raw: "I32.0", code: "I320", upstream_event_type: any}
+      - {code_raw: "I32.1", code: "I321", upstream_event_type: any}
+      - {code_raw: "I33.0", code: "I330", upstream_event_type: any}
+      - {code_raw: "I40.0", code: "I400", upstream_event_type: any}
+      - {code_raw: "I41.0", code: "I410", upstream_event_type: any}
+      - {code_raw: "I41.1", code: "I411", upstream_event_type: any}
+      - {code_raw: "I41.2", code: "I412", upstream_event_type: any}
+      - {code_raw: "I43.0", code: "I430", upstream_event_type: any}
+      - {code_raw: "I98.0", code: "I980", upstream_event_type: any}
+      - {code_raw: "I98.1", code: "I981", upstream_event_type: any}
+    reference_ids: [pomegranate_heart, pmid_40634319, ukb_coding_19, ukba_pomegranate]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pomegranate_heart
+    location: "algorithms/heart.yaml - metadata and definitions for 41202, 41204, 40001, 40002"
+    evidence_role: code_definition
+  - reference_id: pmid_40634319
+    location: "Torralbo et al. (2025), Methods and linked Pomegranate algorithm heart.yaml"
+    evidence_role: code_definition
+  - reference_id: ukb_coding_19
+    location: ICD-10 codes for hospital diagnoses and causes of death
+    evidence_role: coding
+  - reference_id: ukba_pomegranate
+    location: R/catalogs.R - .catalog_to_disease_definition and .catalog_codes_to_pattern
+    evidence_role: adaptation
+    notes: "Use 41270 with 41280 for inpatient records and prefix matching for ICD-10."
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: pomegranate
+  source_version: "f0db06a982b1cd4b15700421c13d30d2c273226a"
+  source_url: https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/heart.yaml
+  pomegranate:
+    schema_version: "1.2"
+    variable_name: "heart"
+    uuid: "e0d8e0f3-d9ea-4be6-87cc-c9a86a606def"
+    sex: all
+    is_adult: true
+  review_status: reviewed
+  clinical_validation: not_assessed

@@ -1,0 +1,40 @@
+metadata:
+  phenotype_id: multiple_system_atrophy
+  definition_id: curated_multiple_system_atrophy
+  source_id: Multiple_System_Atrophy
+  name: "Multiple System Atrophy"
+  group: Neurological
+  phenotype_type: disease
+  description: "UK Biobank algorithm only. Use date field 42036 and report source 42037."
+definitions:
+  - branch_id: algo
+    data_source: algorithm
+    code_system: UKB_Algorithm
+    field_id: 42036
+    field_provenance: dictionary
+    date_field_id: 42036
+    source_field_id: 42037
+    date_type: date
+    match_rule: field
+    reference_ids: [ukb_algo, ukba, ukb_coding_300]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: ukb_algo
+    location: "UKB multiple system atrophy, first report date 42036 and source 42037. Resource 460 v2.0, pp. 22-23, MSA column"
+    evidence_role: code_definition
+  - reference_id: ukba
+    location: "R/disease_definitions.R, Multiple_System_Atrophy"
+    evidence_role: adaptation
+    notes: "UKB multiple system atrophy, first report date 42036 and source 42037. Resource 460 v2.0, pp. 22-23, MSA column (https://biobank.ndph.ox.ac.uk/showcase/ukb/docs/alg_outcome_main.pdf#page=22)."
+  - reference_id: ukb_coding_300
+    location: "Report source field 42037"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=42036"
+  review_status: reviewed
+  clinical_validation: not_assessed

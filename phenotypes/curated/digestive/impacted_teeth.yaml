@@ -1,0 +1,38 @@
+metadata:
+  phenotype_id: impacted_teeth
+  definition_id: curated_impacted_teeth
+  source_id: Impacted_Teeth
+  name: "Impacted teeth"
+  group: Digestive
+  phenotype_type: condition
+  description: Inpatient diagnoses only. Death certificates alone do not qualify.
+definitions:
+  - branch_id: icd10
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    field_provenance: dictionary
+    date_field_id: 41280
+    date_type: date
+    match_rule: exact
+    codes:
+      - {code: "K011", code_label: "Impacted teeth"}
+    reference_ids: [pmid_42860408, ukb_coding_19]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pmid_42860408
+    location: "Supplementary Data 6, row 372"
+    evidence_role: code_definition
+    notes: "Inpatient ICD-10 only (41270 mapped here). The study also used primary care and self-report. Subset of embedded_and_impacted_teeth."
+  - reference_id: ukb_coding_19
+    location: "Field 41270, K011"
+    evidence_role: coding
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: curated
+  source_url: "https://pmc-oa-opendata.s3.amazonaws.com/PMC13655183.1/41467_2026_77365_MOESM5_ESM.xlsx"
+  review_status: reviewed
+  clinical_validation: not_assessed

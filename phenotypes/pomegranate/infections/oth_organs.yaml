@@ -1,0 +1,509 @@
+metadata:
+  phenotype_id: oth_organs
+  definition_id: pomegranate_oth_organs
+  source_id: oth_organs
+  name: "Infections of Other or unspecified organs"
+  group: Infections
+  phenotype_type: disease
+  description: "Infections of Other or unspecified organs recorded in hospital or death data."
+definitions:
+  - branch_id: hospital
+    data_source: hospital
+    code_system: ICD10
+    field_id: 41270
+    original_field_id: 41202
+    original_secondary_field_id: 41204
+    field_provenance: package
+    date_field_id: 41280
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code_raw: "A02.2", code: "A022", upstream_event_type: any, upstream_code_label: "Localized salmonella infections"}
+      - {code_raw: "A02.8", code: "A028", upstream_event_type: any, upstream_code_label: "Other specified salmonella infections"}
+      - {code_raw: "A02.9", code: "A029", upstream_event_type: any}
+      - {code_raw: "A06.8", code: "A068", upstream_event_type: any}
+      - {code_raw: "A06.9", code: "A069", upstream_event_type: any}
+      - {code_raw: "A18.7", code: "A187", upstream_event_type: any}
+      - {code_raw: "A18.8", code: "A188", upstream_event_type: any}
+      - {code_raw: "A19", code: "A19", upstream_event_type: any}
+      - {code_raw: "A20.8", code: "A208", upstream_event_type: any}
+      - {code_raw: "A20.9", code: "A209", upstream_event_type: any}
+      - {code_raw: "A21.7", code: "A217", upstream_event_type: any}
+      - {code_raw: "A21.8", code: "A218", upstream_event_type: any}
+      - {code_raw: "A21.9", code: "A219", upstream_event_type: any}
+      - {code_raw: "A22.8", code: "A228", upstream_event_type: any}
+      - {code_raw: "A22.9", code: "A229", upstream_event_type: any}
+      - {code_raw: "A23", code: "A23", upstream_event_type: any}
+      - {code_raw: "A24", code: "A24", upstream_event_type: any}
+      - {code_raw: "A25", code: "A25", upstream_event_type: any}
+      - {code_raw: "A26.8", code: "A268", upstream_event_type: any}
+      - {code_raw: "A26.9", code: "A269", upstream_event_type: any}
+      - {code_raw: "A27", code: "A27", upstream_event_type: any}
+      - {code_raw: "A28", code: "A28", upstream_event_type: any}
+      - {code_raw: "A30", code: "A30", upstream_event_type: any}
+      - {code_raw: "A31.8", code: "A318", upstream_event_type: any}
+      - {code_raw: "A31.9", code: "A319", upstream_event_type: any}
+      - {code_raw: "A32.8", code: "A328", upstream_event_type: any}
+      - {code_raw: "A32.9", code: "A329", upstream_event_type: any}
+      - {code_raw: "A35", code: "A35", upstream_event_type: any}
+      - {code_raw: "A36.8", code: "A368", upstream_event_type: any}
+      - {code_raw: "A36.9", code: "A369", upstream_event_type: any}
+      - {code_raw: "A38", code: "A38", upstream_event_type: any}
+      - {code_raw: "A39.8", code: "A398", upstream_event_type: any}
+      - {code_raw: "A39.9", code: "A399", upstream_event_type: any}
+      - {code_raw: "A42.1", code: "A421", upstream_event_type: any}
+      - {code_raw: "A42.2", code: "A422", upstream_event_type: any}
+      - {code_raw: "A42.8", code: "A428", upstream_event_type: any}
+      - {code_raw: "A42.9", code: "A429", upstream_event_type: any}
+      - {code_raw: "A43.8", code: "A438", upstream_event_type: any}
+      - {code_raw: "A43.9", code: "A439", upstream_event_type: any}
+      - {code_raw: "A44", code: "A44", upstream_event_type: any}
+      - {code_raw: "A48", code: "A48", upstream_event_type: any}
+      - {code_raw: "A49", code: "A49", upstream_event_type: any}
+      - {code_raw: "A50", code: "A50", upstream_event_type: any}
+      - {code_raw: "A51.2", code: "A512", upstream_event_type: any}
+      - {code_raw: "A51.4", code: "A514", upstream_event_type: any}
+      - {code_raw: "A51.5", code: "A515", upstream_event_type: any}
+      - {code_raw: "A51.9", code: "A519", upstream_event_type: any}
+      - {code_raw: "A52.7", code: "A527", upstream_event_type: any}
+      - {code_raw: "A52.8", code: "A528", upstream_event_type: any}
+      - {code_raw: "A52.9", code: "A529", upstream_event_type: any}
+      - {code_raw: "A53", code: "A53", upstream_event_type: any}
+      - {code_raw: "A54.8", code: "A548", upstream_event_type: any}
+      - {code_raw: "A54.9", code: "A549", upstream_event_type: any}
+      - {code_raw: "A56.8", code: "A568", upstream_event_type: any}
+      - {code_raw: "A59.8", code: "A598", upstream_event_type: any}
+      - {code_raw: "A59.9", code: "A599", upstream_event_type: any}
+      - {code_raw: "A63.8", code: "A638", upstream_event_type: any}
+      - {code_raw: "A64", code: "A64", upstream_event_type: any}
+      - {code_raw: "A65", code: "A65", upstream_event_type: any, upstream_code_label: "Nonvenereal syphilis"}
+      - {code_raw: "A66", code: "A66", upstream_event_type: any}
+      - {code_raw: "A67", code: "A67", upstream_event_type: any}
+      - {code_raw: "A68", code: "A68", upstream_event_type: any}
+      - {code_raw: "A69", code: "A69", upstream_event_type: any}
+      - {code_raw: "A70", code: "A70", upstream_event_type: any}
+      - {code_raw: "A74.8", code: "A748", upstream_event_type: any}
+      - {code_raw: "A74.9", code: "A749", upstream_event_type: any}
+      - {code_raw: "A75", code: "A75", upstream_event_type: any}
+      - {code_raw: "A77", code: "A77", upstream_event_type: any}
+      - {code_raw: "A78", code: "A78", upstream_event_type: any}
+      - {code_raw: "A79", code: "A79", upstream_event_type: any}
+      - {code_raw: "A90", code: "A90", upstream_event_type: any}
+      - {code_raw: "A91", code: "A91", upstream_event_type: any}
+      - {code_raw: "A92", code: "A92", upstream_event_type: any}
+      - {code_raw: "A93", code: "A93", upstream_event_type: any}
+      - {code_raw: "A94", code: "A94", upstream_event_type: any}
+      - {code_raw: "A95", code: "A95", upstream_event_type: any}
+      - {code_raw: "A96", code: "A96", upstream_event_type: any}
+      - {code_raw: "A98", code: "A98", upstream_event_type: any}
+      - {code_raw: "A99", code: "A99", upstream_event_type: any}
+      - {code_raw: "B00.2", code: "B002", upstream_event_type: any}
+      - {code_raw: "B00.7", code: "B007", upstream_event_type: any}
+      - {code_raw: "B00.8", code: "B008", upstream_event_type: any}
+      - {code_raw: "B00.9", code: "B009", upstream_event_type: any}
+      - {code_raw: "B01.8", code: "B018", upstream_event_type: any}
+      - {code_raw: "B01.9", code: "B019", upstream_event_type: any, upstream_code_label: "Varicella without complication"}
+      - {code_raw: "B02.7", code: "B027", upstream_event_type: any}
+      - {code_raw: "B02.8", code: "B028", upstream_event_type: any}
+      - {code_raw: "B02.9", code: "B029", upstream_event_type: any}
+      - {code_raw: "B05.8", code: "B058", upstream_event_type: any}
+      - {code_raw: "B05.9", code: "B059", upstream_event_type: any}
+      - {code_raw: "B06.8", code: "B068", upstream_event_type: any}
+      - {code_raw: "B06.9", code: "B069", upstream_event_type: any}
+      - {code_raw: "B20", code: "B20", upstream_event_type: any}
+      - {code_raw: "B21", code: "B21", upstream_event_type: any}
+      - {code_raw: "B22", code: "B22", upstream_event_type: any}
+      - {code_raw: "B23", code: "B23", upstream_event_type: any}
+      - {code_raw: "B24", code: "B24", upstream_event_type: any}
+      - {code_raw: "B25.2", code: "B252", upstream_event_type: any}
+      - {code_raw: "B25.8", code: "B258", upstream_event_type: any}
+      - {code_raw: "B25.9", code: "B259", upstream_event_type: any}
+      - {code_raw: "B26.8", code: "B268", upstream_event_type: any}
+      - {code_raw: "B26.9", code: "B269", upstream_event_type: any}
+      - {code_raw: "B33.0", code: "B330", upstream_event_type: any}
+      - {code_raw: "B33.1", code: "B331", upstream_event_type: any}
+      - {code_raw: "B33.3", code: "B333", upstream_event_type: any}
+      - {code_raw: "B33.4", code: "B334", upstream_event_type: any, upstream_code_label: "Hantavirus (cardio-)pulmonary syndrome"}
+      - {code_raw: "B33.8", code: "B338", upstream_event_type: any}
+      - {code_raw: "B34", code: "B34", upstream_event_type: any}
+      - {code_raw: "B37.0", code: "B370", upstream_event_type: any}
+      - {code_raw: "B37.8", code: "B378", upstream_event_type: any}
+      - {code_raw: "B37.9", code: "B379", upstream_event_type: any}
+      - {code_raw: "B38.7", code: "B387", upstream_event_type: any}
+      - {code_raw: "B38.8", code: "B388", upstream_event_type: any}
+      - {code_raw: "B38.9", code: "B389", upstream_event_type: any}
+      - {code_raw: "B39.3", code: "B393", upstream_event_type: any}
+      - {code_raw: "B39.4", code: "B394", upstream_event_type: any}
+      - {code_raw: "B39.5", code: "B395", upstream_event_type: any}
+      - {code_raw: "B39.9", code: "B399", upstream_event_type: any}
+      - {code_raw: "B40.7", code: "B407", upstream_event_type: any}
+      - {code_raw: "B40.8", code: "B408", upstream_event_type: any}
+      - {code_raw: "B40.9", code: "B409", upstream_event_type: any}
+      - {code_raw: "B41.7", code: "B417", upstream_event_type: any}
+      - {code_raw: "B41.8", code: "B418", upstream_event_type: any}
+      - {code_raw: "B41.9", code: "B419", upstream_event_type: any}
+      - {code_raw: "B42.7", code: "B427", upstream_event_type: any}
+      - {code_raw: "B42.8", code: "B428", upstream_event_type: any}
+      - {code_raw: "B42.9", code: "B429", upstream_event_type: any}
+      - {code_raw: "B43.8", code: "B438", upstream_event_type: any}
+      - {code_raw: "B43.9", code: "B439", upstream_event_type: any}
+      - {code_raw: "B44.7", code: "B447", upstream_event_type: any}
+      - {code_raw: "B44.8", code: "B448", upstream_event_type: any}
+      - {code_raw: "B44.9", code: "B449", upstream_event_type: any}
+      - {code_raw: "B45.7", code: "B457", upstream_event_type: any}
+      - {code_raw: "B45.8", code: "B458", upstream_event_type: any}
+      - {code_raw: "B45.9", code: "B459", upstream_event_type: any}
+      - {code_raw: "B46.1", code: "B461", upstream_event_type: any}
+      - {code_raw: "B46.4", code: "B464", upstream_event_type: any}
+      - {code_raw: "B46.5", code: "B465", upstream_event_type: any}
+      - {code_raw: "B46.8", code: "B468", upstream_event_type: any}
+      - {code_raw: "B46.9", code: "B469", upstream_event_type: any}
+      - {code_raw: "B47.0", code: "B470", upstream_event_type: any}
+      - {code_raw: "B47.1", code: "B471", upstream_event_type: any}
+      - {code_raw: "B47.9", code: "B479", upstream_event_type: any}
+      - {code_raw: "B48", code: "B48", upstream_event_type: any}
+      - {code_raw: "B49", code: "B49", upstream_event_type: any}
+      - {code_raw: "B50.8", code: "B508", upstream_event_type: any}
+      - {code_raw: "B50.9", code: "B509", upstream_event_type: any}
+      - {code_raw: "B51", code: "B51", upstream_event_type: any}
+      - {code_raw: "B52", code: "B52", upstream_event_type: any}
+      - {code_raw: "B53", code: "B53", upstream_event_type: any}
+      - {code_raw: "B54", code: "B54", upstream_event_type: any}
+      - {code_raw: "B55.0", code: "B550", upstream_event_type: any}
+      - {code_raw: "B55.2", code: "B552", upstream_event_type: any}
+      - {code_raw: "B55.9", code: "B559", upstream_event_type: any}
+      - {code_raw: "B57", code: "B57", upstream_event_type: any}
+      - {code_raw: "B58.8", code: "B588", upstream_event_type: any}
+      - {code_raw: "B58.9", code: "B589", upstream_event_type: any}
+      - {code_raw: "B60", code: "B60", upstream_event_type: any}
+      - {code_raw: "B64", code: "B64", upstream_event_type: any}
+      - {code_raw: "B65", code: "B65", upstream_event_type: any}
+      - {code_raw: "B66", code: "B66", upstream_event_type: any}
+      - {code_raw: "B67.3", code: "B673", upstream_event_type: any}
+      - {code_raw: "B67.4", code: "B674", upstream_event_type: any}
+      - {code_raw: "B67.6", code: "B676", upstream_event_type: any}
+      - {code_raw: "B67.7", code: "B677", upstream_event_type: any}
+      - {code_raw: "B67.9", code: "B679", upstream_event_type: any}
+      - {code_raw: "B68", code: "B68", upstream_event_type: any}
+      - {code_raw: "B69.8", code: "B698", upstream_event_type: any}
+      - {code_raw: "B69.9", code: "B699", upstream_event_type: any}
+      - {code_raw: "B70", code: "B70", upstream_event_type: any}
+      - {code_raw: "B71", code: "B71", upstream_event_type: any}
+      - {code_raw: "B72", code: "B72", upstream_event_type: any}
+      - {code_raw: "B73", code: "B73", upstream_event_type: any}
+      - {code_raw: "B74", code: "B74", upstream_event_type: any}
+      - {code_raw: "B75", code: "B75", upstream_event_type: any}
+      - {code_raw: "B76", code: "B76", upstream_event_type: any}
+      - {code_raw: "B77", code: "B77", upstream_event_type: any}
+      - {code_raw: "B78.7", code: "B787", upstream_event_type: any}
+      - {code_raw: "B78.9", code: "B789", upstream_event_type: any}
+      - {code_raw: "B79", code: "B79", upstream_event_type: any}
+      - {code_raw: "B80", code: "B80", upstream_event_type: any}
+      - {code_raw: "B83", code: "B83", upstream_event_type: any}
+      - {code_raw: "B87.8", code: "B878", upstream_event_type: any}
+      - {code_raw: "B87.9", code: "B879", upstream_event_type: any}
+      - {code_raw: "B89", code: "B89", upstream_event_type: any}
+      - {code_raw: "B90.8", code: "B908", upstream_event_type: any}
+      - {code_raw: "B90.9", code: "B909", upstream_event_type: any}
+      - {code_raw: "B92", code: "B92", upstream_event_type: any}
+      - {code_raw: "B94.8", code: "B948", upstream_event_type: any}
+      - {code_raw: "B94.9", code: "B949", upstream_event_type: any}
+      - {code_raw: "B95", code: "B95", upstream_event_type: any}
+      - {code_raw: "B96", code: "B96", upstream_event_type: any, upstream_code_label: "Other specified bacterial agents as the cause of diseases classified to other chapters"}
+      - {code_raw: "B97", code: "B97", upstream_event_type: any}
+      - {code_raw: "B98.1", code: "B981", upstream_event_type: any}
+      - {code_raw: "B99", code: "B99", upstream_event_type: any}
+      - {code_raw: "G04.1", code: "G041", upstream_event_type: any}
+      - {code_raw: "G53.0", code: "G530", upstream_event_type: any}
+      - {code_raw: "G53.1", code: "G531", upstream_event_type: any}
+      - {code_raw: "G63.0", code: "G630", upstream_event_type: any}
+      - {code_raw: "G94.0", code: "G940", upstream_event_type: any}
+      - {code_raw: "J09", code: "J09", upstream_event_type: any, upstream_code_label: "Influenza due to identified avian influenza virus"}
+      - {code_raw: "J10.1", code: "J101", upstream_event_type: any, upstream_code_label: "Influenza with other respiratory manifestations, other influenza virus identified"}
+      - {code_raw: "J10.8", code: "J108", upstream_event_type: any, upstream_code_label: "Influenza with other manifestations, other influenza virus identified"}
+      - {code_raw: "J11.1", code: "J111", upstream_event_type: any}
+      - {code_raw: "J11.8", code: "J118", upstream_event_type: any}
+      - {code_raw: "J37", code: "J37", upstream_event_type: any}
+      - {code_raw: "J85.3", code: "J853", upstream_event_type: any}
+      - {code_raw: "M60.0", code: "M600", upstream_event_type: any}
+      - {code_raw: "M63.0", code: "M630", upstream_event_type: any}
+      - {code_raw: "M63.2", code: "M632", upstream_event_type: any}
+      - {code_raw: "M65.0", code: "M650", upstream_event_type: any}
+      - {code_raw: "M65.1", code: "M651", upstream_event_type: any}
+      - {code_raw: "M68.0", code: "M680", upstream_event_type: any}
+      - {code_raw: "M71.0", code: "M710", upstream_event_type: any}
+      - {code_raw: "M71.1", code: "M711", upstream_event_type: any}
+      - {code_raw: "M72.6", code: "M726", upstream_event_type: any}
+      - {code_raw: "M73.1", code: "M731", upstream_event_type: any}
+      - {code_raw: "P35", code: "P35", upstream_event_type: any}
+      - {code_raw: "P37", code: "P37", upstream_event_type: any}
+      - {code_raw: "P39.0", code: "P390", upstream_event_type: any}
+      - {code_raw: "P39.2", code: "P392", upstream_event_type: any, upstream_code_label: "Intra-amniotic infection of fetus, not elsewhere classified"}
+      - {code_raw: "P39.8", code: "P398", upstream_event_type: any}
+      - {code_raw: "P39.9", code: "P399", upstream_event_type: any}
+    reference_ids: [pomegranate_oth_organs, pmid_40634319, ukb_coding_19, ukba_pomegranate]
+  - branch_id: death_registry
+    data_source: death_registry
+    code_system: ICD10
+    field_id: 40001
+    secondary_field_id: 40002
+    field_provenance: publication
+    date_field_id: 40000
+    date_type: date
+    match_rule: prefix
+    codes:
+      - {code_raw: "A02.2", code: "A022", upstream_event_type: any, upstream_code_label: "Localized salmonella infections"}
+      - {code_raw: "A02.8", code: "A028", upstream_event_type: any, upstream_code_label: "Other specified salmonella infections"}
+      - {code_raw: "A02.9", code: "A029", upstream_event_type: any}
+      - {code_raw: "A06.8", code: "A068", upstream_event_type: any}
+      - {code_raw: "A06.9", code: "A069", upstream_event_type: any}
+      - {code_raw: "A18.7", code: "A187", upstream_event_type: any}
+      - {code_raw: "A18.8", code: "A188", upstream_event_type: any}
+      - {code_raw: "A19", code: "A19", upstream_event_type: any}
+      - {code_raw: "A20.8", code: "A208", upstream_event_type: any}
+      - {code_raw: "A20.9", code: "A209", upstream_event_type: any}
+      - {code_raw: "A21.7", code: "A217", upstream_event_type: any}
+      - {code_raw: "A21.8", code: "A218", upstream_event_type: any}
+      - {code_raw: "A21.9", code: "A219", upstream_event_type: any}
+      - {code_raw: "A22.8", code: "A228", upstream_event_type: any}
+      - {code_raw: "A22.9", code: "A229", upstream_event_type: any}
+      - {code_raw: "A23", code: "A23", upstream_event_type: any}
+      - {code_raw: "A24", code: "A24", upstream_event_type: any}
+      - {code_raw: "A25", code: "A25", upstream_event_type: any}
+      - {code_raw: "A26.8", code: "A268", upstream_event_type: any}
+      - {code_raw: "A26.9", code: "A269", upstream_event_type: any}
+      - {code_raw: "A27", code: "A27", upstream_event_type: any}
+      - {code_raw: "A28", code: "A28", upstream_event_type: any}
+      - {code_raw: "A30", code: "A30", upstream_event_type: any}
+      - {code_raw: "A31.8", code: "A318", upstream_event_type: any}
+      - {code_raw: "A31.9", code: "A319", upstream_event_type: any}
+      - {code_raw: "A32.8", code: "A328", upstream_event_type: any}
+      - {code_raw: "A32.9", code: "A329", upstream_event_type: any}
+      - {code_raw: "A35", code: "A35", upstream_event_type: any}
+      - {code_raw: "A36.8", code: "A368", upstream_event_type: any}
+      - {code_raw: "A36.9", code: "A369", upstream_event_type: any}
+      - {code_raw: "A38", code: "A38", upstream_event_type: any}
+      - {code_raw: "A39.8", code: "A398", upstream_event_type: any}
+      - {code_raw: "A39.9", code: "A399", upstream_event_type: any}
+      - {code_raw: "A42.1", code: "A421", upstream_event_type: any}
+      - {code_raw: "A42.2", code: "A422", upstream_event_type: any}
+      - {code_raw: "A42.8", code: "A428", upstream_event_type: any}
+      - {code_raw: "A42.9", code: "A429", upstream_event_type: any}
+      - {code_raw: "A43.8", code: "A438", upstream_event_type: any}
+      - {code_raw: "A43.9", code: "A439", upstream_event_type: any}
+      - {code_raw: "A44", code: "A44", upstream_event_type: any}
+      - {code_raw: "A48", code: "A48", upstream_event_type: any}
+      - {code_raw: "A49", code: "A49", upstream_event_type: any}
+      - {code_raw: "A50", code: "A50", upstream_event_type: any}
+      - {code_raw: "A51.2", code: "A512", upstream_event_type: any}
+      - {code_raw: "A51.4", code: "A514", upstream_event_type: any}
+      - {code_raw: "A51.5", code: "A515", upstream_event_type: any}
+      - {code_raw: "A51.9", code: "A519", upstream_event_type: any}
+      - {code_raw: "A52.7", code: "A527", upstream_event_type: any}
+      - {code_raw: "A52.8", code: "A528", upstream_event_type: any}
+      - {code_raw: "A52.9", code: "A529", upstream_event_type: any}
+      - {code_raw: "A53", code: "A53", upstream_event_type: any}
+      - {code_raw: "A54.8", code: "A548", upstream_event_type: any}
+      - {code_raw: "A54.9", code: "A549", upstream_event_type: any}
+      - {code_raw: "A56.8", code: "A568", upstream_event_type: any}
+      - {code_raw: "A59.8", code: "A598", upstream_event_type: any}
+      - {code_raw: "A59.9", code: "A599", upstream_event_type: any}
+      - {code_raw: "A63.8", code: "A638", upstream_event_type: any}
+      - {code_raw: "A64", code: "A64", upstream_event_type: any}
+      - {code_raw: "A65", code: "A65", upstream_event_type: any, upstream_code_label: "Nonvenereal syphilis"}
+      - {code_raw: "A66", code: "A66", upstream_event_type: any}
+      - {code_raw: "A67", code: "A67", upstream_event_type: any}
+      - {code_raw: "A68", code: "A68", upstream_event_type: any}
+      - {code_raw: "A69", code: "A69", upstream_event_type: any}
+      - {code_raw: "A70", code: "A70", upstream_event_type: any}
+      - {code_raw: "A74.8", code: "A748", upstream_event_type: any}
+      - {code_raw: "A74.9", code: "A749", upstream_event_type: any}
+      - {code_raw: "A75", code: "A75", upstream_event_type: any}
+      - {code_raw: "A77", code: "A77", upstream_event_type: any}
+      - {code_raw: "A78", code: "A78", upstream_event_type: any}
+      - {code_raw: "A79", code: "A79", upstream_event_type: any}
+      - {code_raw: "A90", code: "A90", upstream_event_type: any}
+      - {code_raw: "A91", code: "A91", upstream_event_type: any}
+      - {code_raw: "A92", code: "A92", upstream_event_type: any}
+      - {code_raw: "A93", code: "A93", upstream_event_type: any}
+      - {code_raw: "A94", code: "A94", upstream_event_type: any}
+      - {code_raw: "A95", code: "A95", upstream_event_type: any}
+      - {code_raw: "A96", code: "A96", upstream_event_type: any}
+      - {code_raw: "A98", code: "A98", upstream_event_type: any}
+      - {code_raw: "A99", code: "A99", upstream_event_type: any}
+      - {code_raw: "B00.2", code: "B002", upstream_event_type: any}
+      - {code_raw: "B00.7", code: "B007", upstream_event_type: any}
+      - {code_raw: "B00.8", code: "B008", upstream_event_type: any}
+      - {code_raw: "B00.9", code: "B009", upstream_event_type: any}
+      - {code_raw: "B01.8", code: "B018", upstream_event_type: any}
+      - {code_raw: "B01.9", code: "B019", upstream_event_type: any, upstream_code_label: "Varicella without complication"}
+      - {code_raw: "B02.7", code: "B027", upstream_event_type: any}
+      - {code_raw: "B02.8", code: "B028", upstream_event_type: any}
+      - {code_raw: "B02.9", code: "B029", upstream_event_type: any}
+      - {code_raw: "B05.8", code: "B058", upstream_event_type: any}
+      - {code_raw: "B05.9", code: "B059", upstream_event_type: any}
+      - {code_raw: "B06.8", code: "B068", upstream_event_type: any}
+      - {code_raw: "B06.9", code: "B069", upstream_event_type: any}
+      - {code_raw: "B20", code: "B20", upstream_event_type: any}
+      - {code_raw: "B21", code: "B21", upstream_event_type: any}
+      - {code_raw: "B22", code: "B22", upstream_event_type: any}
+      - {code_raw: "B23", code: "B23", upstream_event_type: any}
+      - {code_raw: "B24", code: "B24", upstream_event_type: any}
+      - {code_raw: "B25.2", code: "B252", upstream_event_type: any}
+      - {code_raw: "B25.8", code: "B258", upstream_event_type: any}
+      - {code_raw: "B25.9", code: "B259", upstream_event_type: any}
+      - {code_raw: "B26.8", code: "B268", upstream_event_type: any}
+      - {code_raw: "B26.9", code: "B269", upstream_event_type: any}
+      - {code_raw: "B33.0", code: "B330", upstream_event_type: any}
+      - {code_raw: "B33.1", code: "B331", upstream_event_type: any}
+      - {code_raw: "B33.3", code: "B333", upstream_event_type: any}
+      - {code_raw: "B33.4", code: "B334", upstream_event_type: any, upstream_code_label: "Hantavirus (cardio-)pulmonary syndrome"}
+      - {code_raw: "B33.8", code: "B338", upstream_event_type: any}
+      - {code_raw: "B34", code: "B34", upstream_event_type: any}
+      - {code_raw: "B37.0", code: "B370", upstream_event_type: any}
+      - {code_raw: "B37.8", code: "B378", upstream_event_type: any}
+      - {code_raw: "B37.9", code: "B379", upstream_event_type: any}
+      - {code_raw: "B38.7", code: "B387", upstream_event_type: any}
+      - {code_raw: "B38.8", code: "B388", upstream_event_type: any}
+      - {code_raw: "B38.9", code: "B389", upstream_event_type: any}
+      - {code_raw: "B39.3", code: "B393", upstream_event_type: any}
+      - {code_raw: "B39.4", code: "B394", upstream_event_type: any}
+      - {code_raw: "B39.5", code: "B395", upstream_event_type: any}
+      - {code_raw: "B39.9", code: "B399", upstream_event_type: any}
+      - {code_raw: "B40.7", code: "B407", upstream_event_type: any}
+      - {code_raw: "B40.8", code: "B408", upstream_event_type: any}
+      - {code_raw: "B40.9", code: "B409", upstream_event_type: any}
+      - {code_raw: "B41.7", code: "B417", upstream_event_type: any}
+      - {code_raw: "B41.8", code: "B418", upstream_event_type: any}
+      - {code_raw: "B41.9", code: "B419", upstream_event_type: any}
+      - {code_raw: "B42.7", code: "B427", upstream_event_type: any}
+      - {code_raw: "B42.8", code: "B428", upstream_event_type: any}
+      - {code_raw: "B42.9", code: "B429", upstream_event_type: any}
+      - {code_raw: "B43.8", code: "B438", upstream_event_type: any}
+      - {code_raw: "B43.9", code: "B439", upstream_event_type: any}
+      - {code_raw: "B44.7", code: "B447", upstream_event_type: any}
+      - {code_raw: "B44.8", code: "B448", upstream_event_type: any}
+      - {code_raw: "B44.9", code: "B449", upstream_event_type: any}
+      - {code_raw: "B45.7", code: "B457", upstream_event_type: any}
+      - {code_raw: "B45.8", code: "B458", upstream_event_type: any}
+      - {code_raw: "B45.9", code: "B459", upstream_event_type: any}
+      - {code_raw: "B46.1", code: "B461", upstream_event_type: any}
+      - {code_raw: "B46.4", code: "B464", upstream_event_type: any}
+      - {code_raw: "B46.5", code: "B465", upstream_event_type: any}
+      - {code_raw: "B46.8", code: "B468", upstream_event_type: any}
+      - {code_raw: "B46.9", code: "B469", upstream_event_type: any}
+      - {code_raw: "B47.0", code: "B470", upstream_event_type: any}
+      - {code_raw: "B47.1", code: "B471", upstream_event_type: any}
+      - {code_raw: "B47.9", code: "B479", upstream_event_type: any}
+      - {code_raw: "B48", code: "B48", upstream_event_type: any}
+      - {code_raw: "B49", code: "B49", upstream_event_type: any}
+      - {code_raw: "B50.8", code: "B508", upstream_event_type: any}
+      - {code_raw: "B50.9", code: "B509", upstream_event_type: any}
+      - {code_raw: "B51", code: "B51", upstream_event_type: any}
+      - {code_raw: "B52", code: "B52", upstream_event_type: any}
+      - {code_raw: "B53", code: "B53", upstream_event_type: any}
+      - {code_raw: "B54", code: "B54", upstream_event_type: any}
+      - {code_raw: "B55.0", code: "B550", upstream_event_type: any}
+      - {code_raw: "B55.2", code: "B552", upstream_event_type: any}
+      - {code_raw: "B55.9", code: "B559", upstream_event_type: any}
+      - {code_raw: "B57", code: "B57", upstream_event_type: any}
+      - {code_raw: "B58.8", code: "B588", upstream_event_type: any}
+      - {code_raw: "B58.9", code: "B589", upstream_event_type: any}
+      - {code_raw: "B60", code: "B60", upstream_event_type: any}
+      - {code_raw: "B64", code: "B64", upstream_event_type: any}
+      - {code_raw: "B65", code: "B65", upstream_event_type: any}
+      - {code_raw: "B66", code: "B66", upstream_event_type: any}
+      - {code_raw: "B67.3", code: "B673", upstream_event_type: any}
+      - {code_raw: "B67.4", code: "B674", upstream_event_type: any}
+      - {code_raw: "B67.6", code: "B676", upstream_event_type: any}
+      - {code_raw: "B67.7", code: "B677", upstream_event_type: any}
+      - {code_raw: "B67.9", code: "B679", upstream_event_type: any}
+      - {code_raw: "B68", code: "B68", upstream_event_type: any}
+      - {code_raw: "B69.8", code: "B698", upstream_event_type: any}
+      - {code_raw: "B69.9", code: "B699", upstream_event_type: any}
+      - {code_raw: "B70", code: "B70", upstream_event_type: any}
+      - {code_raw: "B71", code: "B71", upstream_event_type: any}
+      - {code_raw: "B72", code: "B72", upstream_event_type: any}
+      - {code_raw: "B73", code: "B73", upstream_event_type: any}
+      - {code_raw: "B74", code: "B74", upstream_event_type: any}
+      - {code_raw: "B75", code: "B75", upstream_event_type: any}
+      - {code_raw: "B76", code: "B76", upstream_event_type: any}
+      - {code_raw: "B77", code: "B77", upstream_event_type: any}
+      - {code_raw: "B78.7", code: "B787", upstream_event_type: any}
+      - {code_raw: "B78.9", code: "B789", upstream_event_type: any}
+      - {code_raw: "B79", code: "B79", upstream_event_type: any}
+      - {code_raw: "B80", code: "B80", upstream_event_type: any}
+      - {code_raw: "B83", code: "B83", upstream_event_type: any}
+      - {code_raw: "B87.8", code: "B878", upstream_event_type: any}
+      - {code_raw: "B87.9", code: "B879", upstream_event_type: any}
+      - {code_raw: "B89", code: "B89", upstream_event_type: any}
+      - {code_raw: "B90.8", code: "B908", upstream_event_type: any}
+      - {code_raw: "B90.9", code: "B909", upstream_event_type: any}
+      - {code_raw: "B92", code: "B92", upstream_event_type: any}
+      - {code_raw: "B94.8", code: "B948", upstream_event_type: any}
+      - {code_raw: "B94.9", code: "B949", upstream_event_type: any}
+      - {code_raw: "B95", code: "B95", upstream_event_type: any}
+      - {code_raw: "B96", code: "B96", upstream_event_type: any, upstream_code_label: "Other specified bacterial agents as the cause of diseases classified to other chapters"}
+      - {code_raw: "B97", code: "B97", upstream_event_type: any}
+      - {code_raw: "B98.1", code: "B981", upstream_event_type: any}
+      - {code_raw: "B99", code: "B99", upstream_event_type: any}
+      - {code_raw: "G04.1", code: "G041", upstream_event_type: any}
+      - {code_raw: "G53.0", code: "G530", upstream_event_type: any}
+      - {code_raw: "G53.1", code: "G531", upstream_event_type: any}
+      - {code_raw: "G63.0", code: "G630", upstream_event_type: any}
+      - {code_raw: "G94.0", code: "G940", upstream_event_type: any}
+      - {code_raw: "J09", code: "J09", upstream_event_type: any, upstream_code_label: "Influenza due to identified avian influenza virus"}
+      - {code_raw: "J10.1", code: "J101", upstream_event_type: any, upstream_code_label: "Influenza with other respiratory manifestations, other influenza virus identified"}
+      - {code_raw: "J10.8", code: "J108", upstream_event_type: any, upstream_code_label: "Influenza with other manifestations, other influenza virus identified"}
+      - {code_raw: "J11.1", code: "J111", upstream_event_type: any}
+      - {code_raw: "J11.8", code: "J118", upstream_event_type: any}
+      - {code_raw: "J37", code: "J37", upstream_event_type: any}
+      - {code_raw: "J85.3", code: "J853", upstream_event_type: any}
+      - {code_raw: "M60.0", code: "M600", upstream_event_type: any}
+      - {code_raw: "M63.0", code: "M630", upstream_event_type: any}
+      - {code_raw: "M63.2", code: "M632", upstream_event_type: any}
+      - {code_raw: "M65.0", code: "M650", upstream_event_type: any}
+      - {code_raw: "M65.1", code: "M651", upstream_event_type: any}
+      - {code_raw: "M68.0", code: "M680", upstream_event_type: any}
+      - {code_raw: "M71.0", code: "M710", upstream_event_type: any}
+      - {code_raw: "M71.1", code: "M711", upstream_event_type: any}
+      - {code_raw: "M72.6", code: "M726", upstream_event_type: any}
+      - {code_raw: "M73.1", code: "M731", upstream_event_type: any}
+      - {code_raw: "P35", code: "P35", upstream_event_type: any}
+      - {code_raw: "P37", code: "P37", upstream_event_type: any}
+      - {code_raw: "P39.0", code: "P390", upstream_event_type: any}
+      - {code_raw: "P39.2", code: "P392", upstream_event_type: any, upstream_code_label: "Intra-amniotic infection of fetus, not elsewhere classified"}
+      - {code_raw: "P39.8", code: "P398", upstream_event_type: any}
+      - {code_raw: "P39.9", code: "P399", upstream_event_type: any}
+    reference_ids: [pomegranate_oth_organs, pmid_40634319, ukb_coding_19, ukba_pomegranate]
+rules:
+  logic: any
+  date_rule: earliest
+references:
+  - reference_id: pomegranate_oth_organs
+    location: "algorithms/oth_organs.yaml - metadata and definitions for 41202, 41204, 40001, 40002"
+    evidence_role: code_definition
+  - reference_id: pmid_40634319
+    location: "Torralbo et al. (2025), Methods and linked Pomegranate algorithm oth_organs.yaml"
+    evidence_role: code_definition
+  - reference_id: ukb_coding_19
+    location: ICD-10 codes for hospital diagnoses and causes of death
+    evidence_role: coding
+  - reference_id: ukba_pomegranate
+    location: R/catalogs.R - .catalog_to_disease_definition and .catalog_codes_to_pattern
+    evidence_role: adaptation
+    notes: "Use 41270 with 41280 for inpatient records and prefix matching for ICD-10."
+provenance:
+  schema_version: "1.0"
+  definition_version: "1.0.0"
+  source: pomegranate
+  source_version: "f0db06a982b1cd4b15700421c13d30d2c273226a"
+  source_url: https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/oth_organs.yaml
+  pomegranate:
+    schema_version: "1.2"
+    variable_name: "oth_organs"
+    uuid: "6bead58a-299c-4a6a-a6b6-677f56e50ba7"
+    sex: all
+    is_adult: true
+  review_status: reviewed
+  clinical_validation: not_assessed
