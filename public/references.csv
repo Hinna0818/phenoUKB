@@ -1,0 +1,516 @@
+reference_id,reference_type,citation,pmid,doi,url,version
+anxiety_s3,supplement,PMID 34767815,34767815,10.1016/j.jid.2021.08.446,https://doi.org/10.1016/j.jid.2021.08.446,
+aud_who,classification,WHO alcohol use disorders,,,https://www.who.int/data/gho/indicator-metadata-registry/imr-details/1388,
+bristol_cancer,codelist,Bristol UK Biobank cancer risk definitions,,,https://data.bris.ac.uk/datasets/aed0u12w0ede20olb0m77p4b9/Genome-wide%20Association%20Study%20of%20Cancer%20Risk%20in%20UK%20Biobank.pdf,
+cvd_supplement,supplement,PMID 41039880,41039880,10.7189/jogh.15.04241,https://doi.org/10.7189/jogh.15.04241,
+diabetes_s1,supplement,PMID 36635095,36635095,10.1136/oemed-2022-108670,https://doi.org/10.1136/oemed-2022-108670,
+doi_10_1101_2023_09_13_23295486,preprint,Preprint DOI 10.1101/2023.09.13.23295486,,10.1101/2023.09.13.23295486,https://doi.org/10.1101/2023.09.13.23295486,
+doi_10_1136_flgastro_2025_103543,publication,DOI 10.1136/flgastro-2025-103543,,10.1136/flgastro-2025-103543,https://doi.org/10.1136/flgastro-2025-103543,
+doi_10_3389_fcvm_2026_2010676,publication,DOI 10.3389/fcvm.2026.2010676,,10.3389/fcvm.2026.2010676,https://doi.org/10.3389/fcvm.2026.2010676,
+fleetwood_s1,supplement,PMID 35049490,35049490,10.1192/bjp.2021.120,https://doi.org/10.1192/bjp.2021.120,
+ibs_methods,supplement,PMID 38199582,38199582,10.1016/j.biopsych.2023.12.024,https://doi.org/10.1016/j.biopsych.2023.12.024,
+liver_etable2,supplement,PMID 36750354,36750354,10.1136/heartjnl-2022-322094,https://doi.org/10.1136/heartjnl-2022-322094,
+mace_notebook,codelist,MetabolomicsCommonDiseases clinical endpoint definitions,,,https://github.com/thbuerg/MetabolomicsCommonDiseases/blob/78179fb9c7a2d3b5150aa189433089d2f1491124/analysis/preprocessing/2_preprocessing_clinical_endpoints.ipynb,78179fb9c7a2d3b5150aa189433089d2f1491124
+oa_supplement,supplement,PMID 41724500,41724500,10.1136/bmjopen-2025-108672,https://doi.org/10.1136/bmjopen-2025-108672,
+pan_ukb,codelist,Pan-UKB phecode ICD mappings,,,https://github.com/atgu/ukbb_pan_ancestry/blob/master/data/UKB_Phecode_v1.2b1_ICD_Mapping.txt,1.2b1
+pmid_18215293,publication,PMID 18215293,18215293,10.1186/1471-2288-8-1,https://doi.org/10.1186/1471-2288-8-1,
+pmid_21719267,publication,PMID 21719267,21719267,10.1016/j.drugpo.2011.05.010,https://doi.org/10.1016/j.drugpo.2011.05.010,
+pmid_25262312,publication,PMID 25262312,25262312,10.1016/j.socscimed.2014.09.036,https://doi.org/10.1016/j.socscimed.2014.09.036,
+pmid_27631769,publication,PMID 27631769,27631769,10.1371/journal.pone.0162388,https://doi.org/10.1371/journal.pone.0162388,
+pmid_28141865,publication,PMID 28141865,28141865,10.1371/journal.pmed.1002228,https://doi.org/10.1371/journal.pmed.1002228,
+pmid_28923990,publication,PMID 28923990,28923990,10.1161/jaha.117.005967,https://doi.org/10.1161/jaha.117.005967,
+pmid_30583798,publication,PMID 30583798,30583798,10.1016/j.ajhg.2018.11.004,https://doi.org/10.1016/j.ajhg.2018.11.004,
+pmid_30661054,publication,PMID 30661054,30661054,10.1136/gutjnl-2018-317619,https://doi.org/10.1136/gutjnl-2018-317619,
+pmid_30894546,publication,PMID 30894546,30894546,10.1038/s41467-019-09304-9,https://doi.org/10.1038/s41467-019-09304-9,
+pmid_31995135,publication,PMID 31995135,31995135,10.1001/jamapsychiatry.2019.4712,https://doi.org/10.1001/jamapsychiatry.2019.4712,
+pmid_32296059,publication,PMID 32296059,32296059,10.1038/s41467-020-15649-3,https://doi.org/10.1038/s41467-020-15649-3,
+pmid_32369491,publication,PMID 32369491,32369491,10.1371/journal.pgen.1008682,https://doi.org/10.1371/journal.pgen.1008682,
+pmid_32497177,publication,PMID 32497177,32497177,10.1093/ecco-jcc/jjaa104,https://doi.org/10.1093/ecco-jcc/jjaa104,
+pmid_32591506,publication,PMID 32591506,32591506,10.1038/s41467-020-16780-x,https://doi.org/10.1038/s41467-020-16780-x,
+pmid_32596635,publication,PMID 32596635,32596635,10.1093/jncics/pkaa021,https://doi.org/10.1093/jncics/pkaa021,
+pmid_32746843,publication,PMID 32746843,32746843,10.1186/s12966-020-00997-6,https://doi.org/10.1186/s12966-020-00997-6,
+pmid_32758451,publication,PMID 32758451,32758451,10.1016/j.ajhg.2020.07.002,https://doi.org/10.1016/j.ajhg.2020.07.002,
+pmid_32981450,publication,PMID 32981450,32981450,10.1161/jaha.119.015379,https://doi.org/10.1161/jaha.119.015379,
+pmid_33521769,publication,PMID 33521769,33521769,10.1016/s2666-7568(20)30013-1,https://doi.org/10.1016/s2666-7568(20)30013-1,
+pmid_33882922,publication,PMID 33882922,33882922,10.1186/s12916-021-01958-x,https://doi.org/10.1186/s12916-021-01958-x,
+pmid_33983917,publication,PMID 33983917,33983917,10.1371/journal.pmed.1003572,https://doi.org/10.1371/journal.pmed.1003572,
+pmid_34028109,publication,PMID 34028109,34028109,10.1111/jce.15109,https://doi.org/10.1111/jce.15109,
+pmid_34145262,publication,PMID 34145262,34145262,10.1038/s41467-021-24051-6,https://doi.org/10.1038/s41467-021-24051-6,
+pmid_34154561,publication,PMID 34154561,34154561,10.1186/s12889-021-10991-7,https://doi.org/10.1186/s12889-021-10991-7,
+pmid_34167317,publication,PMID 34167317,34167317,10.1161/circulationaha.120.053022,https://doi.org/10.1161/circulationaha.120.053022,
+pmid_34220961,publication,PMID 34220961,34220961,10.3389/fgene.2021.683946,https://doi.org/10.3389/fgene.2021.683946,
+pmid_34265237,publication,PMID 34265237,34265237,10.1016/j.ajhg.2021.06.016,https://doi.org/10.1016/j.ajhg.2021.06.016,
+pmid_34378841,publication,PMID 34378841,34378841,10.1111/nmo.14236,https://doi.org/10.1111/nmo.14236,
+pmid_34459231,publication,PMID 34459231,34459231,10.1161/jaha.121.021098,https://doi.org/10.1161/jaha.121.021098,
+pmid_34601599,publication,PMID 34601599,34601599,10.1210/clinem/dgab713,https://doi.org/10.1210/clinem/dgab713,
+pmid_34706724,publication,PMID 34706724,34706724,10.1186/s12916-021-02126-x,https://doi.org/10.1186/s12916-021-02126-x,
+pmid_35017462,publication,PMID 35017462,35017462,10.1038/s41398-022-01782-8,https://doi.org/10.1038/s41398-022-01782-8,
+pmid_35101186,publication,PMID 35101186,35101186,10.1016/j.hrthm.2021.09.040,https://doi.org/10.1016/j.hrthm.2021.09.040,
+pmid_35104295,publication,PMID 35104295,35104295,10.1371/journal.pmed.1003679,https://doi.org/10.1371/journal.pmed.1003679,
+pmid_35145822,publication,PMID 35145822,35145822,10.7759/cureus.21689,https://doi.org/10.7759/cureus.21689,
+pmid_35149155,publication,PMID 35149155,35149155,10.1016/j.ophtha.2022.02.001,https://doi.org/10.1016/j.ophtha.2022.02.001,
+pmid_35474192,publication,PMID 35474192,35474192,10.1038/s41398-022-01923-z,https://doi.org/10.1038/s41398-022-01923-z,
+pmid_35699189,publication,PMID 35699189,35699189,10.1161/jaha.121.024248,https://doi.org/10.1161/jaha.121.024248,
+pmid_35971425,publication,PMID 35971425,35971425,10.1016/j.eclinm.2022.101619,https://doi.org/10.1016/j.eclinm.2022.101619,
+pmid_36036170,publication,PMID 36036170,36036170,10.1161/jaha.122.025936,https://doi.org/10.1161/jaha.122.025936,
+pmid_36138150,publication,PMID 36138150,36138150,10.1038/s41591-022-01980-3,https://doi.org/10.1038/s41591-022-01980-3,
+pmid_36253437,publication,PMID 36253437,36253437,10.1038/s42003-022-04070-9,https://doi.org/10.1038/s42003-022-04070-9,
+pmid_36634978,publication,PMID 36634978,36634978,10.1136/bmjdrc-2022-003075,https://doi.org/10.1136/bmjdrc-2022-003075,
+pmid_36695320,publication,PMID 36695320,36695320,10.1161/jaha.122.027079,https://doi.org/10.1161/jaha.122.027079,
+pmid_36801455,publication,PMID 36801455,36801455,10.1016/j.jshs.2023.02.002,https://doi.org/10.1016/j.jshs.2023.02.002,
+pmid_36889910,publication,PMID 36889910,36889910,10.1136/jech-2022-220034,https://doi.org/10.1136/jech-2022-220034,
+pmid_36918541,publication,PMID 36918541,36918541,10.1038/s41467-023-36997-w,https://doi.org/10.1038/s41467-023-36997-w,
+pmid_36976560,publication,PMID 36976560,36976560,10.1001/jamanetworkopen.2023.4714,https://doi.org/10.1001/jamanetworkopen.2023.4714,
+pmid_37152349,publication,PMID 37152349,37152349,10.1177/20406223231168488,https://doi.org/10.1177/20406223231168488,
+pmid_37178220,publication,PMID 37178220,37178220,10.1210/clinem/dgad268,https://doi.org/10.1210/clinem/dgad268,
+pmid_37306871,publication,PMID 37306871,37306871,10.1007/s00439-023-02575-9,https://doi.org/10.1007/s00439-023-02575-9,
+pmid_37331483,publication,PMID 37331483,37331483,10.1016/j.ophtha.2023.06.009,https://doi.org/10.1016/j.ophtha.2023.06.009,
+pmid_37488169,publication,PMID 37488169,37488169,10.1038/s41380-023-02174-0,https://doi.org/10.1038/s41380-023-02174-0,
+pmid_37597263,publication,PMID 37597263,37597263,10.1111/epi.17753,https://doi.org/10.1111/epi.17753,
+pmid_37668042,publication,PMID 37668042,37668042,10.1097/CM9.0000000000002805,https://doi.org/10.1097/CM9.0000000000002805,
+pmid_37798698,publication,PMID 37798698,37798698,10.1186/s12916-023-03078-0,https://doi.org/10.1186/s12916-023-03078-0,
+pmid_37821910,publication,PMID 37821910,37821910,10.1097/CM9.0000000000002830,https://doi.org/10.1097/CM9.0000000000002830,
+pmid_37933539,publication,PMID 37933539,37933539,10.1192/bjo.2023.602,https://doi.org/10.1192/bjo.2023.602,
+pmid_38514173,publication,PMID 38514173,38514173,10.1136/heartjnl-2023-323527,https://doi.org/10.1136/heartjnl-2023-323527,
+pmid_38569876,publication,PMID 38569876,38569876,10.1136/jnnp-2023-333007,https://doi.org/10.1136/jnnp-2023-333007,
+pmid_38631737,publication,PMID 38631737,38631737,10.1136/bmj-2023-076268,https://doi.org/10.1136/bmj-2023-076268,
+pmid_38762473,publication,PMID 38762473,38762473,10.1186/s12933-024-02275-2,https://doi.org/10.1186/s12933-024-02275-2,
+pmid_39117878,publication,PMID 39117878,39117878,10.1038/s41591-024-03164-7,https://doi.org/10.1038/s41591-024-03164-7,
+pmid_39119202,publication,PMID 39119202,39119202,10.1093/ehjopen/oeae059,https://doi.org/10.1093/ehjopen/oeae059,
+pmid_39297800,publication,PMID 39297800,39297800,10.1039/d4fo03761h,https://doi.org/10.1039/d4fo03761h,
+pmid_39405349,publication,PMID 39405349,39405349,10.1073/pnas.2405924121,https://doi.org/10.1073/pnas.2405924121,
+pmid_39611256,publication,PMID 39611256,39611256,10.1161/circgen.124.004685,https://doi.org/10.1161/circgen.124.004685,
+pmid_39633572,publication,PMID 39633572,39633572,10.1161/atvbaha.124.321988,https://doi.org/10.1161/atvbaha.124.321988,
+pmid_39668402,publication,PMID 39668402,39668402,10.3961/jpmph.24.671,https://doi.org/10.3961/jpmph.24.671,
+pmid_39695190,publication,PMID 39695190,39695190,10.1038/s43856-024-00706-5,https://doi.org/10.1038/s43856-024-00706-5,
+pmid_39738665,publication,PMID 39738665,39738665,10.1038/s41598-024-83855-w,https://doi.org/10.1038/s41598-024-83855-w,
+pmid_39741290,publication,PMID 39741290,39741290,10.1186/s12967-024-06006-9,https://doi.org/10.1186/s12967-024-06006-9,
+pmid_39779712,publication,PMID 39779712,39779712,10.1038/s41531-024-00863-3,https://doi.org/10.1038/s41531-024-00863-3,
+pmid_40074355,publication,PMID 40074355,40074355,10.1253/circj.CJ-24-0824,https://doi.org/10.1253/circj.CJ-24-0824,
+pmid_40139674,publication,PMID 40139674,40139674,10.1136/bjsports-2024-109360,https://doi.org/10.1136/bjsports-2024-109360,
+pmid_40300110,publication,PMID 40300110,40300110,10.1093/gpbjnl/qzaf039,https://doi.org/10.1093/gpbjnl/qzaf039,
+pmid_40322074,publication,PMID 40322074,40322074,10.1016/j.isci.2025.112384,https://doi.org/10.1016/j.isci.2025.112384,
+pmid_40362782,publication,PMID 40362782,40362782,10.3390/nu17091473,https://doi.org/10.3390/nu17091473,
+pmid_40576910,publication,PMID 40576910,40576910,10.1007/s11357-025-01702-w,https://doi.org/10.1007/s11357-025-01702-w,
+pmid_40634319,publication,PMID 40634319,40634319,10.1038/s41598-025-05838-9,https://doi.org/10.1038/s41598-025-05838-9,
+pmid_40676920,publication,PMID 40676920,40676920,10.1093/alcalc/agaf038,https://doi.org/10.1093/alcalc/agaf038,
+pmid_40681488,publication,PMID 40681488,40681488,10.1038/s41467-025-61891-y,https://doi.org/10.1038/s41467-025-61891-y,
+pmid_40768632,publication,PMID 40768632,40768632,10.14336/ad.2025.0522,https://doi.org/10.14336/ad.2025.0522,
+pmid_40963019,publication,PMID 40963019,40963019,10.1038/s41586-025-09529-3,https://doi.org/10.1038/s41586-025-09529-3,
+pmid_41139926,publication,PMID 41139926,41139926,10.1093/bib/bbaf561,https://doi.org/10.1093/bib/bbaf561,
+pmid_41245546,publication,PMID 41245546,41245546,10.1016/j.eclinm.2025.103596,https://doi.org/10.1016/j.eclinm.2025.103596,
+pmid_41315132,publication,PMID 41315132,41315132,10.1007/s11357-025-01970-6,https://doi.org/10.1007/s11357-025-01970-6,
+pmid_41419685,publication,PMID 41419685,41419685,10.1038/s41588-025-02397-7,https://doi.org/10.1038/s41588-025-02397-7,
+pmid_41462300,publication,PMID 41462300,41462300,10.1186/s12916-025-04588-9,https://doi.org/10.1186/s12916-025-04588-9,
+pmid_41645168,publication,PMID 41645168,41645168,10.1186/s12889-026-26435-z,https://doi.org/10.1186/s12889-026-26435-z,
+pmid_41698886,publication,PMID 41698886,41698886,10.1038/s41467-026-68355-x,https://doi.org/10.1038/s41467-026-68355-x,
+pmid_41721279,publication,PMID 41721279,41721279,10.1186/s12889-026-26690-0,https://doi.org/10.1186/s12889-026-26690-0,
+pmid_41721337,publication,PMID 41721337,41721337,10.1186/s12991-026-00634-9,https://doi.org/10.1186/s12991-026-00634-9,
+pmid_41826692,publication,PMID 41826692,41826692,10.1038/s43856-026-01500-1,https://doi.org/10.1038/s43856-026-01500-1,
+pmid_41877611,publication,PMID 41877611,41877611,10.1017/S003329172610316X,https://doi.org/10.1017/S003329172610316X,
+pmid_41973052,publication,PMID 41973052,41973052,10.1002/jper.70125,https://doi.org/10.1002/jper.70125,
+pmid_41991254,publication,PMID 41991254,41991254,10.1136/bjo-2025-327738,https://doi.org/10.1136/bjo-2025-327738,
+pmid_41995072,publication,PMID 41995072,41995072,10.1177/19160216261416896,https://doi.org/10.1177/19160216261416896,
+pmid_42049746,publication,PMID 42049746,42049746,10.1038/s41467-026-72529-y,https://doi.org/10.1038/s41467-026-72529-y,
+pmid_42173886,publication,PMID 42173886,42173886,10.1038/s41514-026-00418-1,https://doi.org/10.1038/s41514-026-00418-1,
+pmid_42209436,publication,PMID 42209436,42209436,10.1093/bioinformatics/btag347,https://doi.org/10.1093/bioinformatics/btag347,
+pmid_42267371,publication,PMID 42267371,42267371,10.1183/23120541.01190-2025,https://doi.org/10.1183/23120541.01190-2025,
+pmid_42302782,publication,PMID 42302782,42302782,10.1016/j.ajhg.2026.05.011,https://doi.org/10.1016/j.ajhg.2026.05.011,
+pmid_42317795,publication,PMID 42317795,42317795,10.34133/research.1298,https://doi.org/10.34133/research.1298,
+pmid_42399732,publication,PMID 42399732,42399732,10.1186/s12916-026-05010-8,https://doi.org/10.1186/s12916-026-05010-8,
+pmid_42632882,publication,PMID 42632882,42632882,10.1186/s12903-026-09395-z,https://doi.org/10.1186/s12903-026-09395-z,
+pmid_42717190,publication,PMID 42717190,42717190,10.1038/s41467-026-76551-y,https://doi.org/10.1038/s41467-026-76551-y,
+pmid_42723880,publication,PMID 42723880,42723880,10.3389/fendo.2026.1883523,https://doi.org/10.3389/fendo.2026.1883523,
+pmid_42770912,publication,PMID 42770912,42770912,10.2340/actadv.v106.adv-2026-0705,https://doi.org/10.2340/actadv.v106.adv-2026-0705,
+pmid_42860408,publication,PMID 42860408,42860408,10.1038/s41467-026-77365-8,https://doi.org/10.1038/s41467-026-77365-8,
+pmid_42961388,publication,PMID 42961388,42961388,10.1016/j.jacadv.2026.103376,https://doi.org/10.1016/j.jacadv.2026.103376,
+pmid_42968936,publication,PMID 42968936,42968936,10.1136/bmjph-2025-004018,https://doi.org/10.1136/bmjph-2025-004018,
+pmid_42973515,publication,PMID 42973515,42973515,10.3389/fcvm.2026.1967667,https://doi.org/10.3389/fcvm.2026.1967667,
+pmid_43060860,publication,PMID 43060860,43060860,10.3389/fnut.2026.2011243,https://doi.org/10.3389/fnut.2026.2011243,
+pmid_43109215,publication,PMID 43109215,43109215,10.1093/ecco-jcc/jjag192,https://doi.org/10.1093/ecco-jcc/jjag192,
+pmid_43161841,publication,PMID 43161841,43161841,10.1186/s12931-026-03893-y,https://doi.org/10.1186/s12931-026-03893-y,
+pmid_43168116,publication,PMID 43168116,43168116,10.1111/dom.71646,https://doi.org/10.1111/dom.71646,
+pomegranate_2ry_polycythaemia,codelist,Pomegranate/2ry_polycythaemia,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/2ry_polycythaemia.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_aaa,codelist,Pomegranate/aaa,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/AAA.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_acne,codelist,Pomegranate/acne,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/acne.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_actinic_keratosis,codelist,Pomegranate/actinic_keratosis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/actinic_keratosis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_adhd,codelist,Pomegranate/adhd,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/ADHD.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_af,codelist,Pomegranate/af,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/AF.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_agranulocytosis,codelist,Pomegranate/agranulocytosis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/agranulocytosis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_aki,codelist,Pomegranate/aki,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/AKI.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_alc_problems,codelist,Pomegranate/alc_problems,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/alc_problems.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_allergic_rhinitis,codelist,Pomegranate/allergic_rhinitis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/allergic_rhinitis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_alopecia_areata,codelist,Pomegranate/alopecia_areata,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/alopecia_areata.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_alzheimer,codelist,Pomegranate/alzheimer,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/alzheimer.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_anal_fissure,codelist,Pomegranate/anal_fissure,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/anal_fissure.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_angiodysplasia_colon,codelist,Pomegranate/angiodysplasia_colon,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/angiodysplasia_colon.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_ank_spond,codelist,Pomegranate/ank_spond,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/ank_spond.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_anorectal,codelist,Pomegranate/anorectal,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/anorectal.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_anorectal_fistula,codelist,Pomegranate/anorectal_fistula,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/anorectal_fistula.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_anorectal_prolapse,codelist,Pomegranate/anorectal_prolapse,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/anorectal_prolapse.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_ant_uveitis,codelist,Pomegranate/ant_uveitis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/ant_uveitis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_anxiety,codelist,Pomegranate/anxiety,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/anxiety.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_aplastic,codelist,Pomegranate/aplastic,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/aplastic.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_appendicitis,codelist,Pomegranate/appendicitis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/appendicitis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_asbestosis,codelist,Pomegranate/asbestosis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/asbestosis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_aspiration_pneumo,codelist,Pomegranate/aspiration_pneumo,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/aspiration_pneumo.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_asthma,codelist,Pomegranate/asthma,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/asthma.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_autism,codelist,Pomegranate/autism,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/autism.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_autoimm_liver,codelist,Pomegranate/autoimm_liver,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/autoimm_liver.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_autonomic_neuro,codelist,Pomegranate/autonomic_neuro,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/autonomic_neuro.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_av_block_1,codelist,Pomegranate/av_block_1,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/av_block_1.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_av_block_2,codelist,Pomegranate/av_block_2,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/av_block_2.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_av_block_3,codelist,Pomegranate/av_block_3,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/av_block_3.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_b12_def,codelist,Pomegranate/b12_def,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/b12_def.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_bacterial,codelist,Pomegranate/bacterial,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/bacterial.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_bad,codelist,Pomegranate/bad,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/BAD.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_barretts,codelist,Pomegranate/barretts,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/barretts.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_bells,codelist,Pomegranate/bells,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/bells.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_benign_brain,codelist,Pomegranate/benign_brain,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/benign_brain.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_benign_colon,codelist,Pomegranate/benign_colon,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/benign_colon.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_benign_ovary,codelist,Pomegranate/benign_ovary,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/benign_ovary.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_benign_stomach,codelist,Pomegranate/benign_stomach,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/benign_stomach.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_benign_uterus,codelist,Pomegranate/benign_uterus,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/benign_uterus.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_bifasc_block,codelist,Pomegranate/bifasc_block,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/bifasc_block.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_blind,codelist,Pomegranate/blind,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/blind.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_bone,codelist,Pomegranate/bone,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/bone.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_bph,codelist,Pomegranate/bph,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/BPH.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_bronchiectasis,codelist,Pomegranate/bronchiectasis,,,https://pomegranate.denaxaslab.org/phenotype_bronchiectasis,
+pomegranate_bronchiectasis_yaml,codelist,Pomegranate/bronchiectasis_yaml,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/bronchiectasis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_cardiomyo_oth,codelist,Pomegranate/cardiomyo_oth,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/cardiomyo_oth.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_carpal_tunnel,codelist,Pomegranate/carpal_tunnel,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/carpal_tunnel.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_cataract,codelist,Pomegranate/cataract,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/cataract.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_cerebral_palsy,codelist,Pomegranate/cerebral_palsy,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/cerebral_palsy.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_cf,codelist,Pomegranate/cf,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/CF.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_chd_nos,codelist,Pomegranate/chd_nos,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/CHD_NOS.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_cholangitis,codelist,Pomegranate/cholangitis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/cholangitis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_cholecystitis,codelist,Pomegranate/cholecystitis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/cholecystitis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_cholelithiasis,codelist,Pomegranate/cholelithiasis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/cholelithiasis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_chr_cystitis,codelist,Pomegranate/chr_cystitis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/chr_cystitis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_chr_hep,codelist,Pomegranate/chr_hep,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/chr_hep.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_chronic_fatigue,codelist,Pomegranate/chronic_fatigue,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/chronic_fatigue.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_cin_cervical,codelist,Pomegranate/cin_cervical,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/cin_cervical.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_cirrhosis,codelist,Pomegranate/cirrhosis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/cirrhosis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_ckd,codelist,Pomegranate/ckd,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/CKD.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_coeliac,codelist,Pomegranate/coeliac,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/coeliac.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_collapsed_vert,codelist,Pomegranate/collapsed_vert,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/collapsed_vert.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_congenital_septal,codelist,Pomegranate/congenital_septal,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/congenital_septal.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_copd,codelist,Pomegranate/copd,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/COPD.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_copd_excl_bronchitis_nos,codelist,Pomegranate/copd_excl_bronchitis_nos,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/COPD_excl_bronchitis_NOS.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_crohns,codelist,Pomegranate/crohns,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/crohns.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_dcm,codelist,Pomegranate/dcm,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/dcm.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_deaf,codelist,Pomegranate/deaf,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/deaf.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_delirium,codelist,Pomegranate/delirium,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/delirium.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_dementia,codelist,Pomegranate/dementia,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/dementia.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_dementia_ex_alz,codelist,Pomegranate/dementia_ex_alz,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/dementia_ex_Alz.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_depression,codelist,Pomegranate/depression,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/depression.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_dermatitis,codelist,Pomegranate/dermatitis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/dermatitis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_diab_eye,codelist,Pomegranate/diab_eye,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/diab_eye.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_diabetes_nos,codelist,Pomegranate/diabetes_nos,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/diabetes_nos.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_diabetes_t1,codelist,Pomegranate/diabetes_t1,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/diabetes_t1.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_diabetes_t2,codelist,Pomegranate/diabetes_t2,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/diabetes_t2.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_diagnosis_timing,repository,Pomegranate/diagnosis_timing,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/code/pomegranate/db/ukbdb.py,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_digestive,codelist,Pomegranate/digestive,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/digestive.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_diverticuli,codelist,Pomegranate/diverticuli,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/diverticuli.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_dm_neuro,codelist,Pomegranate/dm_neuro,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/dm_neuro.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_downs,codelist,Pomegranate/downs,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/downs.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_dysmenorrhoea,codelist,Pomegranate/dysmenorrhoea,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/dysmenorrhoea.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_ear_urti,codelist,Pomegranate/ear_urti,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/ear_urti.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_eating_dz,codelist,Pomegranate/eating_dz,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/eating_dz.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_ed,codelist,Pomegranate/ed,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/ED.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_enceph,codelist,Pomegranate/enceph,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/enceph.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_endometrial_hyper,codelist,Pomegranate/endometrial_hyper,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/endometrial_hyper.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_endometriosis,codelist,Pomegranate/endometriosis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/endometriosis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_entero_arthro,codelist,Pomegranate/entero_arthro,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/entero_arthro.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_enthesopathy,codelist,Pomegranate/enthesopathy,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/enthesopathy.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_epilepsy,codelist,Pomegranate/epilepsy,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/epilepsy.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_esrd,codelist,Pomegranate/esrd,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/ESRD.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_essential_tremor,codelist,Pomegranate/essential_tremor,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/essential_tremor.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_eye,codelist,Pomegranate/eye,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/eye.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_fatty_liver,codelist,Pomegranate/fatty_liver,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/fatty_liver.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_female_genital_prolapse,codelist,Pomegranate/female_genital_prolapse,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/female_genital_prolapse.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_female_infertility,codelist,Pomegranate/female_infertility,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/female_infertility.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_fibromatosis,codelist,Pomegranate/fibromatosis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/fibromatosis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_folatedef,codelist,Pomegranate/folatedef,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/folatedef.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_fracture_hip,codelist,Pomegranate/fracture_hip,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/fracture_hip.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_fracture_wrist,codelist,Pomegranate/fracture_wrist,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/fracture_wrist.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_gastritis_duodenitis,codelist,Pomegranate/gastritis_duodenitis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/gastritis_duodenitis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_gca,codelist,Pomegranate/gca,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/GCA.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_glaucoma,codelist,Pomegranate/glaucoma,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/glaucoma.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_gn,codelist,Pomegranate/gn,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/GN.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_gord,codelist,Pomegranate/gord,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/GORD.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_gout,codelist,Pomegranate/gout,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/gout.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_gp_history,repository,Pomegranate/gp_history,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/code/pomegranate/db/ukbdb.py,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_haemangioma,codelist,Pomegranate/haemangioma,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/haemangioma.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_hbw,codelist,Pomegranate/hbw,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/HBW.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_heart,codelist,Pomegranate/heart,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/heart.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_hernia_abdo,codelist,Pomegranate/hernia_abdo,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/hernia_abdo.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_hernia_diaphragm,codelist,Pomegranate/hernia_diaphragm,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/hernia_diaphragm.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_hf,codelist,Pomegranate/hf,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/hf.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_hidradenitis,codelist,Pomegranate/hidradenitis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/hidradenitis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_hiv,codelist,Pomegranate/hiv,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/hiv.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_hocm,codelist,Pomegranate/hocm,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/hocm.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_hodgkins,codelist,Pomegranate/hodgkins,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/hodgkins.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_hospital_operations,repository,Pomegranate/hospital_operations,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/code/pomegranate/db/ukbdb.py,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_hydrocele,codelist,Pomegranate/hydrocele,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/hydrocele.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_hyper_nasal_turbs,codelist,Pomegranate/hyper_nasal_turbs,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/hyper_nasal_turbs.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_hypertension,codelist,Pomegranate/hypertension,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/hypertension.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_hyperthyroid,codelist,Pomegranate/hyperthyroid,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/hyperthyroid.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_hyposplenism,codelist,Pomegranate/hyposplenism,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/hyposplenism.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_hypothyroid,codelist,Pomegranate/hypothyroid,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/hypothyroid.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_ibd,codelist,Pomegranate/ibd,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/IBD.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_ibs,codelist,Pomegranate/ibs,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/IBS.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_ida,codelist,Pomegranate/ida,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/IDA.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_immunodef,codelist,Pomegranate/immunodef,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/immunodef.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_intell_dz,codelist,Pomegranate/intell_dz,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/intell_dz.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_intervert_disc,codelist,Pomegranate/intervert_disc,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/intervert_disc.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_intracereb_haem,codelist,Pomegranate/intracereb_haem,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/Intracereb_haem.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_intracranial_htn,codelist,Pomegranate/intracranial_htn,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/intracranial_htn.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_intrauterine_hypoxia,codelist,Pomegranate/intrauterine_hypoxia,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/intrauterine_hypoxia.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_isch_stroke,codelist,Pomegranate/isch_stroke,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/Isch_stroke.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_juv_arth,codelist,Pomegranate/juv_arth,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/juv_arth.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_keratitis,codelist,Pomegranate/keratitis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/keratitis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_lbbb,codelist,Pomegranate/lbbb,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/LBBB.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_lbw,codelist,Pomegranate/lbw,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/LBW.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_leiomyoma,codelist,Pomegranate/leiomyoma,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/leiomyoma.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_leukaemia,codelist,Pomegranate/leukaemia,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/leukaemia.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_lichen_planus,codelist,Pomegranate/lichen_planus,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/lichen_planus.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_liver,codelist,Pomegranate/liver,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/liver.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_liver_alc,codelist,Pomegranate/liver_alc,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/liver_alc.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_liver_fail,codelist,Pomegranate/liver_fail,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/liver_fail.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_lrti,codelist,Pomegranate/lrti,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/lrti.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_macula_degen,codelist,Pomegranate/macula_degen,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/macula_degen.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_male_gu,codelist,Pomegranate/male_gu,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/male_GU.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_male_infertility,codelist,Pomegranate/male_infertility,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/male_infertility.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_mds,codelist,Pomegranate/mds,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/MDS.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_meniere,codelist,Pomegranate/meniere,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/meniere.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_meningitis,codelist,Pomegranate/meningitis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/meningitis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_menorrhagia,codelist,Pomegranate/menorrhagia,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/menorrhagia.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_mgus,codelist,Pomegranate/mgus,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/MGUS.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_migraine,codelist,Pomegranate/migraine,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/migraine.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_mnd,codelist,Pomegranate/mnd,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/MND.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_ms,codelist,Pomegranate/ms,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/MS.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_mult_valve,codelist,Pomegranate/mult_valve,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/mult_valve.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_myasthenia,codelist,Pomegranate/myasthenia,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/myasthenia.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_mycoses,codelist,Pomegranate/mycoses,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/mycoses.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_myocardial_infarction,codelist,Pomegranate/myocardial_infarction,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/myocardial_infarction.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_nasal_polyp,codelist,Pomegranate/nasal_polyp,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/nasal_polyp.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_neo_jaundice,codelist,Pomegranate/neo_jaundice,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/neo_jaundice.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_neuro_bladder,codelist,Pomegranate/neuro_bladder,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/neuro_bladder.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_nhl,codelist,Pomegranate/nhl,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/NHL.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_nonrh_aortic,codelist,Pomegranate/nonrh_aortic,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/nonRh_aortic.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_nonrh_mitral,codelist,Pomegranate/nonrh_mitral,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/nonRh_mitral.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_oa,codelist,Pomegranate/oa,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/OA.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_obesity,codelist,Pomegranate/obesity,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/obesity.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_obstr_reflux,codelist,Pomegranate/obstr_reflux,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/obstr_reflux.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_ocd,codelist,Pomegranate/ocd,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/ocd.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_oesoph_ulc,codelist,Pomegranate/oesoph_ulc,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/oesoph_ulc.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_osteoporosis,codelist,Pomegranate/osteoporosis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/osteoporosis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_oth_anaemia,codelist,Pomegranate/oth_anaemia,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/oth_anaemia.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_oth_gu,codelist,Pomegranate/oth_gu,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/oth_gu.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_oth_haem_anaemia,codelist,Pomegranate/oth_haem_anaemia,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/oth_haem_anaemia.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_oth_nerv_sys,codelist,Pomegranate/oth_nerv_sys,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/oth_nerv_sys.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_oth_organisms,codelist,Pomegranate/oth_organisms,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/oth_organisms.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_oth_organs,codelist,Pomegranate/oth_organs,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/oth_organs.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pancreatitis,codelist,Pomegranate/pancreatitis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pancreatitis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_parasitic,codelist,Pomegranate/parasitic,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/parasitic.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_parkinsons,codelist,Pomegranate/parkinsons,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/Parkinsons.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pcb,codelist,Pomegranate/pcb,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/PCB.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pcos,codelist,Pomegranate/pcos,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/PCOS.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pcv,codelist,Pomegranate/pcv,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/PCV.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pd,codelist,Pomegranate/pd,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/PD.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pda,codelist,Pomegranate/pda,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/PDA.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pe,codelist,Pomegranate/pe,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/PE.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pericardial_effusion,codelist,Pomegranate/pericardial_effusion,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pericardial_effusion.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_periph_neuro,codelist,Pomegranate/periph_neuro,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/periph_neuro.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_peripheral_arterial_disease,codelist,Pomegranate/peripheral_arterial_disease,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/peripheral_arterial_disease.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_peritonitis,codelist,Pomegranate/peritonitis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/peritonitis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pid,codelist,Pomegranate/pid,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/PID.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pilonidal,codelist,Pomegranate/pilonidal,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pilonidal.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_plasmacell,codelist,Pomegranate/plasmacell,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/plasmacell.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pleural_effusion,codelist,Pomegranate/pleural_effusion,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pleural_effusion.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pleural_plaque,codelist,Pomegranate/pleural_plaque,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pleural_plaque.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pmb,codelist,Pomegranate/pmb,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/PMB.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pmr,codelist,Pomegranate/pmr,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/PMR.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pneumothorax,codelist,Pomegranate/pneumothorax,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pneumothorax.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_portal_htn,codelist,Pomegranate/portal_htn,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/portal_htn.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_post_term,codelist,Pomegranate/post_term,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/post_term.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_post_uveitis,codelist,Pomegranate/post_uveitis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/post_uveitis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_prematurity,codelist,Pomegranate/prematurity,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/prematurity.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_adrenal,codelist,Pomegranate/pri_adrenal,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_adrenal.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_biliary,codelist,Pomegranate/pri_biliary,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_biliary.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_bladder,codelist,Pomegranate/pri_bladder,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_bladder.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_bone,codelist,Pomegranate/pri_bone,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_bone.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_bowel,codelist,Pomegranate/pri_bowel,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_bowel.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_brain,codelist,Pomegranate/pri_brain,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_brain.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_breast,codelist,Pomegranate/pri_breast,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_breast.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_cervical,codelist,Pomegranate/pri_cervical,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_cervical.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_kidney,codelist,Pomegranate/pri_kidney,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_kidney.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_liver,codelist,Pomegranate/pri_liver,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_liver.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_ln,codelist,Pomegranate/pri_ln,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_LN.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_lung,codelist,Pomegranate/pri_lung,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_lung.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_melanoma,codelist,Pomegranate/pri_melanoma,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_melanoma.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_mesothelioma,codelist,Pomegranate/pri_mesothelioma,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_mesothelioma.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_multindep,codelist,Pomegranate/pri_multindep,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_multindep.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_oesoph,codelist,Pomegranate/pri_oesoph,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_oesoph.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_oroph,codelist,Pomegranate/pri_oroph,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_oroph.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_other,codelist,Pomegranate/pri_other,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_other.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_ovarian,codelist,Pomegranate/pri_ovarian,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_ovarian.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_pancr,codelist,Pomegranate/pri_pancr,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_pancr.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_prost,codelist,Pomegranate/pri_prost,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_prost.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_skin,codelist,Pomegranate/pri_skin,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_skin.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_stomach,codelist,Pomegranate/pri_stomach,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_stomach.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_testis,codelist,Pomegranate/pri_testis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_testis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_thrombocytopaenia,codelist,Pomegranate/pri_thrombocytopaenia,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_thrombocytopaenia.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_thyroid,codelist,Pomegranate/pri_thyroid,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_thyroid.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pri_uterine,codelist,Pomegranate/pri_uterine,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pri_uterine.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_prim_pulm_htn,codelist,Pomegranate/prim_pulm_htn,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/prim_pulm_htn.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_psa,codelist,Pomegranate/psa,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/PSA.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_psoriasis,codelist,Pomegranate/psoriasis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/psoriasis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pth,codelist,Pomegranate/pth,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/PTH.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_ptosis,codelist,Pomegranate/ptosis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/ptosis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pulm_collapse,codelist,Pomegranate/pulm_collapse,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pulm_collapse.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_pulm_fibrosis,codelist,Pomegranate/pulm_fibrosis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/pulm_fibrosis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_raynauds,codelist,Pomegranate/raynauds,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/raynauds.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_rbbb,codelist,Pomegranate/rbbb,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/RBBB.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_rdn,codelist,Pomegranate/rdn,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/RDN.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_reactive,codelist,Pomegranate/reactive,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/reactive.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_read,repository,Pomegranate/read,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/code/pomegranate/phenotype.py,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_registry,repository,Pomegranate/registry,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/code/pomegranate/db/ukbdb.py,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_reported_cancer,repository,Pomegranate/reported_cancer,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/code/pomegranate/db/ukbdb.py,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_reported_operations,repository,Pomegranate/reported_operations,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/code/pomegranate/db/ukbdb.py,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_reported_year,repository,Pomegranate/reported_year,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/code/pomegranate/db/ukbdb.py,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_resp_failure,codelist,Pomegranate/resp_failure,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/resp_failure.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_retinal_detach,codelist,Pomegranate/retinal_detach,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/retinal_detach.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_retinal_vasc_occl,codelist,Pomegranate/retinal_vasc_occl,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/retinal_vasc_occl.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_rh_fever,codelist,Pomegranate/rh_fever,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/rh_fever.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_rh_valve,codelist,Pomegranate/rh_valve,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/Rh_valve.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_rha,codelist,Pomegranate/rha,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/RhA.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_rosacea,codelist,Pomegranate/rosacea,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/rosacea.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sarcoid,codelist,Pomegranate/sarcoid,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sarcoid.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_schizo,codelist,Pomegranate/schizo,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/schizo.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_scleritis,codelist,Pomegranate/scleritis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/scleritis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_scoliosis,codelist,Pomegranate/scoliosis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/scoliosis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_seb_derm,codelist,Pomegranate/seb_derm,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/seb_derm.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sec_adrenal,codelist,Pomegranate/sec_adrenal,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sec_adrenal.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sec_bone,codelist,Pomegranate/sec_bone,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sec_bone.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sec_bowel,codelist,Pomegranate/sec_bowel,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sec_bowel.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sec_brain,codelist,Pomegranate/sec_brain,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sec_brain.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sec_liver,codelist,Pomegranate/sec_liver,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sec_liver.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sec_ln,codelist,Pomegranate/sec_ln,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sec_LN.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sec_lung,codelist,Pomegranate/sec_lung,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sec_lung.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sec_oth_thrombocytopaenia,codelist,Pomegranate/sec_oth_thrombocytopaenia,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sec_oth_thrombocytopaenia.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sec_other,codelist,Pomegranate/sec_other,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sec_other.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sec_peritoneum,codelist,Pomegranate/sec_peritoneum,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sec_peritoneum.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sec_pleura,codelist,Pomegranate/sec_pleura,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sec_pleura.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sec_pulm_htn,codelist,Pomegranate/sec_pulm_htn,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sec_pulm_htn.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_selection,repository,Pomegranate/selection,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/code/pomegranate/phenotype.py,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sepsis,codelist,Pomegranate/sepsis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sepsis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sepsis_newborn,codelist,Pomegranate/sepsis_newborn,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sepsis_newborn.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_siadh,codelist,Pomegranate/siadh,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/SIADH.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sick_sinus,codelist,Pomegranate/sick_sinus,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sick_sinus.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sickle_cell,codelist,Pomegranate/sickle_cell,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sickle_cell.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sickle_trait,codelist,Pomegranate/sickle_trait,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sickle_trait.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sinusitis,codelist,Pomegranate/sinusitis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sinusitis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sjogren,codelist,Pomegranate/sjogren,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sjogren.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_skin,codelist,Pomegranate/skin,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/skin.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sle,codelist,Pomegranate/sle,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/SLE.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sleep_apnoea,codelist,Pomegranate/sleep_apnoea,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sleep_apnoea.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_spina_bifida,codelist,Pomegranate/spina_bifida,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/spina_bifida.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_spinal_stenosis,codelist,Pomegranate/spinal_stenosis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/spinal_stenosis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_splenomegaly,codelist,Pomegranate/splenomegaly,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/splenomegaly.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_spondylolisthesis,codelist,Pomegranate/spondylolisthesis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/spondylolisthesis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_spondylosis,codelist,Pomegranate/spondylosis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/spondylosis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_stable_angina,codelist,Pomegranate/stable_angina,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/stable_angina.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_stroke_nos,codelist,Pomegranate/stroke_nos,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/Stroke_NOS.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_subarach,codelist,Pomegranate/subarach,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/Subarach.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_subdural_haem,codelist,Pomegranate/subdural_haem,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/subdural_haem.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_substance_misuse,codelist,Pomegranate/substance_misuse,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/substance_misuse.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_survey,repository,Pomegranate/survey,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/code/pomegranate/db/ukbdb.py,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_svt,codelist,Pomegranate/svt,,,https://pomegranate.denaxaslab.org/phenotype_svt,
+pomegranate_svt_yaml,codelist,Pomegranate/svt_yaml,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/SVT.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_sys_sclerosis,codelist,Pomegranate/sys_sclerosis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/sys_sclerosis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_tb,codelist,Pomegranate/tb,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/TB.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_thal_trait,codelist,Pomegranate/thal_trait,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/thal_trait.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_thala,codelist,Pomegranate/thala,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/thala.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_thrombophilia,codelist,Pomegranate/thrombophilia,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/thrombophilia.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_thyroid,codelist,Pomegranate/thyroid,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/thyroid.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_thyroid_nos,codelist,Pomegranate/thyroid_nos,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/thyroid_nos.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_tia,codelist,Pomegranate/tia,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/TIA.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_tin,codelist,Pomegranate/tin,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/TIN.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_tinnitus,codelist,Pomegranate/tinnitus,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/tinnitus.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_trifasc_block,codelist,Pomegranate/trifasc_block,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/trifasc_block.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_trigem_neur,codelist,Pomegranate/trigem_neur,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/trigem_neur.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_ulc_colitis,codelist,Pomegranate/ulc_colitis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/ulc_colitis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_ulcer_peptic,codelist,Pomegranate/ulcer_peptic,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/ulcer_peptic.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_undescended_testis,codelist,Pomegranate/undescended_testis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/undescended_testis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_unstable_angina,codelist,Pomegranate/unstable_angina,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/unstable_angina.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_urine_incont,codelist,Pomegranate/urine_incont,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/urine_incont.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_urolithiasis,codelist,Pomegranate/urolithiasis,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/urolithiasis.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_urticaria,codelist,Pomegranate/urticaria,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/urticaria.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_uti,codelist,Pomegranate/uti,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/uti.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_varices,codelist,Pomegranate/varices,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/varices.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_viral,codelist,Pomegranate/viral,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/viral.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_vitiligo,codelist,Pomegranate/vitiligo,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/vitiligo.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_volvulus,codelist,Pomegranate/volvulus,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/volvulus.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_vt,codelist,Pomegranate/vt,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/VT.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+pomegranate_vte_ex_pe,codelist,Pomegranate/vte_ex_pe,,,https://github.com/spiros/pomegranateukbiobank/blob/f0db06a982b1cd4b15700421c13d30d2c273226a/algorithms/vte_ex_pe.yaml,f0db06a982b1cd4b15700421c13d30d2c273226a
+supp_30894546,supplement,PMID 30894546,30894546,10.1038/s41467-019-09304-9,https://doi.org/10.1038/s41467-019-09304-9,
+supp_39119202,supplement,PMID 39119202,39119202,10.1093/ehjopen/oeae059,https://doi.org/10.1093/ehjopen/oeae059,
+supp_39611256,supplement,PMID 39611256,39611256,10.1161/circgen.124.004685,https://doi.org/10.1161/circgen.124.004685,
+supp_39695190,supplement,PMID 39695190,39695190,10.1038/s43856-024-00706-5,https://doi.org/10.1038/s43856-024-00706-5,
+supp_41721337,supplement,PMID 41721337,41721337,10.1186/s12991-026-00634-9,https://doi.org/10.1186/s12991-026-00634-9,
+supp_41995072,supplement,PMID 41995072,41995072,10.1177/19160216261416896,https://doi.org/10.1177/19160216261416896,
+supp_42049746,supplement,PMID 42049746,42049746,10.1038/s41467-026-72529-y,https://doi.org/10.1038/s41467-026-72529-y,
+supp_42717190,supplement,PMID 42717190,42717190,10.1038/s41467-026-76551-y,https://doi.org/10.1038/s41467-026-76551-y,
+supp_42770912,supplement,PMID 42770912,42770912,10.2340/actadv.v106.adv-2026-0705,https://doi.org/10.2340/actadv.v106.adv-2026-0705,
+supp_42860408,supplement,PMID 42860408,42860408,10.1038/s41467-026-77365-8,https://doi.org/10.1038/s41467-026-77365-8,
+supp_42968936,supplement,PMID 42968936,42968936,10.1136/bmjph-2025-004018,https://doi.org/10.1136/bmjph-2025-004018,
+tia_review,codelist,Sister Study TIA criteria,,,https://sisterstudy.niehs.nih.gov/english/images/SIS-TIA-DR9-508.pdf,
+ukb_algo,ukb_resource,UKB Algorithmically defined outcomes,,,https://biobank.ndph.ox.ac.uk/ukb/ukb/docs/alg_outcome_main.pdf,
+ukb_algo_esrd,ukb_resource,UKB Algorithmically defined end-stage renal disease,,,https://biobank.ndph.ox.ac.uk/ukb/ukb/docs/alg_outcome_esrd.pdf,2.0
+ukb_cancer,ukb_resource,UK Biobank cancer data,,,https://biobank.ndph.ox.ac.uk/showcase/ukb/docs/cancerpi.pdf,
+ukb_coding_100272,ukb_coding,"UK Biobank questionnaire responses for fields 5326, 5327",,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=100272,
+ukb_coding_100352,ukb_coding,"UK Biobank questionnaire responses for fields 3393, 4792",,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=100352,
+ukb_coding_100515,ukb_coding,"UK Biobank questionnaire responses for fields 5890, 5912, 6119",,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=100515,
+ukb_coding_100523,ukb_coding,UK Biobank questionnaire responses for fields 6148,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=100523,
+ukb_coding_100605,ukb_coding,UK Biobank questionnaire responses for fields 6150,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=100605,
+ukb_coding_100610,ukb_coding,UK Biobank questionnaire responses for fields 6152,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=100610,
+ukb_coding_100631,ukb_coding,UK Biobank questionnaire responses for fields 2247,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=100631,
+ukb_coding_100635,ukb_coding,UK Biobank questionnaire responses for fields 4803,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=100635,
+ukb_coding_100640,ukb_coding,UK Biobank questionnaire responses for fields 4849,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=100640,
+ukb_coding_100694,ukb_coding,UK Biobank questionnaire responses for fields 20122,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=100694,
+ukb_coding_100695,ukb_coding,UK Biobank questionnaire responses for fields 20126,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=100695,
+ukb_coding_1401,ukb_coding,UK Biobank questionnaire responses for fields 20544,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=1401,
+ukb_coding_1836,ukb_coding,ICD-9 to ICD-10 mapping,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=1836&nl=1,
+ukb_coding_19,ukb_coding,ICD-10,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=19,
+ukb_coding_2171,ukb_coding,Source(s) of first reports of health outcomes,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=2171,
+ukb_coding_240,ukb_coding,OPCS-4,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=240,
+ukb_coding_272,ukb_coding,Outcome date flags,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=272,
+ukb_coding_3,ukb_coding,Self-reported cancers,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=3,
+ukb_coding_300,ukb_coding,Adjudicated outcome report sources,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=300,
+ukb_coding_39,ukb_coding,Cancer behaviour,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=39,
+ukb_coding_5,ukb_coding,Self-reported operations,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=5,
+ukb_coding_502,ukb_coding,"UK Biobank questionnaire responses for fields 20428, 21068, 120003, 120009, 120010",,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=502,
+ukb_coding_503,ukb_coding,"UK Biobank questionnaire responses for fields 20446, 21062, 21063",,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=503,
+ukb_coding_6,ukb_coding,Non-cancer illness self-report,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=6,
+ukb_coding_609,ukb_coding,Self-reported illnesses mapped to ICD-10,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=609,
+ukb_coding_7,ukb_coding,"UK Biobank questionnaire responses for fields 22126, 22127, 22130, 22131, 22133, 22134, 22135, 22140, 22141, 22166, 22167, 22170, 22171, 22173, 22174, 22175, 22180",,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=7,
+ukb_coding_819,ukb_coding,Lumped event dates,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=819,
+ukb_coding_87,ukb_coding,ICD-9,,,https://biobank.ndph.ox.ac.uk/ukb/coding.cgi?id=87,
+ukb_death,ukb_resource,UKB Death register,,,https://biobank.ndph.ox.ac.uk/ukb/label.cgi?id=100093,
+ukb_field_41280,ukb_resource,UKB Date of first in-patient diagnosis - ICD10,,,https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41280,
+ukb_field_41281,ukb_resource,UKB Date of first in-patient diagnosis - ICD9,,,https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41281,
+ukb_field_41282,ukb_resource,UKB Date of first operative procedure - OPCS4,,,https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=41282,
+ukb_fo,ukb_resource,UKB First occurrences,,,https://biobank.ndph.ox.ac.uk/ukb/label.cgi?id=1712,
+ukb_gp_592,ukb_resource,UK Biobank clinical coding classification systems and maps,,,https://biobank.ndph.ox.ac.uk/ukb/refer.cgi?id=592,v4
+ukb_gp_guide,ukb_resource,UK Biobank primary care linked data documentation,,,https://biobank.ndph.ox.ac.uk/showcase/ukb/docs/primary_care_data.pdf,
+ukb_mapping,ukb_resource,UKB First Occurrence mapping resource 11419,,,https://biobank.ndph.ox.ac.uk/ukb/refer.cgi?id=11419,
+ukb_registry,ukb_resource,UKB Cancer registry behaviour and matching tumour record,,,https://biobank.ndph.ox.ac.uk/ukb/field.cgi?id=40012,
+ukb_stroke,ukb_resource,UK Biobank stroke outcome definition,,,https://biobank.ndph.ox.ac.uk/ukb/ukb/docs/alg_outcome_stroke.pdf,
+ukba,repository,UKBAnalytica curated endpoint definitions,,,https://github.com/Hinna0818/UKBAnalytica,1.1.0
+ukba_gp,repository,UKBAnalytica primary care query and coverage workflow,,,https://github.com/Hinna0818/UKBAnalytica/blob/main/R/gp_primary_care.R,1.1.0
+ukba_opcs4,repository,UKBAnalytica hospital procedure parsing,,,https://github.com/Hinna0818/UKBAnalytica/blob/main/R/opcs4.R,1.1.0
+ukba_pomegranate,repository,UKBAnalytica Pomegranate adapter,,,https://github.com/Hinna0818/UKBAnalytica/blob/main/R/catalogs.R,1.1.0
+ukba_registry,repository,UKBAnalytica cancer registry parsing,,,https://github.com/Hinna0818/UKBAnalytica/blob/main/R/cancer_registry.R,1.1.0
+young_hes,codelist,Young UK Biobank HES codelists,,,https://github.com/drkgyoung/UK_Biobank_codelists/tree/ad1de4a63092b566b5aae8597c2401e679f035e9,ad1de4a63092b566b5aae8597c2401e679f035e9

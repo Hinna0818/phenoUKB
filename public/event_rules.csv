@@ -1,0 +1,2 @@
+definition_id,parameters_json
+curated_mace_3p,"{""algorithm_clinical_sources"":[1,11,21],""algorithm_history_only"":[0],""components"":[""nonfatal_mi"",""nonfatal_stroke"",""cardiovascular_death""],""date_rule"":""earliest_eligible"",""death_position"":""primary"",""death_scope"":""all_cause"",""event_rule"":""mace_3p"",""exclude_death_within_days"":30,""logic"":""any"",""reference_ids"":[""pmid_41698886"",""pmid_42723880"",""pmid_43168116"",""ukba""]}"

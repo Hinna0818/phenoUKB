@@ -1,0 +1,80 @@
+name: Build phenoUKB release
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: phenoUKB-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.repository == 'Hinna0818/phenoUKB'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Match the tag to a version on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(cat VERSION)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          test "$GITHUB_REF_NAME" = "v$version"
+          status=$(gh api "repos/$GITHUB_REPOSITORY/compare/$GITHUB_SHA...main" --jq .status)
+          [[ "$status" == identical || "$status" == ahead ]]
+      - name: Install R query dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends r-base-core r-cran-dbi r-cran-rsqlite r-cran-jsonlite r-cran-digest
+      - name: Check the public tree, build SQLite and test R
+        id: verified
+        run: |
+          make ci
+          python3 -B checks/check_tree.py --staged
+          python3 -B scripts/build_sqlite.py --check
+          echo "version=$(cat VERSION)" >> "$GITHUB_OUTPUT"
+      - name: Pass only the two verified assets to the draft job
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: database
+          path: |
+            dist/${{ steps.verified.outputs.version }}/phenoUKB.sqlite
+            dist/${{ steps.verified.outputs.version }}/manifest.json
+          if-no-files-found: error
+          retention-days: 1
+
+  draft:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: database
+          path: assets
+      - name: Verify the downloaded pair
+        working-directory: assets
+        run: |
+          test "$(find . -mindepth 1 | wc -l)" -eq 2
+          test -f phenoUKB.sqlite
+          test -f manifest.json
+          test "$(jq -r .database_version manifest.json)" = "${GITHUB_REF_NAME#v}"
+          test "$(jq -r .sha256 manifest.json)" = "$(sha256sum phenoUKB.sqlite | cut -d' ' -f1)"
+      - name: Create a draft for the verified tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/tags%2F$GITHUB_REF_NAME" --jq .sha)" = "$GITHUB_SHA"
+          version=${GITHUB_REF_NAME#v}
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag --draft \
+            --title "phenoUKB $version" \
+            --notes "SQLite database and SHA-256 manifest for phenoUKB $version." \
+            assets/phenoUKB.sqlite assets/manifest.json

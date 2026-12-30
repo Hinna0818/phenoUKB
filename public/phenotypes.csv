@@ -1,0 +1,556 @@
+phenotype_id,preferred_name,category_id,phenotype_type
+aa,Aortic aneurysm and dissection,cardiovascular,disease
+aaa,Abdominal aortic aneurysm,cardiovascular,disease
+acanthosis_nigricans,Acanthosis nigricans,dermatology,disease
+acidosis,Acidosis,endocrine_metabolic,condition
+acne,Acne,dermatology,disease
+acquired_musculoskeletal_deformities,Other acquired deformities of musculoskeletal system and connective tissue,musculoskeletal,disease
+acquired_wrist_or_foot_drop,Wrist or foot drop (acquired),musculoskeletal,disease
+actinic_keratosis,Actinic keratosis,dermatology,disease
+adhd,Hyperkinetic disorders,mental_behavioural,disease
+adrenogenital_disorders,Adrenogenital disorders,endocrine_metabolic,disease
+adult_osteomalacia,Adult osteomalacia,musculoskeletal,disease
+adult_respiratory_distress_syndrome,Adult respiratory distress syndrome,respiratory,disease
+agranulocytosis,Agranulocytosis,haematology_immunology,disease
+aki,Acute kidney injury,renal,disease
+alc_problems,Alcohol problems,mental_behavioural,disease
+alcohol_use_disorder,Alcohol use disorder,mental_behavioural,disease
+alkalosis,Alkalosis,endocrine_metabolic,condition
+allergic_rhinitis,Allergic and chronic rhinitis,respiratory,disease
+alopecia_areata,Alopecia areata,dermatology,disease
+alzheimers_disease,Alzheimer's disease,neurological,disease
+amblyopia_ex_anopsia,Amblyopia ex anopsia,eye,disease
+anal_fissure,Anal fissure,digestive,disease
+angina,Angina pectoris,cardiovascular,disease
+angiodysplasia_colon,Angiodysplasia of colon,digestive,disease
+ank_spond,Ankylosing spondylitis,musculoskeletal,disease
+anorectal,Infection of anal and rectal regions,infections,disease
+anorectal_fistula,Anorectal fistula,digestive,disease
+anorectal_prolapse,Anorectal prolapse,digestive,disease
+ant_uveitis,Anterior and intermediate uveitis,eye,disease
+anxiety,Anxiety disorders,mental_behavioural,disease
+aplastic,Aplastic anaemias,haematology_immunology,disease
+appendicitis,Appendicitis,digestive,disease
+arrhythmia,Cardiac arrhythmia,cardiovascular,disease
+asbestosis,Asbestosis,respiratory,disease
+aspiration_pneumo,Aspiration pneumonitis,respiratory,disease
+asthma,Asthma,respiratory,disease
+astigmatism,Astigmatism,eye,condition
+atrial_fibrillation,Atrial fibrillation and flutter,cardiovascular,disease
+autism,Autism and Asperger's syndrome,mental_behavioural,disease
+autoimm_liver,Autoimmune liver disease,digestive,disease
+autoimmune_bullous_skin_disease,Autoimmune bullous skin disease (pemphigus or pemphigoid),dermatology,composite
+autonomic_neuro,Disorders of autonomic nervous system,neurological,disease
+av_block,Atrioventricular block,cardiovascular,disease
+av_block_1,First-degree atrioventricular block,cardiovascular,disease
+av_block_2,Second-degree atrioventricular block,cardiovascular,disease
+av_block_3,Complete atrioventricular block,cardiovascular,disease
+b12_def,Vitamin B12 deficiency anaemia,haematology_immunology,disease
+bacterial,Bacterial diseases excluding tuberculosis,infections,disease
+bad,Bipolar affective disorder and mania,mental_behavioural,disease
+barretts,Barrett's oesophagus,digestive,disease
+behavioural_syndrome_f59,Unspecified behavioural syndromes associated with physiological disturbances and physical factors,mental_behavioural,disease
+bells,Bell's palsy,neurological,disease
+benign_brain,Benign neoplasm of brain and other parts of central nervous system,benign_in_situ,disease
+benign_colon,"Benign neoplasm of colon, rectum, anus and anal canal",benign_in_situ,disease
+benign_lipomatous_neoplasm,Benign lipomatous neoplasm,benign_in_situ,disease
+benign_mammary_dysplasia,Benign mammary dysplasia,genitourinary,disease
+benign_neoplasm_of_breast,Benign neoplasm of breast,benign_in_situ,disease
+benign_ovary,Benign neoplasm of ovary,benign_in_situ,disease
+benign_stomach,Benign neoplasm of stomach and duodenum,benign_in_situ,disease
+benign_uterus,Benign neoplasm and polyp of uterus,benign_in_situ,disease
+bifasc_block,Bifascicular block,cardiovascular,disease
+biomechanical_lesions,"Biomechanical lesions, not elsewhere classified",musculoskeletal,condition
+blind,Visual impairment and blindness,eye,disease
+bone,Infection of bones and joints,infections,disease
+bone_continuity_disorders,Disorders of continuity of bone,musculoskeletal,disease
+bph,Hyperplasia of prostate,genitourinary,disease
+branched_chain_amino_acid_and_fatty_acid_disorders,Disorders of branched-chain amino-acid metabolism and fatty-acid metabolism,endocrine_metabolic,disease
+breast_cancer,Breast cancer,cancer,disease
+bronchiectasis,Bronchiectasis,respiratory,disease
+cardiomyo_oth,Other cardiomyopathy,cardiovascular,disease
+carpal_tunnel,Carpal tunnel syndrome,neurological,disease
+cataract,Cataract,eye,disease
+cerebral_palsy,Cerebral palsy,neurological,disease
+cf,Cystic fibrosis,endocrine_metabolic,disease
+chd_nos,Coronary heart disease not otherwise specified,cardiovascular,disease
+cholangitis,Cholangitis,digestive,disease
+cholecystitis,Cholecystitis,digestive,disease
+cholelithiasis,Cholelithiasis,digestive,disease
+chr_cystitis,Non-acute cystitis,genitourinary,disease
+chr_hep,Chronic viral hepatitis,infections,disease
+chronic_fatigue,"Postviral fatigue syndrome, neurasthenia and fibromyalgia",neurological,disease
+chronic_liver_disease,Chronic liver disease,digestive,disease
+chronic_pain,Chronic pain,symptoms_signs,symptom
+cin_cervical,Carcinoma in situ of the cervix,benign_in_situ,disease
+cirrhosis,"Liver fibrosis, sclerosis and cirrhosis",digestive,disease
+ckd,Chronic kidney disease,renal,disease
+cns_inflammation_sequelae,Sequelae of inflammatory diseases of central nervous system,neurological,disease
+coeliac,Coeliac disease,digestive,disease
+collapsed_vert,Collapsed vertebra,musculoskeletal,disease
+colon_cancer,Colon cancer,cancer,disease
+colorectal_cancer,Colorectal cancer,cancer,disease
+congenital_septal,Congenital malformations of cardiac septa,perinatal_congenital,disease
+copd,Chronic obstructive pulmonary disease,respiratory,disease
+corneal_degeneration,Corneal degeneration,eye,disease
+corns_and_callosities,Corns and callosities,dermatology,disease
+crohns,Crohn's disease,digestive,disease
+cvd,Cardiovascular disease,cardiovascular,composite
+cysts_of_oral_region_not_elsewhere_classified,"Cysts of oral region, not elsewhere classified",digestive,disease
+dcm,Dilated cardiomyopathy,cardiovascular,disease
+deaf,Hearing loss,ear,disease
+delirium,"Delirium, not induced by alcohol and other psychoactive substances",mental_behavioural,disease
+dementia,All-cause dementia,neurological,disease
+dementia_ex_alz,Dementia excluding Alzheimer's disease,neurological,disease
+dentofacial_anomalies_including_malocclusion,Dentofacial anomalies [including malocclusion],digestive,disease
+depression,Depressive disorders,mental_behavioural,disease
+dermatitis,"Dermatitis (atopic, contact, other or unspecified)",dermatology,disease
+diab_eye,Diabetic ophthalmic complications,eye,disease
+diabetes,Diabetes mellitus,endocrine_metabolic,disease
+diabetes_nos,"Diabetes, not otherwise specified",endocrine_metabolic,disease
+digestive,Infections of the digestive system,infections,disease
+diplopia,Diplopia,eye,symptom
+disease_of_tongue,Disease of tongue,digestive,disease
+diseases_of_pulp_and_periapical_tissues,Diseases of pulp and periapical tissues,digestive,disease
+diseases_of_salivary_glands,Diseases of salivary glands,digestive,disease
+diseases_of_thymus,Diseases of thymus,endocrine_metabolic,disease
+disorder_of_lacrimal_system,Disorder of lacrimal system,eye,disease
+disorders_of_aromatic_amino_acid_metabolism,Disorders of aromatic amino-acid metabolism,endocrine_metabolic,disease
+disorders_of_calcium_metabolism,Disorders of calcium metabolism,endocrine_metabolic,disease
+disorders_of_glycoprotein_metabolism,Disorders of glycoprotein metabolism,endocrine_metabolic,disease
+disorders_of_glycosaminoglycan_metabolism,Disorders of glycosaminoglycan metabolism,endocrine_metabolic,disease
+disorders_of_iron_metabolism,Disorders of iron metabolism,endocrine_metabolic,disease
+disorders_of_magnesium_metabolism,Disorders of magnesium metabolism,endocrine_metabolic,disease
+disorders_of_orbit,Disorders of orbit,eye,disease
+disorders_of_phosphorus_metabolism,Disorders of phosphorus metabolism,endocrine_metabolic,disease
+disorders_of_porphyrin_and_bilirubin_metabolism,Disorders of porphyrin and bilirubin metabolism,endocrine_metabolic,disease
+disorders_of_puberty_not_elsewhere_classified,"Disorders of puberty, not elsewhere classified",endocrine_metabolic,disease
+disorders_of_purine_and_pyrimidine_metabolism,Disorders of purine and pyrimidine metabolism,endocrine_metabolic,disease
+disorders_of_the_vitreous_body_and_globe,Disorders of the vitreous body and globe,eye,disease
+disseminated_intravascular_coagulation_defibrination_syndrome,Disseminated intravascular coagulation [defibrination syndrome],haematology_immunology,disease
+dissociative_conversion_disorders,Dissociative [conversion] disorders,mental_behavioural,disease
+diverticular_disease,Diverticular disease,digestive,disease
+dm_neuro,Diabetic neurological complications,neurological,disease
+downs,Down's syndrome,perinatal_congenital,disease
+dysmenorrhoea,Dysmenorrhoea,genitourinary,disease
+dyspepsia,Dyspepsia,digestive,condition
+dystonia,Dystonia,neurological,disease
+ear_urti,Ear and upper respiratory tract infections,infections,disease
+eating_dz,Anorexia and bulimia nervosa,mental_behavioural,disease
+embedded_and_impacted_teeth,Embedded and impacted teeth,digestive,condition
+enceph,Encephalitis,infections,disease
+endometrial_hyper,Endometrial hyperplasia and hypertrophy,genitourinary,disease
+endometriosis,Endometriosis,genitourinary,disease
+entero_arthro,Enteropathic arthropathy,musculoskeletal,disease
+enthesopathy,Enthesopathies and synovial disorders,musculoskeletal,disease
+epilepsy,Epilepsy,neurological,disease
+epiphora,Epiphora,eye,symptom
+erectile_dysfunction,Erectile dysfunction,genitourinary,disease
+erosion_and_ectropion_of_cervix_uteri,Erosion and ectropion of cervix uteri,genitourinary,disease
+esrd,End-stage renal disease,renal,disease
+essential_tremor,Essential tremor,neurological,disease
+eye,Eye infections,infections,disease
+false_labour,False labour,pregnancy,event
+fatty_liver,Fatty liver,digestive,disease
+female_genital_prolapse,Female genital prolapse,genitourinary,disease
+female_infertility,Female infertility,genitourinary,disease
+fibromatosis,Fibromatoses,musculoskeletal,disease
+fistulae_involving_female_genital_tract,Fistulae involving female genital tract,genitourinary,disease
+fluid_overload,Fluid overload,endocrine_metabolic,condition
+folatedef,Folate deficiency anaemia,haematology_immunology,disease
+follicular_cysts_of_skin_and_subcutaneous_tissue,Follicular cysts of skin and subcutaneous tissue,dermatology,disease
+fracture,Selected-site fractures,musculoskeletal,event
+fracture_hip,Fracture of hip,musculoskeletal,disease
+fracture_wrist,Fracture of wrist,musculoskeletal,disease
+frontotemporal_dementia,Frontotemporal dementia,neurological,disease
+functional_disorders_of_polymorphonuclear_neutrophils,Functional disorders of polymorphonuclear neutrophils,haematology_immunology,disease
+ganglion,Ganglion,musculoskeletal,disease
+gastritis_duodenitis,Gastritis and duodenitis,digestive,disease
+gastrointestinal_bleeding,"Gastrointestinal bleeding (haematemesis, melaena or unspecified site)",digestive,event
+gca,Giant cell arteritis,musculoskeletal,disease
+gingivitis_and_periodontal_diseases,Gingivitis and periodontal diseases,digestive,disease
+glaucoma,Glaucoma,eye,disease
+gn,Glomerulonephritis,renal,disease
+gord,Gastro-oesophageal reflux disease,digestive,disease
+gout,Gout,musculoskeletal,disease
+granulomatous_disorders_of_skin_and_subcutaneous_tissue,Granulomatous disorders of skin and subcutaneous tissue,dermatology,disease
+haemangioma,"Haemangioma, any site",benign_in_situ,disease
+haemorrhage_in_early_pregnancy,Haemorrhage in early pregnancy,pregnancy,event
+haemorrhoids_and_perianal_venous_thrombosis,Haemorrhoids and perianal venous thrombosis,digestive,disease
+hair_colour_and_hair_shaft_abnormalities,Hair colour and hair shaft abnormalities,dermatology,disease
+hallux_rigidus,Hallux rigidus,musculoskeletal,disease
+hallux_valgus_acquired,Hallux valgus (acquired),musculoskeletal,disease
+hbw,High birth weight,perinatal_congenital,disease
+heart,Infections of the heart,infections,disease
+hemiplegia,Hemiplegia,neurological,condition
+hereditary_corneal_dystrophies,Hereditary corneal dystrophies,eye,disease
+hernia_abdo,Abdominal hernia,digestive,disease
+hernia_diaphragm,Diaphragmatic hernia,digestive,disease
+hf,Heart failure,cardiovascular,disease
+hidradenitis,Hidradenitis suppurativa,dermatology,disease
+hiv,HIV infection,infections,disease
+hocm,Hypertrophic cardiomyopathy,cardiovascular,disease
+hodgkins,Hodgkin lymphoma,cancer,disease
+hydrocele,"Hydrocoele, including infected hydrocoele",genitourinary,disease
+hydrocephalus,Hydrocephalus,neurological,disease
+hyper_nasal_turbs,Hypertrophy of nasal turbinates,respiratory,disease
+hyperaldosteronism,Hyperaldosteronism,endocrine_metabolic,disease
+hyperglycaemia,Hyperglycaemia,endocrine_metabolic,condition
+hyperkalaemia,Hyperkalaemia,endocrine_metabolic,condition
+hyperlipidemia,Hyperlipidaemia or high cholesterol,endocrine_metabolic,disease
+hypermetropia,Hypermetropia,eye,condition
+hyperosmolality_and_hypernatraemia,Hyperosmolality and hypernatraemia,endocrine_metabolic,condition
+hypertension,Hypertension,cardiovascular,disease
+hyperthyroid,Hyperthyroidism,endocrine_metabolic,disease
+hypertrichosis,Hypertrichosis,dermatology,disease
+hypertrophic_disorders_of_skin,Hypertrophic disorders of skin,dermatology,disease
+hypertrophy_of_breast,Hypertrophy of breast,genitourinary,disease
+hypo_osmolality_and_hyponatraemia,Hypo-osmolality and hyponatraemia,endocrine_metabolic,condition
+hypofunction_and_other_disorders_of_pituitary_gland,Hypofunction and other disorders of pituitary gland,endocrine_metabolic,disease
+hypokalaemia,Hypokalaemia,endocrine_metabolic,condition
+hypoparathyroidism,Hypoparathyroidism,endocrine_metabolic,disease
+hyposplenism,Hyposplenism,haematology_immunology,disease
+hypothyroid,Hypothyroidism,endocrine_metabolic,disease
+ida,Iron deficiency anaemia,haematology_immunology,disease
+ihd,Ischaemic heart disease,cardiovascular,disease
+immunodef,Immunodeficiencies,haematology_immunology,disease
+impacted_teeth,Impacted teeth,digestive,condition
+inflammatory_bowel_disease,Inflammatory bowel disease,digestive,disease
+inflammatory_disorders_of_breast,Inflammatory disorders of breast,genitourinary,disease
+inflammatory_disorders_of_male_genital_organs_not_elsewhere_classified,"Inflammatory disorders of male genital organs, not elsewhere classified",genitourinary,disease
+intell_dz,Intellectual disability,mental_behavioural,disease
+internal_derangement_of_knee,Internal derangement of knee,musculoskeletal,disease
+intervert_disc,Intervertebral disc disorders,musculoskeletal,disease
+intracerebral_haemorrhage,Intracerebral haemorrhage,cardiovascular,event
+intracranial_htn,Intracranial hypertension,neurological,disease
+intrauterine_hypoxia,Intrauterine hypoxia,perinatal_congenital,disease
+intraventricular_block,Intraventricular conduction block,cardiovascular,disease
+iron_deficiency,Iron deficiency,endocrine_metabolic,disease
+irritable_bowel_syndrome,Irritable bowel syndrome,digestive,disease
+ischaemic_stroke,Ischaemic stroke,cardiovascular,event
+juv_arth,Juvenile arthritis,musculoskeletal,disease
+juvenile_hip_and_pelvic_osteochondrosis,Juvenile osteochondrosis of hip and pelvis,musculoskeletal,disease
+keratitis,Keratitis,eye,disease
+labour_and_delivery_with_fetal_distress,Labour and delivery complicated by foetal stress [distress],pregnancy,event
+labyrinthitis,Labyrinthitis,ear,disease
+lactose_intolerance,Lactose intolerance,endocrine_metabolic,disease
+lbbb,Left bundle branch block,cardiovascular,disease
+lbw,Slow foetal growth or low birth weight,perinatal_congenital,disease
+leiomyoma,Leiomyoma of uterus,benign_in_situ,disease
+leukaemia,Leukaemia,cancer,disease
+lichen_planus,Lichen planus,dermatology,disease
+lipoma_limb_skin,Benign lipomatous neoplasm of skin and subcutaneous tissue of limbs,benign_in_situ,disease
+lipoma_spermatic_cord,Benign lipomatous neoplasm of spermatic cord,benign_in_situ,disease
+lipoma_trunk_skin,Benign lipomatous neoplasm of skin and subcutaneous tissue of trunk,benign_in_situ,disease
+liver,Infection of liver,infections,disease
+liver_alc,Alcoholic liver disease,digestive,disease
+liver_fail,Hepatic failure,digestive,disease
+localised_adiposity_and_other_hyperalimentation,"Localised adiposity and other hyperalimentation (E65, E67)",endocrine_metabolic,disease
+long_labour,Long labour,pregnancy,event
+low_back_pain,Low back pain,musculoskeletal,symptom
+lrti,Lower respiratory tract infections,infections,disease
+lung_cancer,Lung cancer,cancer,disease
+mace,Major adverse cardiovascular events,cardiovascular,composite
+macular_degeneration,Macular degeneration,eye,disease
+male_gu,Infection of male genital system,infections,disease
+male_infertility,Male infertility,genitourinary,disease
+maternal_care_fetal_malpresentation,Maternal care for known or suspected malpresentation of foetus,pregnancy,event
+maternal_care_other_fetal_problems,Maternal care for other known or suspected foetal problems,pregnancy,event
+maternal_care_other_pregnancy_conditions,Maternal care for other conditions predominantly related to pregnancy,pregnancy,event
+maternal_care_pelvic_organ_abnormality,Maternal care for known or suspected abnormality of pelvic organs,pregnancy,event
+mds,Myelodysplastic syndromes,cancer,disease
+medical_abortion,Medical abortion,pregnancy,event
+melanocytic_naevi,Melanocytic naevi,benign_in_situ,disease
+melanocytic_naevi_other_face,Melanocytic naevi of other and unspecified parts of face,benign_in_situ,disease
+melanocytic_naevi_trunk,Melanocytic naevi of trunk,benign_in_situ,disease
+melanoma,Melanoma,cancer,disease
+menieres_disease,Ménière's disease,ear,disease
+meningitis,Meningitis,infections,disease
+menorrhagia,Menorrhagia and polymenorrhoea,genitourinary,disease
+mental_disorder_not_otherwise_specified,"Mental disorder, not otherwise specified",mental_behavioural,disease
+methaemoglobinaemia,Methaemoglobinaemia,haematology_immunology,disease
+mgus,Monoclonal gammopathy of undetermined significance,cancer,disease
+migraine,Migraine,neurological,disease
+motor_neurone_disease,Motor neurone disease,neurological,disease
+mult_valve,Multiple valve disease,cardiovascular,disease
+multiple_sclerosis,Multiple sclerosis,neurological,disease
+multiple_system_atrophy,Multiple system atrophy,neurological,disease
+myasthenia,Myasthenia gravis,neurological,disease
+mycoses,Mycoses,infections,disease
+myocardial_infarction,Myocardial infarction,cardiovascular,event
+myopia,Myopia,eye,condition
+nasal_polyp,Nasal polyp,respiratory,disease
+neo_jaundice,Neonatal jaundice excluding haemolytic disease of the newborn,perinatal_congenital,disease
+neuro_bladder,Neuromuscular dysfunction of bladder,genitourinary,disease
+nhl,Non-Hodgkin lymphoma,cancer,disease
+non_dependence_producing_substance_abuse,Abuse of non-dependence-producing substances,mental_behavioural,disease
+non_melanoma_skin_cancer,Non-melanoma skin cancer,cancer,disease
+nondiabetic_hypoglycaemic_coma,Nondiabetic hypoglycaemic coma,endocrine_metabolic,disease
+nonorganic_sleep_disorders,Nonorganic sleep disorders,mental_behavioural,disease
+nonrh_aortic,Nonrheumatic aortic valve disorders,cardiovascular,disease
+nonrh_mitral,Nonrheumatic mitral valve disorders,cardiovascular,disease
+nstemi,Non-ST-elevation myocardial infarction,cardiovascular,event
+nutritional_deficiency_sequelae,Sequelae of malnutrition and other nutritional deficiencies,endocrine_metabolic,disease
+obesity,Obesity,endocrine_metabolic,disease
+obstr_reflux,Obstructive and reflux uropathy,renal,disease
+ocd,Obsessive-compulsive disorder,mental_behavioural,disease
+oesoph_ulc,Oesophagitis and oesophageal ulcer,digestive,disease
+oesophageal_cancer,Oesophageal cancer,cancer,disease
+osteoarthritis,Osteoarthritis,musculoskeletal,disease
+osteonecrosis,Osteonecrosis,musculoskeletal,disease
+osteophyte,Osteophyte,musculoskeletal,condition
+osteoporosis,Osteoporosis,musculoskeletal,disease
+oth_anaemia,Other anaemias,haematology_immunology,disease
+oth_gu,Infection of other or unspecified genitourinary system,infections,disease
+oth_haem_anaemia,Other haemolytic anaemias,haematology_immunology,disease
+oth_nerv_sys,Other nervous system infections,infections,disease
+oth_organisms,Other or unspecified infectious organisms,infections,disease
+oth_organs,Infections of other or unspecified organs,infections,disease
+other_abnormal_products_of_conception,Other abnormal products of conception,pregnancy,event
+other_articular_cartilage_disorders,Other articular cartilage disorders,musculoskeletal,disease
+other_benign_neoplasms_of_skin,Other benign neoplasms of skin,benign_in_situ,disease
+other_bone_density_and_structure_disorders,Other disorders of bone density and structure,musculoskeletal,disease
+other_crystal_arthropathies,Other crystal arthropathies,musculoskeletal,disease
+other_diseases_of_gallbladder,Other diseases of gallbladder,digestive,disease
+other_diseases_of_jaws,Other diseases of jaws,digestive,disease
+other_diseases_of_lip_and_oral_mucosa,Other diseases of lip and oral mucosa,digestive,disease
+other_diseases_of_spinal_cord,Other diseases of spinal cord,neurological,disease
+other_disorders_of_adrenal_gland,Other disorders of adrenal gland,endocrine_metabolic,disease
+other_disorders_of_amino_acid_metabolism,Other disorders of amino-acid metabolism,endocrine_metabolic,disease
+other_disorders_of_bladder,Other disorders of bladder,genitourinary,disease
+other_disorders_of_breast,Other disorders of breast,genitourinary,disease
+other_disorders_of_carbohydrate_metabolism,Other disorders of carbohydrate metabolism,endocrine_metabolic,disease
+other_disorders_of_central_nervous_system,Other disorders of central nervous system,neurological,disease
+other_disorders_of_cornea,Other disorders of cornea,eye,disease
+other_disorders_of_iris_and_ciliary_body,Other disorders of iris and ciliary body,eye,disease
+other_disorders_of_male_genital_organs,Other disorders of male genital organs,genitourinary,disease
+other_disorders_of_nervous_system_not_elsewhere_classified,"Other disorders of nervous system, not elsewhere classified",neurological,disease
+other_disorders_of_optic_2nd_nerve_and_visual_pathways,Other disorders of optic [2nd] nerve and visual pathways,eye,disease
+other_disorders_of_pancreatic_internal_secretion,Other disorders of pancreatic internal secretion,endocrine_metabolic,disease
+other_disorders_of_peritoneum,Other disorders of peritoneum,digestive,disease
+other_disorders_of_pigmentation,Other disorders of pigmentation,dermatology,disease
+other_disorders_of_teeth_and_supporting_structures,Other disorders of teeth and supporting structures,digestive,disease
+other_disorders_of_urethra,Other disorders of urethra,genitourinary,disease
+other_disorders_of_white_blood_cells,Other disorders of white blood cells,haematology_immunology,disease
+other_dorsopathies_not_elsewhere_classified,"Other dorsopathies, not elsewhere classified",musculoskeletal,disease
+other_endocrine_disorders,Other endocrine disorders,endocrine_metabolic,disease
+other_epidermal_thickening,Other epidermal thickening,dermatology,disease
+other_hammer_toes_acquired,Other hammer toes (acquired),musculoskeletal,disease
+other_headache_syndromes,Other headache syndromes,neurological,disease
+other_inflammation_of_eyelid,Other inflammation of eyelid,eye,disease
+other_juvenile_osteochondrosis,Other juvenile osteochondrosis,musculoskeletal,disease
+other_labour_and_delivery_complications,"Other complications of labour and delivery, not elsewhere classified",pregnancy,event
+other_localised_connective_tissue_disorders,Other localised connective tissue disorders,dermatology,disease
+other_maternal_diseases_complicating_pregnancy,"Other maternal diseases classifiable elsewhere but complicating pregnancy, childbirth and the puerperium",pregnancy,event
+other_metabolic_disorders,Other metabolic disorders,endocrine_metabolic,disease
+other_mood_disorders_f34_f38_f39,"Other mood disorders (F34, F38, F39)",mental_behavioural,disease
+other_non_infective_gastro_enteritis_and_colitis,Other non-infective gastro-enteritis and colitis,digestive,disease
+other_noninflammatory_disorders_of_cervix_uteri,Other noninflammatory disorders of cervix uteri,genitourinary,disease
+other_noninflammatory_disorders_of_vagina,Other noninflammatory disorders of vagina,genitourinary,disease
+other_noninflammatory_vulvar_and_perineal_disorders,Other noninflammatory disorders of vulva and perineum,genitourinary,disease
+other_organic_mental_disorders_f04_f07_f09,"Other organic mental disorders (F04, F07, F09)",mental_behavioural,disease
+other_osteochondropathies_and_cartilage_disorders,"Other osteochondropathies and disorders of cartilage (M93, M94)",musculoskeletal,disease
+other_pleural_conditions,Other pleural conditions,respiratory,disease
+other_skin_disorders_l98,"Other disorders of skin and subcutaneous tissue, not elsewhere classified",dermatology,disease
+other_strabismus,Other strabismus,eye,disease
+other_vocal_cord_and_larynx_disorders,"Diseases of vocal cords and larynx, not elsewhere classified",respiratory,disease
+ovarian_cancer,Ovarian cancer,cancer,disease
+paget_s_disease_of_bone_osteitis_deformans,Paget's disease of bone [osteitis deformans],musculoskeletal,disease
+pain_in_joint,Pain in joint,musculoskeletal,symptom
+pancreatitis,Pancreatitis,digestive,disease
+parasitic,Parasitic infections,infections,disease
+parkinsonism,All-cause parkinsonism,neurological,disease
+parkinsons,Parkinson's disease,neurological,disease
+pcb,Postcoital and contact bleeding,genitourinary,disease
+pcos,Polycystic ovary syndrome,endocrine_metabolic,disease
+pcv,Polycythaemia vera,cancer,disease
+pd,Personality disorders,mental_behavioural,disease
+pda,Patent ductus arteriosus,perinatal_congenital,disease
+pe,Pulmonary embolism,cardiovascular,disease
+pemphigus,Pemphigus,dermatology,disease
+pericardial_effusion,Pericardial effusion (noninflammatory),cardiovascular,disease
+perineal_laceration_during_delivery,Perineal laceration during delivery,pregnancy,event
+periph_neuro,Peripheral neuropathies excluding cranial nerve disorders and carpal tunnel syndrome,neurological,disease
+peripheral_arterial_disease,Peripheral arterial disease,cardiovascular,disease
+peritonitis,Peritonitis,digestive,disease
+pernicious_anaemia,Pernicious anaemia,haematology_immunology,disease
+pid,Female pelvic inflammatory disease,infections,disease
+pilonidal,Pilonidal cyst or sinus,dermatology,disease
+plasma_protein_metabolism_nec,"Disorders of plasma-protein metabolism, not elsewhere classified",endocrine_metabolic,disease
+plasmacell,Multiple myeloma and malignant plasma cell neoplasms,cancer,disease
+pleural_effusion,Pleural effusion,respiratory,disease
+pleural_plaque,Pleural plaque,respiratory,disease
+pmb,Postmenopausal bleeding,genitourinary,disease
+pmr,Polymyalgia rheumatica,musculoskeletal,disease
+pneumothorax,Pneumothorax,respiratory,disease
+polyglandular_dysfunction,Polyglandular dysfunction,endocrine_metabolic,disease
+portal_htn,Portal hypertension,digestive,disease
+post_term,Post-term infant,perinatal_congenital,disease
+post_uveitis,Posterior uveitis,eye,disease
+postpartum_haemorrhage,Postpartum haemorrhage,pregnancy,event
+postprocedural_digestive_disorders,"Postprocedural disorders of digestive system, not elsewhere classified",digestive,disease
+postprocedural_endocrine_and_metabolic_disorders,"Postprocedural endocrine and metabolic disorders, not elsewhere classified",endocrine_metabolic,disease
+postprocedural_genitourinary_disorders,"Postprocedural disorders of genito-urinary system, not elsewhere classified",genitourinary,disease
+postprocedural_musculoskeletal_disorders,"Postprocedural musculoskeletal disorders, not elsewhere classified",musculoskeletal,disease
+postprocedural_nervous_system_disorders,"Postprocedural disorders of nervous system, not elsewhere classified",neurological,disease
+premature_rupture_of_membranes,Premature rupture of membranes,pregnancy,event
+prematurity,Prematurity,perinatal_congenital,disease
+pressure_ulcer,Pressure ulcer,dermatology,disease
+pri_adrenal,Primary malignancy of the adrenal gland,cancer,disease
+pri_biliary,Primary malignancy of the biliary tract,cancer,disease
+pri_bladder,Primary malignancy of the bladder,cancer,disease
+pri_bone,Primary malignancy of bone and articular cartilage,cancer,disease
+pri_bowel,Primary malignancy of the colorectum and anus,cancer,disease
+pri_brain,"Primary malignancy of the central nervous system, selected endocrine sites or paraganglia",cancer,disease
+pri_breast,Primary breast cancer or carcinoma in situ,cancer,disease
+pri_cervical,Primary malignancy of the cervix,cancer,disease
+pri_kidney,Primary malignancy of the kidney and ureter,cancer,disease
+pri_liver,Primary malignancy of the liver,cancer,disease
+pri_ln,"Selected primary malignancies of lymphoid, haematopoietic and related tissue",cancer,disease
+pri_lung,Primary malignancy of the lung and trachea,cancer,disease
+pri_mesothelioma,Primary mesothelioma,cancer,disease
+pri_multindep,Primary malignancies of multiple independent sites,cancer,disease
+pri_oroph,"Primary malignancy of the lip, oral cavity, salivary glands or pharynx",cancer,disease
+pri_other,Primary malignancy of other organs,cancer,disease
+pri_pancr,Primary malignancy of the pancreas,cancer,disease
+pri_testis,Primary malignancy of the testis,cancer,disease
+pri_thrombocytopaenia,Primary or idiopathic thrombocytopaenia,haematology_immunology,disease
+pri_thyroid,Primary malignancy of the thyroid,cancer,disease
+pri_uterine,Primary malignancy of the uterus,cancer,disease
+prim_pulm_htn,Primary pulmonary hypertension,cardiovascular,disease
+progressive_supranuclear_palsy,Progressive supranuclear palsy,neurological,disease
+prolonged_pregnancy,Prolonged pregnancy,pregnancy,event
+prostate_cancer,Prostate cancer,cancer,disease
+prostate_disorders,Benign prostate disorders,genitourinary,disease
+pruritus,Pruritus,dermatology,symptom
+psa,Psoriatic arthropathy,musculoskeletal,disease
+psoriasis,Psoriasis,dermatology,disease
+psoriasis_eczema,Psoriasis or eczema,dermatology,composite
+psychological_factors_in_other_diseases,Psychological and behavioural factors associated with disorders or diseases classified elsewhere,mental_behavioural,condition
+pth,Hyperparathyroidism,endocrine_metabolic,disease
+ptosis,Ptosis of eyelid,eye,disease
+pulm_collapse,Pulmonary collapse excluding pneumothorax,respiratory,disease
+pulm_fibrosis,Other interstitial pulmonary diseases with fibrosis,respiratory,disease
+pulmonary_oedema,Pulmonary oedema,respiratory,disease
+pyoderma_gangrenosum,Pyoderma gangrenosum,dermatology,disease
+radiculopathy,Radiculopathy,musculoskeletal,disease
+raynauds,Raynaud's syndrome,cardiovascular,disease
+rbbb,Right bundle branch block,cardiovascular,disease
+rdn,Respiratory distress of newborn,perinatal_congenital,disease
+reactive,Postinfective and reactive arthropathies,musculoskeletal,disease
+rectal_cancer,Rectal cancer,cancer,disease
+recurrent_pregnancy_loss,Recurrent pregnancy loss,genitourinary,condition
+redundant_prepuce_phimosis_and_paraphimosis,"Redundant prepuce, phimosis and paraphimosis",genitourinary,disease
+resp_failure,Respiratory failure,respiratory,disease
+retinal_detach,Retinal detachments and breaks,eye,disease
+retinal_vasc_occl,Retinal vascular occlusions,eye,disease
+rh_fever,Rheumatic fever,infections,disease
+rh_valve,Rheumatic valve disease,cardiovascular,disease
+rheumatoid_arthritis,Rheumatoid arthritis,musculoskeletal,disease
+rosacea,Rosacea,dermatology,disease
+sarcoid,Sarcoidosis,haematology_immunology,disease
+scar_conditions_and_fibrosis_of_skin,Scar conditions and fibrosis of skin,dermatology,condition
+schizo,"Schizophrenia, schizotypal and delusional disorders",mental_behavioural,disease
+schizophrenia_bipolar,Schizophrenia or bipolar disorder,mental_behavioural,composite
+scleritis,Scleritis and episcleritis,eye,disease
+scoliosis,Scoliosis,musculoskeletal,disease
+seb_derm,Seborrhoeic dermatitis,dermatology,disease
+seborrhoeic_keratosis,Seborrhoeic keratosis,dermatology,disease
+sec_adrenal,Secondary malignancy of the adrenal gland,cancer,disease
+sec_bone,Secondary malignancy of bone,cancer,disease
+sec_bowel,Secondary malignancy of the bowel,cancer,disease
+sec_brain,"Secondary malignancy of the brain, other central nervous system or intracranial sites",cancer,disease
+sec_liver,Secondary malignancy of the liver and intrahepatic bile duct,cancer,disease
+sec_ln,Secondary malignancy of lymph nodes,cancer,disease
+sec_lung,Secondary malignancy of the lung,cancer,disease
+sec_oth_thrombocytopaenia,Secondary or other thrombocytopaenia,haematology_immunology,disease
+sec_other,Secondary malignancy of other organs,cancer,disease
+sec_peritoneum,Secondary malignancy of the retroperitoneum and peritoneum,cancer,disease
+sec_pleura,Secondary malignancy of the pleura,cancer,disease
+sec_pulm_htn,Secondary pulmonary hypertension,cardiovascular,disease
+secondary_polycythaemia,Secondary polycythaemia,haematology_immunology,disease
+sepsis,Septicaemia,infections,disease
+sepsis_newborn,Bacterial sepsis of newborn,perinatal_congenital,disease
+sequelae_of_hyperalimentation,Sequelae of hyperalimentation,endocrine_metabolic,disease
+severe_mental_illness,Severe mental illness,mental_behavioural,composite
+severe_stress_and_adjustment_disorders,"Reaction to severe stress, and adjustment disorders",mental_behavioural,disease
+siadh,Syndrome of inappropriate secretion of antidiuretic hormone,endocrine_metabolic,disease
+sick_sinus,Sick sinus syndrome,cardiovascular,disease
+sickle_cell,Sickle-cell anaemia,haematology_immunology,disease
+sickle_trait,Sickle-cell trait,haematology_immunology,condition
+single_spontaneous_delivery,Single spontaneous delivery,pregnancy,event
+sinusitis,Chronic sinusitis,respiratory,disease
+sjogren,Sjögren's disease,musculoskeletal,disease
+skin,Infection of skin and subcutaneous tissues,infections,disease
+sle,Lupus erythematosus (local and systemic),musculoskeletal,disease
+sleep_apnoea,Sleep apnoea,respiratory,disease
+somatoform_disorders,Somatoform disorders,mental_behavioural,disease
+sphingolipid_and_other_lipid_storage_disorders,Disorders of sphingolipid metabolism and other lipid storage disorders,endocrine_metabolic,disease
+spina_bifida,Spina bifida,perinatal_congenital,disease
+spinal_stenosis,Spinal stenosis,musculoskeletal,disease
+splenomegaly,Splenomegaly,haematology_immunology,disease
+spondylolisthesis,Spondylolisthesis,musculoskeletal,disease
+spondylosis,Spondylosis,musculoskeletal,disease
+spontaneous_abortion,Spontaneous abortion,pregnancy,event
+stable_angina,Stable angina,cardiovascular,disease
+stemi,ST-elevation myocardial infarction,cardiovascular,event
+stenosis_and_insufficiency_of_lacrimal_passages,Stenosis and insufficiency of lacrimal passages,eye,disease
+stomach_cancer,Stomach cancer,cancer,disease
+stroke,Stroke,cardiovascular,event
+stroke_nos,"Stroke, not otherwise specified",cardiovascular,disease
+stroke_tia,Stroke or transient ischaemic attack,cardiovascular,composite
+subarachnoid_haemorrhage,Subarachnoid haemorrhage,cardiovascular,event
+subdural_haem,Subdural haematoma - nontraumatic,cardiovascular,disease
+substance_use_disorder,Other psychoactive substance use disorder,mental_behavioural,disease
+svt,Supraventricular tachycardia,cardiovascular,disease
+sweat_gland_disorders_l74_l75,"Sweat gland disorders (L74, L75)",dermatology,disease
+sys_sclerosis,Systemic sclerosis,musculoskeletal,disease
+systemic_lupus_erythematosus,Systemic lupus erythematosus,musculoskeletal,disease
+taa,Thoracic aortic aneurysm,cardiovascular,disease
+tb,Tuberculosis,infections,disease
+testicular_dysfunction,Testicular dysfunction,endocrine_metabolic,disease
+thal_trait,Thalassaemia trait,haematology_immunology,condition
+thala,Thalassaemia,haematology_immunology,disease
+thrombophilia,Thrombophilia,haematology_immunology,disease
+thyroid,"Hypothyroidism, hyperthyroidism or selected forms of thyroiditis",endocrine_metabolic,disease
+thyroid_disorders,Thyroid disorders,endocrine_metabolic,disease
+thyroid_nos,Selected forms of thyroiditis,endocrine_metabolic,disease
+tia,Transient ischaemic attack,cardiovascular,disease
+tin,Tubulo-interstitial nephritis,renal,disease
+tinnitus,Tinnitus,ear,disease
+tobacco_related_disorders,Tobacco-related disorders,mental_behavioural,disease
+torsion_of_testis,Torsion of testis,genitourinary,disease
+toxic_encephalopathy,Toxic encephalopathy,neurological,disease
+transepidermal_elimination_disorders,Transepidermal elimination disorders,dermatology,disease
+treated_constipation,Constipation,digestive,condition
+trifasc_block,Trifascicular block,cardiovascular,disease
+trigem_neur,Trigeminal neuralgia,neurological,disease
+type_1_diabetes,Type 1 diabetes mellitus,endocrine_metabolic,disease
+type_2_diabetes,Type 2 diabetes mellitus,endocrine_metabolic,disease
+ulc_colitis,Ulcerative colitis,digestive,disease
+ulcer_of_lower_limb_nec,"Ulcer of lower limb, not elsewhere classified",dermatology,disease
+ulcer_peptic,Peptic ulcer disease,digestive,disease
+undescended_testis,Undescended testicle,genitourinary,disease
+unspecified_arthritis,Unspecified arthritis,musculoskeletal,disease
+unspecified_lump_in_breast,Unspecified lump in breast,genitourinary,symptom
+unstable_angina,Unstable angina,cardiovascular,disease
+urethral_stricture,Urethral stricture,genitourinary,disease
+urine_incont,Urinary incontinence,genitourinary,disease
+urolithiasis,Urolithiasis,genitourinary,disease
+urticaria,Urticaria,dermatology,disease
+uterus_cancer,Cancer of the corpus uteri,cancer,disease
+uti,Urinary tract infections,infections,disease
+varices,Oesophageal varices,digestive,disease
+vascular_dementia,Vascular dementia,neurological,disease
+vascular_disease,Vascular disease,cardiovascular,disease
+vasculitis_limited_to_skin_not_elsewhere_classified,"Vasculitis limited to skin, not elsewhere classified",dermatology,disease
+ventricular_arrhythmia,Ventricular arrhythmia,cardiovascular,disease
+viral,Viral diseases excluding chronic hepatitis and HIV,infections,disease
+visual_field_defects,Visual field defects,eye,symptom
+vitamin_d_deficiency,Vitamin D deficiency,endocrine_metabolic,disease
+vitiligo,Vitiligo,dermatology,disease
+volume_depletion,Volume depletion,endocrine_metabolic,disease
+volvulus,Volvulus,digestive,disease
+vt,Ventricular tachycardia,cardiovascular,disease
+vte,Venous thromboembolism,cardiovascular,event
+vte_ex_pe,Venous thromboembolic disease excluding pulmonary embolism,cardiovascular,disease

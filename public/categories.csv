@@ -1,0 +1,20 @@
+category_id,category_name
+benign_in_situ,Benign neoplasms and carcinoma in situ
+cancer,Cancer and related neoplastic conditions
+cardiovascular,Cardiovascular
+dermatology,Skin and subcutaneous tissue
+digestive,Digestive
+ear,Ear and mastoid process
+endocrine_metabolic,Endocrine and metabolic
+eye,Eye and adnexa
+genitourinary,Genitourinary
+haematology_immunology,Haematological and immunological
+infections,Infections
+mental_behavioural,Mental and behavioural
+musculoskeletal,Musculoskeletal
+neurological,Neurological
+perinatal_congenital,Perinatal and congenital
+pregnancy,"Pregnancy, childbirth and the puerperium"
+renal,Renal
+respiratory,Respiratory
+symptoms_signs,Symptoms and signs

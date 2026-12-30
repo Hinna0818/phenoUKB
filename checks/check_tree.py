@@ -1,0 +1,95 @@
+import argparse
+import json
+import re
+import subprocess
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+TABLES = set("""aliases branches categories checks database_metadata definition_references
+definitions endpoint_windows event_references event_rules gp_mappings ontologies phenotypes
+references relationships rule_references rules sources""".split())
+FILES = {f"public/{table}.csv" for table in TABLES} | set("""
+public/database.sql public/manifest.json metadata/versions.csv VERSION README.md
+CONTRIBUTING.md .gitignore .gitattributes Makefile R/phenoUKB.R
+checks/check_public.py checks/check_query.R checks/check_update.R checks/check_tree.py
+scripts/build_sqlite.py scripts/build_index.py docs/catalog.md docs/guide.md examples/query.R
+.github/workflows/pages.yml .github/workflows/release.yml checks/browser.cjs
+metadata/dictionaries.json scripts/build_site.py web/index.html web/style.css
+web/icons.js web/prefix.js web/exports.js web/definition.js web/app.js web/terms.csv
+""".split())
+PRIVATE = re.compile(rb"(?im)(/users/|/home/|[a-z]:[\\/]users[\\/]|\.rds\b|\.rda\b|\.rdata\b|"
+                     rb"(?<![a-z0-9_])eid(?![a-z0-9_])|reference_details[.]zip|work/reference_views|"
+                     rb"population_[a-z0-9_]+_processed|participant_id|[a-z0-9_]+_review[.]csv|maintenance[.]md|"
+                     rb"reference_views/|work/candidates/|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|"
+                     rb"github_pat_[a-z0-9_]{30,}|gh[pousr]_[a-z0-9]{30,}|local_candidate|review_only|private_key)")
+HAN = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\U00020000-\U000323af]")
+
+
+def verify_layout(root, complete=True, staged=False):
+    if (root / ".git").exists():
+        git = ["git", "--no-optional-locks", "-C", str(root)]
+        raw = subprocess.check_output(git + ["ls-files", "--stage", "-z"])
+        present = set()
+        for item in raw.decode().split("\0"):
+            if not item:
+                continue
+            meta, name = item.split("\t", 1)
+            mode, _, stage = meta.split()
+            if mode != "100644" or stage != "0":
+                raise ValueError(f"Unexpected index entry: {name}")
+            present.add(name)
+        extra = subprocess.check_output(git + ["ls-files", "--others", "--exclude-standard", "-z"])
+        if extra:
+            raise ValueError("Untracked files outside the ignore rules. Inspect git status.")
+        if staged:
+            subprocess.run(git + ["diff", "--quiet", "--no-ext-diff", "--"], check=True)
+    else:
+        if staged:
+            raise ValueError("An indexed checkout is required")
+        present = set()
+        for entry in root.iterdir():
+            if entry.name in ("dist", "site") and entry.is_dir() and not entry.is_symlink():
+                continue
+            for path in [entry, *entry.rglob("*")] if entry.is_dir() else [entry]:
+                if path.is_symlink():
+                    raise ValueError(f"Unexpected symlink: {path}")
+                if not path.is_dir():
+                    present.add(path.relative_to(root).as_posix())
+    if present - FILES or (complete and present != FILES):
+        raise ValueError(f"Unexpected files {present - FILES}, missing {FILES - present}")
+
+
+def verify_content(root):
+    for name in sorted(FILES):
+        path = root / name
+        if path.is_symlink() or not path.is_file() or path.resolve() != path:
+            raise ValueError(f"Invalid public path: {name}")
+        data = path.read_bytes()
+        if HAN.search(data.decode("utf-8")):
+            raise ValueError(f"Non-English text in {name}")
+        if b"\0" in data or (name != "checks/check_tree.py" and PRIVATE.search(data)):
+            raise ValueError(f"Check public file for private material: {name}")
+    doc = json.loads((root / "public/manifest.json").read_bytes())
+    if set(doc["counts"]) != TABLES:
+        raise ValueError("Unexpected table selection")
+    readme = (root / "README.md").read_text(encoding="utf-8")
+    for key in ("phenotypes", "definitions", "categories", "rules"):
+        if f'{doc["counts"][key]:,} {key}' not in readme:
+            raise ValueError(f"Outdated README count for {key}")
+    for name in ("README.md", "docs/guide.md", "docs/catalog.md", "CONTRIBUTING.md"):
+        path = root / name
+        for url in re.findall(r"\]\(([^)]+)\)", path.read_text(encoding="utf-8")):
+            dest = url.split("#", 1)[0]
+            if dest and not dest.startswith("https://"):
+                link = (path.parent / dest).resolve().relative_to(root).as_posix()
+                if link not in FILES and not any(f.startswith(link + "/") for f in FILES):
+                    raise ValueError(f"Missing public link: {url}")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Check the public file list and content")
+    parser.add_argument("--staged", action="store_true", help="Require the worktree to match the index")
+    args = parser.parse_args()
+    verify_layout(ROOT, staged=args.staged)
+    verify_content(ROOT)
+    print("Verified public checkout with", len(FILES), "files.")
