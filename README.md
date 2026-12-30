@@ -1,4 +1,4 @@
-# phenoUKB
+# phenoUKB: Phenotype-resources from UK Biobank
 
 Find a UK Biobank phenotype, compare published definitions and trace each code
 to its source. The database runs locally in SQLite. It contains no participant records.
