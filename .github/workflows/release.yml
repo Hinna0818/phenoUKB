@@ -32,19 +32,20 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends r-base-core r-cran-dbi r-cran-rsqlite r-cran-jsonlite r-cran-digest
-      - name: Check the public tree, build SQLite and test R
+      - name: Build SQLite and RDS and compare all public tables
         id: verified
         run: |
           make ci
           python3 -B checks/check_tree.py --staged
           python3 -B scripts/build_sqlite.py --check
           echo "version=$(cat VERSION)" >> "$GITHUB_OUTPUT"
-      - name: Pass only the two verified assets to the draft job
+      - name: Pass only the three verified assets to the draft job
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: database
           path: |
             dist/${{ steps.verified.outputs.version }}/phenoUKB.sqlite
+            dist/${{ steps.verified.outputs.version }}/phenoUKB.rds
             dist/${{ steps.verified.outputs.version }}/manifest.json
           if-no-files-found: error
           retention-days: 1
@@ -60,14 +61,22 @@ jobs:
         with:
           name: database
           path: assets
-      - name: Verify the downloaded pair
+      - name: Verify the downloaded release files
         working-directory: assets
         run: |
-          test "$(find . -mindepth 1 | wc -l)" -eq 2
-          test -f phenoUKB.sqlite
-          test -f manifest.json
-          test "$(jq -r .database_version manifest.json)" = "${GITHUB_REF_NAME#v}"
-          test "$(jq -r .sha256 manifest.json)" = "$(sha256sum phenoUKB.sqlite | cut -d' ' -f1)"
+          test "$(find . -mindepth 1 | wc -l)" -eq 3
+          for asset in phenoUKB.sqlite phenoUKB.rds manifest.json; do
+            test -f "$asset" && test ! -L "$asset" || exit 1
+          done
+          jq -e --arg version "${GITHUB_REF_NAME#v}" \
+            --arg sql_sha "$(sha256sum phenoUKB.sqlite | cut -d' ' -f1)" \
+            --arg rds_sha "$(sha256sum phenoUKB.rds | cut -d' ' -f1)" \
+            --argjson bytes "$(wc -c < phenoUKB.rds)" '
+            .database_version == $version and (.counts | length) == 18 and
+            .filename == "phenoUKB.sqlite" and .sha256 == $sql_sha and
+            (.["rds"] | .filename == "phenoUKB.rds" and .sha256 == $rds_sha and
+             .size_bytes == $bytes and .compression == "xz" and .serialization_version == 3)
+          ' manifest.json
       - name: Create a draft for the verified tag
         env:
           GH_TOKEN: ${{ github.token }}
@@ -76,5 +85,5 @@ jobs:
           version=${GITHUB_REF_NAME#v}
           gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag --draft \
             --title "phenoUKB $version" \
-            --notes "SQLite database and SHA-256 manifest for phenoUKB $version." \
-            assets/phenoUKB.sqlite assets/manifest.json
+            --notes "SQLite database, R snapshot of all 18 public tables and SHA-256 manifest for phenoUKB $version." \
+            assets/phenoUKB.sqlite assets/phenoUKB.rds assets/manifest.json

@@ -1,5 +1,6 @@
 PYTHON ?= python3
 RSCRIPT ?= Rscript
+export RSCRIPT
 .PHONY: all database site check catalog test ci
 
 all: site

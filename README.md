@@ -1,7 +1,8 @@
 # phenoUKB: Phenotype-resources from UK Biobank
 
 Find a UK Biobank phenotype, compare published definitions and trace each code
-to its source. The database runs locally in SQLite. It contains no participant records.
+to its source. Use SQLite for queries or load the 18 public tables directly in R.
+The catalog contains no participant records.
 
 **555 phenotypes · 601 definitions · 19 categories · 19,002 rules**
 
@@ -25,10 +26,19 @@ For offline use, run `make site` and open `site/index.html`.
 
 ## Look up a disease in R
 
-From the repository root, run `make database` once with Python 3.9+ and
-SQLite with JSON support. In R, install `DBI` and `RSQLite` if needed.
+From the repository root, run `make database` once with Python 3.9+,
+SQLite with JSON support and R 4.1+ with `DBI`, `RSQLite` and `jsonlite`.
 For an existing SQLite file, [set the database path](docs/guide.md#select-a-definition)
 and skip the build.
+
+To load [all public tables](docs/guide.md#r-snapshot) in base R after building:
+
+```r
+tables <- readRDS(file.path("dist", readLines("VERSION"), "phenoUKB.rds"))
+subset(tables$definitions, phenotype_id == "copd", select = c(definition_id, source))
+```
+
+For a single definition, use the SQLite query functions:
 
 ```r
 source("R/phenoUKB.R")

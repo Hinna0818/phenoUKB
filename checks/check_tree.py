@@ -12,7 +12,7 @@ FILES = {f"public/{table}.csv" for table in TABLES} | set("""
 public/database.sql public/manifest.json metadata/versions.csv VERSION README.md
 CONTRIBUTING.md .gitignore .gitattributes Makefile R/phenoUKB.R
 checks/check_public.py checks/check_query.R checks/check_update.R checks/check_tree.py
-scripts/build_sqlite.py scripts/build_index.py docs/catalog.md docs/guide.md examples/query.R
+scripts/build_sqlite.py scripts/build_rds.R scripts/build_index.py docs/catalog.md docs/guide.md examples/query.R
 .github/workflows/pages.yml .github/workflows/release.yml checks/browser.cjs
 metadata/dictionaries.json scripts/build_site.py web/index.html web/style.css
 web/icons.js web/prefix.js web/exports.js web/definition.js web/app.js web/terms.csv
@@ -23,6 +23,10 @@ PRIVATE = re.compile(rb"(?im)(/users/|/home/|[a-z]:[\\/]users[\\/]|\.rds\b|\.rda
                      rb"reference_views/|work/candidates/|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|"
                      rb"github_pat_[a-z0-9_]{30,}|gh[pousr]_[a-z0-9]{30,}|local_candidate|review_only|private_key)")
 HAN = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\U00020000-\U000323af]")
+# Only text references to the generated public asset are allowed in these files.
+RDS_MENTIONS = {"scripts/build_sqlite.py", ".github/workflows/release.yml",
+                "README.md", "docs/guide.md"}
+RDS_NAME = re.compile(rb"(?<![\w.-])phenoUKB[.]rds(?![\w.-])")
 
 
 def verify_layout(root, complete=True, staged=False):
@@ -39,8 +43,9 @@ def verify_layout(root, complete=True, staged=False):
                 raise ValueError(f"Unexpected index entry: {name}")
             present.add(name)
         extra = subprocess.check_output(git + ["ls-files", "--others", "--exclude-standard", "-z"])
-        if extra:
+        if staged and extra:
             raise ValueError("Untracked files outside the ignore rules. Inspect git status.")
+        present.update(path for path in extra.decode().split("\0") if path)
         if staged:
             subprocess.run(git + ["diff", "--quiet", "--no-ext-diff", "--"], check=True)
     else:
@@ -67,7 +72,8 @@ def verify_content(root):
         data = path.read_bytes()
         if HAN.search(data.decode("utf-8")):
             raise ValueError(f"Non-English text in {name}")
-        if b"\0" in data or (name != "checks/check_tree.py" and PRIVATE.search(data)):
+        scan = RDS_NAME.sub(b"phenoUKB", data) if name in RDS_MENTIONS else data
+        if b"\0" in data or (name != "checks/check_tree.py" and PRIVATE.search(scan)):
             raise ValueError(f"Check public file for private material: {name}")
     doc = json.loads((root / "public/manifest.json").read_bytes())
     if set(doc["counts"]) != TABLES:

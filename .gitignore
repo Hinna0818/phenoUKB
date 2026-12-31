@@ -50,6 +50,7 @@
 !/public/rules.csv
 !/public/sources.csv
 !/scripts/build_index.py
+!/scripts/build_rds.R
 !/scripts/build_site.py
 !/scripts/build_sqlite.py
 !/web/app.js

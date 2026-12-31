@@ -12,6 +12,14 @@ test_updates <- function() {
   cache <- tempfile(".check-", tmpdir = "dist")
   stopifnot(dir.create(cache))
   on.exit(unlink(cache, recursive = TRUE), add = TRUE)
+  manifest <- .pheno_manifest(version, release)$info
+  snapshot <- file.path(release, manifest$rds$filename)
+  stopifnot(file.size(snapshot) == manifest$rds$size_bytes,
+            identical(digest::digest(file = snapshot, algo = "sha256"), manifest$rds$sha256))
+  tables <- readRDS(snapshot)
+  stopifnot(identical(vapply(tables, nrow, integer(1)), unlist(manifest$counts)),
+            identical(tables$database_metadata$value[tables$database_metadata$key == "database_version"],
+                      version))
   status <- pheno_check_update(from = release)
   stopifnot(identical(pheno_version(), version), identical(status$current, version),
             identical(status$available, version), !status$update_available,

@@ -71,6 +71,34 @@ A rule may have several sources. Preserve the composite key when counting
 rules. For SQL queries use the [schema](../public/database.sql) and the
 `phenotype_catalog`, `rule_catalog` and `gp_lookup` views.
 
+## R snapshot
+
+`make database` writes `phenoUKB.sqlite`, `phenoUKB.rds` and `manifest.json`
+in `dist/<version>/`. The RDS is an XZ-compressed, format 3 named list of
+18 data frames. Each uses its SQL table name, original column order and
+primary key order. SQL NULL values become typed R missing values. The three
+SQLite views are derived from these tables and are excluded from the snapshot.
+
+For a trusted release, verify the RDS against the accompanying release manifest
+before loading it. This example uses the local build:
+
+```r
+folder <- file.path("dist", readLines("VERSION"))
+m <- jsonlite::read_json(file.path(folder, "manifest.json"))
+path <- file.path(folder, "phenoUKB.rds")
+stopifnot(identical(basename(path), m$rds$filename),
+          file.size(path) == m$rds$size_bytes,
+          identical(digest::digest(file = path, algo = "sha256"), m$rds$sha256))
+tables <- readRDS(path)
+stopifnot(identical(vapply(tables, nrow, integer(1)), unlist(m$counts)))
+subset(tables$rules, definition_id == "curated_t2dm", select = c(branch_id, code))
+```
+
+The top-level `filename` and `sha256` still describe SQLite. Both files share
+the same database version, schema version, public input digest and counts.
+`pheno_update()` continues to install only SQLite. Base R can read the RDS
+independently.
+
 ## Versions and updates
 
 `pheno_version()` reads the selected database. `pheno_versions()` lists the
@@ -115,8 +143,11 @@ identifies the public input tables independently of the SQLite build.
 
 ## Build and check
 
-Run `make site` with Python 3.9+ and SQLite with JSON support to create
-`site/index.html`. No external service is required. The build verifies
+Use Python 3.9+, SQLite with JSON support and R 4.1+ with `DBI`, `RSQLite`
+and `jsonlite` for `make database` and `make site`. An existing verified
+SQLite-only build is upgraded in place without rewriting SQLite.
+`make check` compares every R data frame with SQLite, including column types,
+values and missingness. Run `make site` to create `site/index.html`. The build verifies
 the public input checksums and dictionary coverage. Only the generated
 HTML belongs in the Pages artifact.
 
@@ -150,5 +181,6 @@ In repository settings, select **Pages → Build and deployment → Source →
 GitHub Actions**. Pull requests run checks only. Pushes to `main` and
 manual runs on `main` in the upstream repository deploy the checked site
 to the `github-pages` environment. A tag matching `v<VERSION>` on the history of `main`
-creates a draft release containing the verified database and its manifest.
+creates a draft release containing the verified SQLite database, R snapshot
+and their shared manifest.
 Review the draft before publishing.
