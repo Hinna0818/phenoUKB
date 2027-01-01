@@ -1,10 +1,10 @@
 # phenoUKB: Phenotype-resources from UK Biobank
 
+![phenoUKB](inst/pkg.png)
+
 Find a UK Biobank phenotype, compare published definitions and trace each code
 to its source. Use SQLite for queries or load the 18 public tables directly in R.
 The catalog contains no participant records.
-
-**555 phenotypes · 601 definitions · 19 categories · 19,002 rules**
 
 [Browse the disease catalog](docs/catalog.md) · [Run the R examples](examples/query.R) · [Versions and updates](docs/guide.md#versions-and-updates)
 
