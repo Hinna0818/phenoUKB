@@ -6,6 +6,7 @@
 !/checks/
 !/docs/
 !/examples/
+!/inst/
 !/metadata/
 !/public/
 !/scripts/
@@ -27,6 +28,7 @@
 !/docs/catalog.md
 !/docs/guide.md
 !/examples/query.R
+!/inst/pkg.png
 !/metadata/dictionaries.json
 !/metadata/versions.csv
 !/public/aliases.csv

@@ -1,6 +1,6 @@
 # phenoUKB: Phenotype-resources from UK Biobank
 
-![phenoUKB](inst/pkg.png)
+![Community submissions, the phenoUKB catalog and a COPD analysis with UKBAnalytica](inst/pkg.png)
 
 Find a UK Biobank phenotype, compare published definitions and trace each code
 to its source. Use SQLite for queries or load the 18 public tables directly in R.

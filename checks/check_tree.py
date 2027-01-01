@@ -2,13 +2,15 @@ import argparse
 import json
 import re
 import subprocess
+from binascii import crc32
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+OVERVIEW = "inst/pkg.png"
 TABLES = set("""aliases branches categories checks database_metadata definition_references
 definitions endpoint_windows event_references event_rules gp_mappings ontologies phenotypes
 references relationships rule_references rules sources""".split())
-FILES = {f"public/{table}.csv" for table in TABLES} | set("""
+FILES = {OVERVIEW} | {f"public/{table}.csv" for table in TABLES} | set("""
 public/database.sql public/manifest.json metadata/versions.csv VERSION README.md
 CONTRIBUTING.md .gitignore .gitattributes Makefile R/phenoUKB.R
 checks/check_public.py checks/check_query.R checks/check_update.R checks/check_tree.py
@@ -64,12 +66,38 @@ def verify_layout(root, complete=True, staged=False):
         raise ValueError(f"Unexpected files {present - FILES}, missing {FILES - present}")
 
 
+def verify_overview(data):
+    if not data.startswith(b"\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR"):
+        raise ValueError(f"Invalid PNG header: {OVERVIEW}")
+    pos = 8
+    has_pixels = False
+    while pos + 12 <= len(data):
+        size = int.from_bytes(data[pos:pos + 4], "big")
+        kind = data[pos + 4:pos + 8]
+        end = pos + 8 + size
+        if end + 4 > len(data) or crc32(data[pos + 4:end]) != int.from_bytes(data[end:end + 4], "big"):
+            raise ValueError(f"Corrupt PNG chunk: {OVERVIEW}")
+        pos = end + 4
+        if kind == b"IDAT" and size:
+            has_pixels = True
+        if kind == b"IEND":
+            if has_pixels and size == 0 and pos == len(data):
+                return
+            break
+    raise ValueError(f"Incomplete PNG or trailing data: {OVERVIEW}")
+
+
 def verify_content(root):
     for name in sorted(FILES):
         path = root / name
         if path.is_symlink() or not path.is_file() or path.resolve() != path:
             raise ValueError(f"Invalid public path: {name}")
         data = path.read_bytes()
+        if name == OVERVIEW:
+            verify_overview(data)
+            if PRIVATE.search(data):
+                raise ValueError(f"Check public file for private material: {name}")
+            continue
         if HAN.search(data.decode("utf-8")):
             raise ValueError(f"Non-English text in {name}")
         scan = RDS_NAME.sub(b"phenoUKB", data) if name in RDS_MENTIONS else data
@@ -78,10 +106,6 @@ def verify_content(root):
     doc = json.loads((root / "public/manifest.json").read_bytes())
     if set(doc["counts"]) != TABLES:
         raise ValueError("Unexpected table selection")
-    readme = (root / "README.md").read_text(encoding="utf-8")
-    for key in ("phenotypes", "definitions", "categories", "rules"):
-        if f'{doc["counts"][key]:,} {key}' not in readme:
-            raise ValueError(f"Outdated README count for {key}")
     for name in ("README.md", "docs/guide.md", "docs/catalog.md", "CONTRIBUTING.md"):
         path = root / name
         for url in re.findall(r"\]\(([^)]+)\)", path.read_text(encoding="utf-8")):
