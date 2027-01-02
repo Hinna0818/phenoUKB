@@ -3,6 +3,14 @@ on:
   pull_request:
   push:
     branches: [main]
+    paths:
+      - 'web/**'
+      - 'public/**'
+      - 'metadata/**'
+      - 'VERSION'
+      - 'scripts/build_site.py'
+      - 'scripts/build_sqlite.py'
+      - 'scripts/build_rds.R'
   workflow_dispatch:
 
 permissions:
